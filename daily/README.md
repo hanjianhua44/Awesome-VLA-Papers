@@ -22,6 +22,7 @@ Papers from the daily feed can be promoted to the [curated main list](../README.
 
 | Date | Day | Covers | Papers | Link |
 |:-----|:----|:-------|-------:|:-----|
+| 12-07 | Mon | 12-03 ~ 12-06 | 20 | [Report](2026/12/2026-12-07.md) |
 | 12-04 | Fri | 12-02 ~ 12-03 | 20 | [Report](2026/12/2026-12-04.md) |
 | 12-03 | Thu | 12-01 ~ 12-02 | 20 | [Report](2026/12/2026-12-03.md) |
 | 12-01 | Tue | 11-27 ~ 11-30 | 20 | [Report](2026/12/2026-12-01.md) |
