@@ -61,6 +61,19 @@ class PaperDataTests(unittest.TestCase):
             generate_by_institution(self.papers),
         )
 
+    def test_paper_links_use_direct_pdf_endpoints(self):
+        for paper in self.papers:
+            url = paper["url"]
+            if "arxiv.org" in url:
+                self.assertIn("arxiv.org/pdf/", url)
+                self.assertNotIn("arxiv.org/abs/", url)
+        for view in (
+            generate_readme(self.papers),
+            generate_timeline(self.papers),
+            generate_by_institution(self.papers),
+        ):
+            self.assertNotIn("arxiv.org/abs/", view)
+
     def test_readme_internal_links_have_targets(self):
         readme = generate_readme(self.papers)
         targets = set(re.findall(r"\]\(#([^)]+)\)", readme))

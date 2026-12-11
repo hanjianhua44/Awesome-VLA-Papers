@@ -186,8 +186,18 @@ def markdown_cell(value: str, fallback: str = "Details coming soon.") -> str:
     return text.replace("|", "\\|")
 
 
+def paper_url(p: dict) -> str:
+    """Return a direct paper URL, normalizing arXiv abstract pages to PDFs."""
+    url = str(p.get("url", "")).strip()
+    return re.sub(
+        r"^https?://(?:www\.)?arxiv\.org/abs/([^?#]+)",
+        r"https://arxiv.org/pdf/\1",
+        url,
+    )
+
+
 def paper_links(p: dict) -> str:
-    links = f"[Paper]({p['url']})"
+    links = f"[Paper]({paper_url(p)})"
     if p.get("code"):
         links += f" · [Code]({p['code']})"
     if p.get("project"):
@@ -396,7 +406,7 @@ def generate_readme(papers: list) -> str:
             )
         for p in track_papers:
             lines.append(
-                f"- **[{markdown_cell(p['title'])}]({p['url']})** — "
+                f"- **[{markdown_cell(p['title'])}]({paper_url(p)})** — "
                 f"{markdown_cell(paper_summary(p))} "
                 f"([browse {SUB_LABELS[p['subcategory']]}](#{category_anchor(p['domain'], p['subcategory'])}))"
             )
@@ -489,7 +499,7 @@ def generate_timeline(papers: list) -> str:
             y, m, d = p["_date_tuple"]
             cat = f"{domain_short(p['domain'])} / {SUB_LABELS[p['subcategory']]}"
             institutions = ", ".join(paper_institutions(p))
-            lines.append(f"| {i} | **{p['title']}** | {institutions} | {MONTH_NAMES[m]} {d} | {cat} | [Paper]({p['url']}) |")
+            lines.append(f"| {i} | **{p['title']}** | {institutions} | {MONTH_NAMES[m]} {d} | {cat} | [Paper]({paper_url(p)}) |")
         lines.append("")
 
     for p in papers:
@@ -534,7 +544,7 @@ def generate_by_institution(papers: list) -> str:
         lines.append("|:------|:---------|:----:|:-----|")
         for p in sorted(plist, key=extract_date, reverse=True):
             y, m, d = extract_date(p)
-            lines.append(f"| **{p['title']}** | {SUB_LABELS[p['subcategory']]} | {format_date(y, m, d)} | [Paper]({p['url']}) |")
+            lines.append(f"| **{p['title']}** | {SUB_LABELS[p['subcategory']]} | {format_date(y, m, d)} | [Paper]({paper_url(p)}) |")
         lines.append("")
 
     singles = [(inst, plist[0]) for inst, plist in sorted_insts if len(plist) == 1]
@@ -544,7 +554,7 @@ def generate_by_institution(papers: list) -> str:
         lines.append("| Institution | Paper | Link |")
         lines.append("|:-----------|:------|:-----|")
         for inst, p in singles:
-            lines.append(f"| {inst} | **{p['title']}** | [Paper]({p['url']}) |")
+            lines.append(f"| {inst} | **{p['title']}** | [Paper]({paper_url(p)}) |")
         lines.append("")
 
     return "\n".join(lines)

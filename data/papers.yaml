@@ -1,6 +1,6 @@
 - title: 'DriveWorld-VLA: Unified Latent-Space World Modeling with VLA for AD'
   arxiv: '2602.06521'
-  url: https://arxiv.org/abs/2602.06521
+  url: https://arxiv.org/pdf/2602.06521
   institution: Xiaomi, BJTU
   venue: arXiv 2026
   domain: ad
@@ -9,7 +9,7 @@
   date: '2026-02-06'
 - title: 'DriveFine: Refining-Augmented Masked Diffusion VLA'
   arxiv: '2602.14577'
-  url: https://arxiv.org/abs/2602.14577
+  url: https://arxiv.org/pdf/2602.14577
   institution: HUST, Xiaomi, Tsinghua
   venue: arXiv 2026
   domain: ad
@@ -18,7 +18,7 @@
   date: '2026-02-16'
 - title: 'HiST-VLA: Hierarchical Spatio-Temporal VLA for E2E AD'
   arxiv: '2602.13329'
-  url: https://arxiv.org/abs/2602.13329
+  url: https://arxiv.org/pdf/2602.13329
   institution: Bosch
   venue: arXiv 2026
   domain: ad
@@ -27,7 +27,7 @@
   date: '2026-02-11'
 - title: 'UniUGP: Unifying Understanding, Generation, and Planning for E2E AD'
   arxiv: '2512.09864'
-  url: https://arxiv.org/abs/2512.09864
+  url: https://arxiv.org/pdf/2512.09864
   institution: ByteDance
   venue: arXiv 2025
   domain: ad
@@ -36,7 +36,7 @@
   date: '2025-12-10'
 - title: 'MindDrive: VLA for AD via Online RL'
   arxiv: '2512.13636'
-  url: https://arxiv.org/abs/2512.13636
+  url: https://arxiv.org/pdf/2512.13636
   institution: HUST, Xiaomi
   venue: arXiv 2025
   domain: ad
@@ -45,7 +45,7 @@
   date: '2025-12-15'
 - title: 'E3AD: Emotion-Aware VLA for Human-Centric E2E AD'
   arxiv: '2512.04733'
-  url: https://arxiv.org/abs/2512.04733
+  url: https://arxiv.org/pdf/2512.04733
   institution: McGill, Univ of Macau
   venue: arXiv 2025
   domain: ad
@@ -54,7 +54,7 @@
   date: '2025-12-04'
 - title: Unleashing the Potential of Diffusion Models for E2E AD
   arxiv: '2602.22801'
-  url: https://arxiv.org/abs/2602.22801
+  url: https://arxiv.org/pdf/2602.22801
   institution: Tsinghua, Xiaomi
   venue: arXiv 2026
   domain: ad
@@ -63,7 +63,7 @@
   date: '2026-02-26'
 - title: 'AlignDrive: Aligned Lateral-Longitudinal Planning for E2E AD'
   arxiv: '2601.01762'
-  url: https://arxiv.org/abs/2601.01762
+  url: https://arxiv.org/pdf/2601.01762
   institution: XJTU, Horizon Robotics
   venue: arXiv 2026
   domain: ad
@@ -72,7 +72,7 @@
   date: '2026-01-05'
 - title: 'VGGDrive: Cross-View Geometric Grounding for AD'
   arxiv: '2602.20794'
-  url: https://arxiv.org/abs/2602.20794
+  url: https://arxiv.org/pdf/2602.20794
   institution: Tianjin Univ, Xiaomi
   venue: arXiv 2026
   domain: ad
@@ -81,7 +81,7 @@
   date: '2026-02-24'
 - title: From Representational Complementarity to Dual Systems (HybridDriveVLA)
   arxiv: '2602.10719'
-  url: https://arxiv.org/abs/2602.10719
+  url: https://arxiv.org/pdf/2602.10719
   institution: Tsinghua, USTC, BUAA, HUST, BAAI, Lenovo
   venue: arXiv 2026
   domain: ad
@@ -90,7 +90,7 @@
   date: '2026-02-11'
 - title: 'ReCogDrive: Reinforced Cognitive Framework for E2E AD'
   arxiv: '2506.08052'
-  url: https://arxiv.org/abs/2506.08052
+  url: https://arxiv.org/pdf/2506.08052
   institution: HUST, Xiaomi
   venue: arXiv 2025
   domain: ad
@@ -99,7 +99,7 @@
   date: '2025-06-09'
 - title: 'Alpamayo-R1: Reasoning and Action Prediction for AD in the Long Tail'
   arxiv: '2511.00088'
-  url: https://arxiv.org/abs/2511.00088
+  url: https://arxiv.org/pdf/2511.00088
   institution: NVIDIA
   venue: arXiv 2025
   domain: ad
@@ -108,7 +108,7 @@
   date: '2025-10-30'
 - title: 'KnowVal: Knowledge-Augmented and Value-Guided AD System'
   arxiv: '2512.20299'
-  url: https://arxiv.org/abs/2512.20299
+  url: https://arxiv.org/pdf/2512.20299
   institution: PKU, UC Merced
   venue: arXiv 2025
   domain: ad
@@ -117,7 +117,7 @@
   date: '2025-12-23'
 - title: 'ZTRS: Zero-Imitation E2E AD with Trajectory Scoring'
   arxiv: '2510.24108'
-  url: https://arxiv.org/abs/2510.24108
+  url: https://arxiv.org/pdf/2510.24108
   institution: Fudan, NVIDIA, UMich
   venue: arXiv 2025
   domain: ad
@@ -126,7 +126,7 @@
   date: '2025-10-28'
 - title: 'F1: A VLA Bridging Understanding and Generation to Actions'
   arxiv: '2509.06951'
-  url: https://arxiv.org/abs/2509.06951
+  url: https://arxiv.org/pdf/2509.06951
   institution: Shanghai AI Lab, HIT
   venue: arXiv 2025
   domain: ad
@@ -135,7 +135,7 @@
   date: '2025-09-08'
 - title: 'DrivePI: Spatial-aware 4D MLLM for Unified AD'
   arxiv: '2512.12799'
-  url: https://arxiv.org/abs/2512.12799
+  url: https://arxiv.org/pdf/2512.12799
   institution: HKU, Tianjin Univ, HUST
   venue: arXiv 2025
   domain: ad
@@ -144,7 +144,7 @@
   date: '2025-12-14'
 - title: Unleashing VLA Potentials in Autonomous Driving via Explicit Learning from Failures
   arxiv: '2603.01063'
-  url: https://arxiv.org/abs/2603.01063
+  url: https://arxiv.org/pdf/2603.01063
   institution: Tsinghua, Univ of Macau
   venue: arXiv 2026
   domain: ad
@@ -153,7 +153,7 @@
   date: '2026-03-01'
 - title: 'CausalVAD: De-confounding End-to-End Autonomous Driving via Causal Intervention'
   arxiv: '2603.18561'
-  url: https://arxiv.org/abs/2603.18561
+  url: https://arxiv.org/pdf/2603.18561
   institution: Fudan, BIT, ECNU
   venue: arXiv 2026
   domain: ad
@@ -162,7 +162,7 @@
   date: '2026-03-19'
 - title: 'Vega: Learning to Drive with Natural Language Instructions'
   arxiv: '2603.25741'
-  url: https://arxiv.org/abs/2603.25741
+  url: https://arxiv.org/pdf/2603.25741
   institution: Tsinghua, GigaAI
   venue: arXiv 2026
   domain: ad
@@ -171,7 +171,7 @@
   date: '2026-03-30'
 - title: Human and Algorithmic Visual Attention in Driving Tasks
   arxiv: ''
-  url: https://www.nature.com/articles/s44387-026-00079-1
+  url: https://www.nature.com/articles/s44387-026-00079-1.pdf
   institution: Tsinghua (AIR)
   venue: npj AI 2026
   domain: ad
@@ -180,7 +180,7 @@
   date: '2026-02-12'
 - title: 'DVGT-2: Vision-Geometry-Action Model for Autonomous Driving at Scale'
   arxiv: '2604.00813'
-  url: https://arxiv.org/abs/2604.00813
+  url: https://arxiv.org/pdf/2604.00813
   institution: Xiaomi, Tsinghua, PKU, Univ of Macau
   venue: arXiv 2026
   domain: ad
@@ -189,7 +189,7 @@
   date: '2026-04-02'
 - title: 'UniDriveVLA: Unifying Understanding, Perception, and Action Planning for Autonomous Driving'
   arxiv: '2604.02190'
-  url: https://arxiv.org/abs/2604.02190
+  url: https://arxiv.org/pdf/2604.02190
   institution: Xiaomi, HUST, Univ of Macau
   venue: arXiv 2026
   domain: ad
@@ -198,7 +198,7 @@
   date: '2026-04-02'
 - title: 'RAD-2: Scaling Reinforcement Learning in a Generator-Discriminator Framework'
   arxiv: '2604.15308'
-  url: https://arxiv.org/abs/2604.15308
+  url: https://arxiv.org/pdf/2604.15308
   institution: Horizon Robotics, HUST
   venue: arXiv 2026
   domain: ad
@@ -207,7 +207,7 @@
   date: '2026-04-16'
 - title: 'OneVL: One-Step Latent Reasoning and Planning with Vision-Language Explanation'
   arxiv: '2604.18486'
-  url: https://arxiv.org/abs/2604.18486
+  url: https://arxiv.org/pdf/2604.18486
   institution: Xiaomi
   venue: arXiv 2026
   domain: ad
@@ -216,7 +216,7 @@
   date: '2026-04-20'
 - title: 'OneDrive: Unified Multi-Paradigm Driving with Vision-Language-Action Models'
   arxiv: '2604.17915'
-  url: https://arxiv.org/abs/2604.17915
+  url: https://arxiv.org/pdf/2604.17915
   institution: SJTU, CASIA, CAS
   venue: arXiv 2026
   domain: ad
@@ -225,7 +225,7 @@
   date: '2026-04-20'
 - title: 'SpanVLA: Efficient Action Bridging and Learning from Negative-Recovery Samples for Vision-Language-Action Model'
   arxiv: '2604.19710'
-  url: https://arxiv.org/abs/2604.19710
+  url: https://arxiv.org/pdf/2604.19710
   institution: Motional, UCLA, Northeastern
   venue: arXiv 2026
   domain: ad
@@ -234,7 +234,7 @@
   date: '2026-04-21'
 - title: 'Judge, Then Drive: A Critic-Centric Vision Language Action Framework for Autonomous Driving'
   arxiv: '2604.27366'
-  url: https://arxiv.org/abs/2604.27366
+  url: https://arxiv.org/pdf/2604.27366
   institution: Bosch
   venue: arXiv 2026
   domain: ad
@@ -243,7 +243,7 @@
   date: '2026-04-30'
 - title: 'CRAFT: Counterfactual-to-Interactive Reinforcement Fine-Tuning for Driving Policies'
   arxiv: '2605.04470'
-  url: https://arxiv.org/abs/2605.04470
+  url: https://arxiv.org/pdf/2605.04470
   institution: Li Auto, Tsinghua
   venue: arXiv 2026
   domain: ad
@@ -252,7 +252,7 @@
   date: '2026-05-06'
 - title: 'DriveTok: 3D Driving Scene Tokenization for Unified Multi-View Reconstruction and Understanding'
   arxiv: '2603.19219'
-  url: https://arxiv.org/abs/2603.19219
+  url: https://arxiv.org/pdf/2603.19219
   institution: Tsinghua, Yinwang
   venue: arXiv 2026
   domain: ad
@@ -261,7 +261,7 @@
   date: '2026-03-19'
 - title: 'StreetForward: Perceiving Dynamic Street with Feedforward Causal Attention'
   arxiv: '2603.19552'
-  url: https://arxiv.org/abs/2603.19552
+  url: https://arxiv.org/pdf/2603.19552
   institution: Li Auto, ZJU
   venue: arXiv 2026
   domain: ad
@@ -270,7 +270,7 @@
   date: '2026-03-20'
 - title: Toward Physically Consistent Driving Video World Models under Challenging Trajectories
   arxiv: '2603.24506'
-  url: https://arxiv.org/abs/2603.24506
+  url: https://arxiv.org/pdf/2603.24506
   institution: ZJU, Xiaomi EV, HK PolyU
   venue: arXiv 2026
   domain: ad
@@ -279,7 +279,7 @@
   date: '2026-03-25'
 - title: 'OmniNWM: Omniscient Driving Navigation World Models'
   arxiv: '2510.18313'
-  url: https://arxiv.org/abs/2510.18313
+  url: https://arxiv.org/pdf/2510.18313
   institution: SJTU, Tsinghua, NUS
   venue: arXiv 2025
   domain: ad
@@ -288,7 +288,7 @@
   date: '2025-10-21'
 - title: 'LCDrive: Latent CoT World Modeling for E2E Driving'
   arxiv: '2512.10226'
-  url: https://arxiv.org/abs/2512.10226
+  url: https://arxiv.org/pdf/2512.10226
   institution: UT Austin, NVIDIA, Stanford
   venue: arXiv 2025
   domain: ad
@@ -297,7 +297,7 @@
   date: '2025-12-11'
 - title: 'FutureX: Latent CoT World Model for E2E AD'
   arxiv: '2512.11226'
-  url: https://arxiv.org/abs/2512.11226
+  url: https://arxiv.org/pdf/2512.11226
   institution: CUHK-SZ, XPeng
   venue: arXiv 2025
   domain: ad
@@ -306,7 +306,7 @@
   date: '2025-12-12'
 - title: Risk-Aware World Model Predictive Control for E2E AD
   arxiv: '2602.23259'
-  url: https://arxiv.org/abs/2602.23259
+  url: https://arxiv.org/pdf/2602.23259
   institution: Univ of Trento, SYSU
   venue: arXiv 2026
   domain: ad
@@ -315,7 +315,7 @@
   date: '2026-02-26'
 - title: 'DriveLaW: Unifying Planning and Video Generation in a Latent Driving World'
   arxiv: '2512.23421'
-  url: https://arxiv.org/abs/2512.23421
+  url: https://arxiv.org/pdf/2512.23421
   institution: HUST, Xiaomi
   venue: arXiv 2025
   domain: ad
@@ -324,7 +324,7 @@
   date: '2025-12-29'
 - title: 'Map-World: Masked Action Planning and Path-Integral World Model for AD'
   arxiv: '2511.20156'
-  url: https://arxiv.org/abs/2511.20156
+  url: https://arxiv.org/pdf/2511.20156
   institution: Univ of Macau
   venue: arXiv 2025
   domain: ad
@@ -333,7 +333,7 @@
   date: '2025-11-25'
 - title: 'Stag-1: Realistic 4D Driving Simulation with Video Generation'
   arxiv: '2412.05280'
-  url: https://arxiv.org/abs/2412.05280
+  url: https://arxiv.org/pdf/2412.05280
   institution: BUAA, Tsinghua, PKU
   venue: arXiv 2024
   domain: ad
@@ -342,7 +342,7 @@
   date: '2024-12-06'
 - title: 'VFMF: World Modeling by Forecasting Vision Foundation Model Features'
   arxiv: '2512.11225'
-  url: https://arxiv.org/abs/2512.11225
+  url: https://arxiv.org/pdf/2512.11225
   institution: Oxford
   venue: arXiv 2025
   domain: ad
@@ -351,7 +351,7 @@
   date: '2025-12-12'
 - title: 'DiST-4D: Disentangled Spatiotemporal Diffusion for 4D Driving Scene Generation'
   arxiv: '2503.15208'
-  url: https://arxiv.org/abs/2503.15208
+  url: https://arxiv.org/pdf/2503.15208
   institution: Tsinghua, Megvii
   venue: arXiv 2025
   domain: ad
@@ -360,7 +360,7 @@
   date: '2025-03-19'
 - title: 'HybridWorldSim: Scalable High-fidelity Simulator for AD'
   arxiv: '2511.22187'
-  url: https://arxiv.org/abs/2511.22187
+  url: https://arxiv.org/pdf/2511.22187
   institution: XPeng, ShanghaiTech, USTC
   venue: arXiv 2025
   domain: ad
@@ -369,7 +369,7 @@
   date: '2025-11-27'
 - title: 'World Guidance: World Modeling in Condition Space for Action Generation'
   arxiv: '2602.22010'
-  url: https://arxiv.org/abs/2602.22010
+  url: https://arxiv.org/pdf/2602.22010
   institution: ByteDance, HKU
   venue: arXiv 2026
   domain: ad
@@ -378,7 +378,7 @@
   date: '2026-02-25'
 - title: 'Motus: A Unified Latent Action World Model'
   arxiv: '2512.13030'
-  url: https://arxiv.org/abs/2512.13030
+  url: https://arxiv.org/pdf/2512.13030
   institution: Tsinghua
   venue: arXiv 2025
   domain: ad
@@ -387,7 +387,7 @@
   date: '2025-12-15'
 - title: 'DriveVGGT: Visual Geometry Transformer for Autonomous Driving'
   arxiv: '2511.22264'
-  url: https://arxiv.org/abs/2511.22264
+  url: https://arxiv.org/pdf/2511.22264
   institution: SJTU, Fudan
   venue: arXiv 2025
   domain: ad
@@ -396,7 +396,7 @@
   date: '2025-11-27'
 - title: 'DynamicVGGT: Learning Dynamic Point Maps for 4D Scene Reconstruction in Autonomous Driving'
   arxiv: '2603.08254'
-  url: https://arxiv.org/abs/2603.08254
+  url: https://arxiv.org/pdf/2603.08254
   institution: Huawei, Fudan, CUHK
   venue: arXiv 2026
   domain: ad
@@ -405,7 +405,7 @@
   date: '2026-03-09'
 - title: 'DriveDreamer-Policy: A Geometry-Grounded World-Action Model for Unified Generation and Planning'
   arxiv: '2604.01765'
-  url: https://arxiv.org/abs/2604.01765
+  url: https://arxiv.org/pdf/2604.01765
   institution: CUHK, Univ of Toronto
   venue: arXiv 2026
   domain: ad
@@ -414,7 +414,7 @@
   date: '2026-04-02'
 - title: 'DriveVA: Video Action Models are Zero-Shot Drivers'
   arxiv: '2604.04198'
-  url: https://arxiv.org/abs/2604.04198
+  url: https://arxiv.org/pdf/2604.04198
   institution: Xiaomi, Cambridge
   venue: arXiv 2026
   domain: ad
@@ -423,7 +423,7 @@
   date: '2026-04-05'
 - title: 'SimScale: Learning to Drive via Real-World Simulation at Scale'
   arxiv: '2511.23369'
-  url: https://arxiv.org/abs/2511.23369
+  url: https://arxiv.org/pdf/2511.23369
   institution: CASIA, HKU, Xiaomi
   venue: arXiv 2025
   domain: ad
@@ -432,7 +432,7 @@
   date: '2025-11-28'
 - title: Are All Data Necessary? Efficient Data Pruning for AD Dataset
   arxiv: '2512.19270'
-  url: https://arxiv.org/abs/2512.19270
+  url: https://arxiv.org/pdf/2512.19270
   institution: Tsinghua
   venue: arXiv 2025
   domain: ad
@@ -441,7 +441,7 @@
   date: '2025-12-22'
 - title: 'Driving with A Thousand Faces: Closed-Loop Personalized E2E AD Benchmark'
   arxiv: '2602.18757'
-  url: https://arxiv.org/abs/2602.18757
+  url: https://arxiv.org/pdf/2602.18757
   institution: HKU, ShanghaiTech, CUHK
   venue: arXiv 2026
   domain: ad
@@ -450,7 +450,7 @@
   date: '2026-02-21'
 - title: Evaluating Gemini Robotics Policies in a Veo World Simulator
   arxiv: '2512.10675'
-  url: https://arxiv.org/abs/2512.10675
+  url: https://arxiv.org/pdf/2512.10675
   institution: Google DeepMind
   venue: arXiv 2025
   domain: ad
@@ -459,7 +459,7 @@
   date: '2025-12-11'
 - title: 'WaymoQA: Multi-View VQA for Safety-Critical Reasoning in AD'
   arxiv: '2511.20022'
-  url: https://arxiv.org/abs/2511.20022
+  url: https://arxiv.org/pdf/2511.20022
   institution: KAIST
   venue: arXiv 2025
   domain: ad
@@ -468,7 +468,7 @@
   date: '2025-11-25'
 - title: Scaling-Aware Data Selection for End-to-End Autonomous Driving Systems
   arxiv: '2604.08366'
-  url: https://arxiv.org/abs/2604.08366
+  url: https://arxiv.org/pdf/2604.08366
   institution: NVIDIA, NYU
   venue: arXiv 2026
   domain: ad
@@ -477,7 +477,7 @@
   date: '2026-04-10'
 - title: 'WAM-Flow: Parallel Coarse-to-Fine Motion Planning via Discrete Flow Matching'
   arxiv: '2512.06112'
-  url: https://arxiv.org/abs/2512.06112
+  url: https://arxiv.org/pdf/2512.06112
   institution: Fudan
   venue: arXiv 2025
   domain: ad
@@ -486,7 +486,7 @@
   date: '2025-12-05'
 - title: 'TrajMoE: Scene-Adaptive Trajectory Planning with MoE and RL'
   arxiv: '2512.07135'
-  url: https://arxiv.org/abs/2512.07135
+  url: https://arxiv.org/pdf/2512.07135
   institution: CASIA, Xiaomi
   venue: arXiv 2025
   domain: ad
@@ -495,7 +495,7 @@
   date: '2025-12-08'
 - title: 'Toward Cooperative Driving in Mixed Traffic: An Adaptive Potential Game-Based Approach with Field Test Verification'
   arxiv: '2604.20231'
-  url: https://arxiv.org/abs/2604.20231
+  url: https://arxiv.org/pdf/2604.20231
   institution: Tsinghua, BUAA, Tongji
   venue: arXiv 2026
   domain: ad
@@ -504,7 +504,7 @@
   date: '2026-04-22'
 - title: 'WorldLens: Full-Spectrum Evaluations of Driving World Models'
   arxiv: '2512.10958'
-  url: https://arxiv.org/abs/2512.10958
+  url: https://arxiv.org/pdf/2512.10958
   institution: NTU, S-Lab
   venue: arXiv 2025
   domain: ad
@@ -513,7 +513,7 @@
   date: '2025-12-11'
 - title: 'WorldModelBench: Judging Video Generation Models As World Models'
   arxiv: '2502.20694'
-  url: https://arxiv.org/abs/2502.20694
+  url: https://arxiv.org/pdf/2502.20694
   institution: UC Berkeley, NVIDIA, UCSD, MIT
   venue: arXiv 2025
   domain: ad
@@ -522,7 +522,7 @@
   date: '2025-02-28'
 - title: 'Safe-SDL: Safety Boundaries for AI-Driven Self-Driving Labs'
   arxiv: '2602.15061'
-  url: https://arxiv.org/abs/2602.15061
+  url: https://arxiv.org/pdf/2602.15061
   institution: SJTU
   venue: arXiv 2026
   domain: ad
@@ -531,7 +531,7 @@
   date: '2026-02-13'
 - title: 'DriveCritic: Towards Context-Aware, Human-Aligned Evaluation for Autonomous Driving with Vision-Language Models'
   arxiv: '2510.13108'
-  url: https://arxiv.org/abs/2510.13108
+  url: https://arxiv.org/pdf/2510.13108
   institution: NVIDIA, UMich, Fudan
   venue: arXiv 2025
   domain: ad
@@ -540,7 +540,7 @@
   date: '2025-10-15'
 - title: 'Traffic Sign Recognition in Autonomous Driving: Dataset, Benchmark, and Field Experiment'
   arxiv: '2603.23034'
-  url: https://arxiv.org/abs/2603.23034
+  url: https://arxiv.org/pdf/2603.23034
   institution: HKUST(GZ), Lingnan, HKUST
   venue: arXiv 2026
   domain: ad
@@ -549,7 +549,7 @@
   date: '2026-03-24'
 - title: 'Can Users Specify Driving Speed? Bench2Drive-Speed: Benchmark and Baselines for Desired-Speed Conditioned Autonomous Driving'
   arxiv: '2603.25672'
-  url: https://arxiv.org/abs/2603.25672
+  url: https://arxiv.org/pdf/2603.25672
   institution: SJTU, Fudan, NVIDIA
   venue: arXiv 2026
   domain: ad
@@ -558,7 +558,7 @@
   date: '2026-03-26'
 - title: 'Bench2Drive-VL: Benchmarks for Closed-Loop Autonomous Driving with Vision-Language Models'
   arxiv: '2604.01259'
-  url: https://arxiv.org/abs/2604.01259
+  url: https://arxiv.org/pdf/2604.01259
   institution: SJTU, Fudan
   venue: arXiv 2026
   domain: ad
@@ -567,7 +567,7 @@
   date: '2026-04-02'
 - title: 'Action Draft and Verify: A Self-Verifying Framework for Vision-Language-Action Model'
   arxiv: '2603.18091'
-  url: https://arxiv.org/abs/2603.18091
+  url: https://arxiv.org/pdf/2603.18091
   institution: Zhipu AI, RUC
   venue: arXiv 2026
   domain: robot
@@ -576,7 +576,7 @@
   date: '2026-03-18'
 - title: 'StreamingVLA: Streaming Vision-Language-Action Model with Action Flow Matching and Adaptive Early Observation'
   arxiv: '2603.28565'
-  url: https://arxiv.org/abs/2603.28565
+  url: https://arxiv.org/pdf/2603.28565
   institution: Tsinghua, Lenovo
   venue: arXiv 2026
   domain: robot
@@ -585,7 +585,7 @@
   date: '2026-03-30'
 - title: 'StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing'
   arxiv: '2604.05014'
-  url: https://arxiv.org/abs/2604.05014
+  url: https://arxiv.org/pdf/2604.05014
   institution: HKUST
   venue: arXiv 2026
   domain: robot
@@ -594,7 +594,7 @@
   date: '2026-04-07'
 - title: 'A1: A Fully Transparent Open-Source, Adaptive and Efficient Truncated Vision-Language-Action Model'
   arxiv: '2604.05672'
-  url: https://arxiv.org/abs/2604.05672
+  url: https://arxiv.org/pdf/2604.05672
   institution: SYSU
   venue: arXiv 2026
   domain: robot
@@ -603,7 +603,7 @@
   date: '2026-04-08'
 - title: 'Goal2Skill: Long-Horizon Manipulation with Adaptive Planning and Reflection'
   arxiv: '2604.13942'
-  url: https://arxiv.org/abs/2604.13942
+  url: https://arxiv.org/pdf/2604.13942
   institution: Tsinghua
   venue: arXiv 2026
   domain: robot
@@ -612,7 +612,7 @@
   date: '2026-04-16'
 - title: 'DFM-VLA: Iterative Action Refinement for Robot Manipulation via Discrete Flow Matching'
   arxiv: '2603.26320'
-  url: https://arxiv.org/abs/2603.26320
+  url: https://arxiv.org/pdf/2603.26320
   institution: HKUST(GZ), HIT, ShanghaiTech
   venue: arXiv 2026
   domain: robot
@@ -621,7 +621,7 @@
   date: '2026-03-27'
 - title: 'Fast-dVLA: Accelerating Discrete Diffusion VLA to Real-Time Performance'
   arxiv: '2603.25661'
-  url: https://arxiv.org/abs/2603.25661
+  url: https://arxiv.org/pdf/2603.25661
   institution: HKUST(GZ), ShanghaiTech, Tsinghua
   venue: arXiv 2026
   domain: robot
@@ -630,7 +630,7 @@
   date: '2026-03-26'
 - title: 'MMaDA-VLA: Large Diffusion Vision-Language-Action Model with Unified Multi-Modal Instruction and Generation'
   arxiv: '2603.25406'
-  url: https://arxiv.org/abs/2603.25406
+  url: https://arxiv.org/pdf/2603.25406
   institution: HKUST(GZ), ShanghaiTech, Tsinghua
   venue: arXiv 2026
   domain: robot
@@ -639,7 +639,7 @@
   date: '2026-03-26'
 - title: '3D-Mix for VLA: A Plug-and-Play Module for Integrating VGGT-based 3D Information into Vision-Language-Action Models'
   arxiv: '2603.24393'
-  url: https://arxiv.org/abs/2603.24393
+  url: https://arxiv.org/pdf/2603.24393
   institution: HIT, HUST, HKUST(GZ), BUAA
   venue: arXiv 2026
   domain: robot
@@ -648,7 +648,7 @@
   date: '2026-03-25'
 - title: 'π₀.₆: a VLA That Learns From Experience'
   arxiv: '2511.14759'
-  url: https://arxiv.org/abs/2511.14759
+  url: https://arxiv.org/pdf/2511.14759
   institution: Physical Intelligence
   venue: arXiv 2025
   domain: robot
@@ -657,7 +657,7 @@
   date: '2025-11-18'
 - title: 'MiMo-Embodied: X-Embodied Foundation Model'
   arxiv: '2511.16518'
-  url: https://arxiv.org/abs/2511.16518
+  url: https://arxiv.org/pdf/2511.16518
   institution: Xiaomi
   venue: arXiv 2025
   domain: robot
@@ -666,7 +666,7 @@
   date: '2025-11-20'
 - title: 'Xiaomi-Robotics-0: Open-Sourced VLA with Real-Time Execution'
   arxiv: '2602.12684'
-  url: https://arxiv.org/abs/2602.12684
+  url: https://arxiv.org/pdf/2602.12684
   institution: Xiaomi
   venue: arXiv 2026
   domain: robot
@@ -675,7 +675,7 @@
   date: '2026-02-13'
 - title: 'DM0: Embodied-Native VLA towards Physical AI'
   arxiv: '2602.14974'
-  url: https://arxiv.org/abs/2602.14974
+  url: https://arxiv.org/pdf/2602.14974
   institution: Dexmal, StepFun
   venue: arXiv 2026
   domain: robot
@@ -684,7 +684,7 @@
   date: '2026-02-16'
 - title: 'RynnBrain: Open Embodied Foundation Models'
   arxiv: '2602.14979'
-  url: https://arxiv.org/abs/2602.14979
+  url: https://arxiv.org/pdf/2602.14979
   institution: Alibaba DAMO
   venue: arXiv 2026
   domain: robot
@@ -693,7 +693,7 @@
   date: '2026-02-13'
 - title: 'RynnVLA-002: A Unified VLA and World Model'
   arxiv: '2511.17502'
-  url: https://arxiv.org/abs/2511.17502
+  url: https://arxiv.org/pdf/2511.17502
   institution: Alibaba DAMO, ZJU
   venue: arXiv 2025
   domain: robot
@@ -702,7 +702,7 @@
   date: '2025-11-21'
 - title: 'ABot-M0: VLA Foundation Model with Action Manifold Learning'
   arxiv: '2602.11236'
-  url: https://arxiv.org/abs/2602.11236
+  url: https://arxiv.org/pdf/2602.11236
   institution: Alibaba
   venue: arXiv 2026
   domain: robot
@@ -711,7 +711,7 @@
   date: '2026-02-11'
 - title: 'WholeBodyVLA: Unified Latent VLA for Whole-Body Loco-Manipulation'
   arxiv: '2512.11047'
-  url: https://arxiv.org/abs/2512.11047
+  url: https://arxiv.org/pdf/2512.11047
   institution: Fudan, HKU, Agibot
   venue: arXiv 2025
   domain: robot
@@ -720,7 +720,7 @@
   date: '2025-12-11'
 - title: 'HiMoE-VLA: Hierarchical MoE for Generalist VLA'
   arxiv: '2512.05693'
-  url: https://arxiv.org/abs/2512.05693
+  url: https://arxiv.org/pdf/2512.05693
   institution: Fudan, MSRA
   venue: arXiv 2025
   domain: robot
@@ -729,7 +729,7 @@
   date: '2025-12-05'
 - title: 'BagelVLA: Long-Horizon Manipulation via Interleaved VLA Generation'
   arxiv: '2602.09849'
-  url: https://arxiv.org/abs/2602.09849
+  url: https://arxiv.org/pdf/2602.09849
   institution: Tsinghua, ByteDance
   venue: arXiv 2026
   domain: robot
@@ -738,7 +738,7 @@
   date: '2026-02-10'
 - title: 'Stellar VLA: Continually Evolving Skill Knowledge'
   arxiv: '2511.18085'
-  url: https://arxiv.org/abs/2511.18085
+  url: https://arxiv.org/pdf/2511.18085
   institution: SJTU, Cambridge, Agibot
   venue: arXiv 2025
   domain: robot
@@ -747,7 +747,7 @@
   date: '2025-11-22'
 - title: 'ManualVLA: CoT Manual Generation and Robotic Manipulation'
   arxiv: '2512.02013'
-  url: https://arxiv.org/abs/2512.02013
+  url: https://arxiv.org/pdf/2512.02013
   institution: PKU, CUHK
   venue: arXiv 2025
   domain: robot
@@ -756,7 +756,7 @@
   date: '2025-12-01'
 - title: 'HALO: Unified VLA for Embodied Multimodal CoT Reasoning'
   arxiv: '2602.21157'
-  url: https://arxiv.org/abs/2602.21157
+  url: https://arxiv.org/pdf/2602.21157
   institution: HKUST
   venue: arXiv 2026
   domain: robot
@@ -765,7 +765,7 @@
   date: '2026-02-24'
 - title: 'AsyncVLA: Asynchronous Flow Matching for VLA'
   arxiv: '2511.14148'
-  url: https://arxiv.org/abs/2511.14148
+  url: https://arxiv.org/pdf/2511.14148
   institution: Shanghai AI Lab, Tsinghua, ZJU
   venue: arXiv 2025
   domain: robot
@@ -774,7 +774,7 @@
   date: '2025-11-18'
 - title: 'LDA-1B: Scaling Latent Dynamics Action Model'
   arxiv: '2602.12215'
-  url: https://arxiv.org/abs/2602.12215
+  url: https://arxiv.org/pdf/2602.12215
   institution: PKU, Galbot, CASIA
   venue: arXiv 2026
   domain: robot
@@ -783,7 +783,7 @@
   date: '2026-02-12'
 - title: 'MEM: Multi-Scale Embodied Memory for VLA'
   arxiv: '2603.03596'
-  url: https://arxiv.org/abs/2603.03596
+  url: https://arxiv.org/pdf/2603.03596
   institution: Physical Intelligence
   venue: arXiv 2026
   domain: robot
@@ -792,7 +792,7 @@
   date: '2026-03-04'
 - title: 'SIMA 2: Generalist Embodied Agent for Virtual Worlds'
   arxiv: '2512.04797'
-  url: https://arxiv.org/abs/2512.04797
+  url: https://arxiv.org/pdf/2512.04797
   institution: Google DeepMind
   venue: arXiv 2025
   domain: robot
@@ -801,7 +801,7 @@
   date: '2025-12-04'
 - title: 'RoboMIND 2.0: Multimodal Bimanual Mobile Manipulation Dataset'
   arxiv: '2512.24653'
-  url: https://arxiv.org/abs/2512.24653
+  url: https://arxiv.org/pdf/2512.24653
   institution: PKU
   venue: arXiv 2025
   domain: robot
@@ -810,7 +810,7 @@
   date: '2025-12-31'
 - title: 'GigaBrain-0.5M: VLA from World Model-Based RL'
   arxiv: '2602.12099'
-  url: https://arxiv.org/abs/2602.12099
+  url: https://arxiv.org/pdf/2602.12099
   institution: GigaAI
   venue: arXiv 2026
   domain: robot
@@ -819,7 +819,7 @@
   date: '2026-02-12'
 - title: 'ACE-Brain-0: Spatial Intelligence as a Shared Scaffold for Universal Embodiments'
   arxiv: '2603.03198'
-  url: https://arxiv.org/abs/2603.03198
+  url: https://arxiv.org/pdf/2603.03198
   institution: SJTU, Fudan, USTC, SYSU
   venue: arXiv 2026
   domain: robot
@@ -828,7 +828,7 @@
   date: '2026-03-03'
 - title: 'PVI: Plug-in Visual Injection for Vision-Language-Action Models'
   arxiv: '2603.12772'
-  url: https://arxiv.org/abs/2603.12772
+  url: https://arxiv.org/pdf/2603.12772
   institution: PKU, HKU
   venue: arXiv 2026
   domain: robot
@@ -837,7 +837,7 @@
   date: '2026-03-13'
 - title: 'OmniStream: Mastering Perception, Reconstruction and Action in Continuous Streams'
   arxiv: '2603.12265'
-  url: https://arxiv.org/abs/2603.12265
+  url: https://arxiv.org/pdf/2603.12265
   institution: Oxford, SJTU
   venue: arXiv 2026
   domain: robot
@@ -846,7 +846,7 @@
   date: '2026-03-12'
 - title: 'π0.7: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities'
   arxiv: '2604.15483'
-  url: https://arxiv.org/abs/2604.15483
+  url: https://arxiv.org/pdf/2604.15483
   institution: Physical Intelligence
   venue: arXiv 2026
   domain: robot
@@ -856,7 +856,7 @@
   featured: true
 - title: Long-Horizon Manipulation via Trace-Conditioned VLA Planning
   arxiv: '2604.21924'
-  url: https://arxiv.org/abs/2604.21924
+  url: https://arxiv.org/pdf/2604.21924
   institution: NVIDIA, UCSD
   venue: arXiv 2026
   domain: robot
@@ -865,7 +865,7 @@
   date: '2026-04-23'
 - title: 'Libra-VLA: Achieving Learning Equilibrium via Asynchronous Coarse-to-Fine Dual-System'
   arxiv: '2604.24921'
-  url: https://arxiv.org/abs/2604.24921
+  url: https://arxiv.org/pdf/2604.24921
   institution: BUAA
   venue: arXiv 2026
   domain: robot
@@ -874,7 +874,7 @@
   date: '2026-04-27'
 - title: 'Walk With Me: Long-Horizon Social Navigation for Human-Centric Outdoor Assistance'
   arxiv: '2604.26839'
-  url: https://arxiv.org/abs/2604.26839
+  url: https://arxiv.org/pdf/2604.26839
   institution: Xiaomi, Tsinghua, Fudan, WHU
   venue: arXiv 2026
   domain: robot
@@ -883,7 +883,7 @@
   date: '2026-04-29'
 - title: 'OAT: Ordered Action Tokenization'
   arxiv: '2602.04215'
-  url: https://arxiv.org/abs/2602.04215
+  url: https://arxiv.org/pdf/2602.04215
   institution: Harvard, Stanford
   venue: arXiv 2026
   domain: robot
@@ -892,7 +892,7 @@
   date: '2026-02-04'
 - title: 'ActionCodec: What Makes for Good Action Tokenizers'
   arxiv: '2602.15397'
-  url: https://arxiv.org/abs/2602.15397
+  url: https://arxiv.org/pdf/2602.15397
   institution: Tsinghua, Fudan
   venue: arXiv 2026
   domain: robot
@@ -901,7 +901,7 @@
   date: '2026-02-17'
 - title: 'VQ-BeT: Behavior Generation with Latent Actions'
   arxiv: '2403.03181'
-  url: https://arxiv.org/abs/2403.03181
+  url: https://arxiv.org/pdf/2403.03181
   institution: NYU
   venue: arXiv 2024
   domain: robot
@@ -910,7 +910,7 @@
   date: '2024-03-05'
 - title: 'RDT-2: Scaling UMI Data with RVQ'
   arxiv: '2602.03310'
-  url: https://arxiv.org/abs/2602.03310
+  url: https://arxiv.org/pdf/2602.03310
   institution: Tsinghua
   venue: arXiv 2026
   domain: robot
@@ -919,7 +919,7 @@
   date: '2026-02-03'
 - title: 'NIAF: Neural Implicit Action Fields'
   arxiv: '2603.01766'
-  url: https://arxiv.org/abs/2603.01766
+  url: https://arxiv.org/pdf/2603.01766
   institution: Alibaba, Nanjing Univ, XJTU
   venue: arXiv 2026
   domain: robot
@@ -928,7 +928,7 @@
   date: '2026-03-02'
 - title: 'FASTer: Efficient Autoregressive VLA via Neural Action Tokenization'
   arxiv: '2512.04952'
-  url: https://arxiv.org/abs/2512.04952
+  url: https://arxiv.org/pdf/2512.04952
   institution: Tsinghua, Fudan, Galaxea AI
   venue: arXiv 2025
   domain: robot
@@ -937,7 +937,7 @@
   date: '2025-12-04'
 - title: 'LatBot: Distilling Universal Latent Actions for VLA'
   arxiv: '2511.23034'
-  url: https://arxiv.org/abs/2511.23034
+  url: https://arxiv.org/pdf/2511.23034
   institution: CAS, MSRA
   venue: arXiv 2025
   domain: robot
@@ -946,7 +946,7 @@
   date: '2025-11-28'
 - title: 'World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy'
   arxiv: '2602.06508'
-  url: https://arxiv.org/abs/2602.06508
+  url: https://arxiv.org/pdf/2602.06508
   institution: NUS
   venue: arXiv 2026
   domain: robot
@@ -955,7 +955,7 @@
   date: '2026-02-06'
 - title: 'DreamDojo: Generalist Robot World Model from Human Videos'
   arxiv: '2602.06949'
-  url: https://arxiv.org/abs/2602.06949
+  url: https://arxiv.org/pdf/2602.06949
   institution: NVIDIA
   venue: arXiv 2026
   domain: robot
@@ -964,7 +964,7 @@
   date: '2026-02-06'
 - title: 'RISE: Self-Improving Robot Policy with Compositional World Model'
   arxiv: '2602.11075'
-  url: https://arxiv.org/abs/2602.11075
+  url: https://arxiv.org/pdf/2602.11075
   institution: CUHK, Kinetix AI, HKU, Shanghai Innovation Institute, Horizon Robotics, Tsinghua
   venue: arXiv 2026
   domain: robot
@@ -978,7 +978,7 @@
   project: https://opendrivelab.com/RISE/
 - title: 'VLAW: Iterative Co-Improvement of VLA Policy and World Model'
   arxiv: '2602.12063'
-  url: https://arxiv.org/abs/2602.12063
+  url: https://arxiv.org/pdf/2602.12063
   institution: Stanford, Tsinghua
   venue: arXiv 2026
   domain: robot
@@ -987,7 +987,7 @@
   date: '2026-02-12'
 - title: 'WoVR: World Models as Reliable Simulators for Post-Training VLA with RL'
   arxiv: '2602.13977'
-  url: https://arxiv.org/abs/2602.13977
+  url: https://arxiv.org/pdf/2602.13977
   institution: Tsinghua, CASIA
   venue: arXiv 2026
   domain: robot
@@ -996,7 +996,7 @@
   date: '2026-02-15'
 - title: 'NORA-1.5: VLA with World Model and Action-based Preference Rewards'
   arxiv: '2511.14659'
-  url: https://arxiv.org/abs/2511.14659
+  url: https://arxiv.org/pdf/2511.14659
   institution: NTU
   venue: arXiv 2025
   domain: robot
@@ -1005,7 +1005,7 @@
   date: '2025-11-18'
 - title: World Action Models are Zero-shot Policies (DreamZero)
   arxiv: '2602.15922'
-  url: https://arxiv.org/abs/2602.15922
+  url: https://arxiv.org/pdf/2602.15922
   institution: NVIDIA
   venue: arXiv 2026
   domain: robot
@@ -1014,7 +1014,7 @@
   date: '2026-02-17'
 - title: 'RoboScape-R: Unified Reward-Observation World Models for RL'
   arxiv: '2512.03556'
-  url: https://arxiv.org/abs/2512.03556
+  url: https://arxiv.org/pdf/2512.03556
   institution: Tsinghua
   venue: arXiv 2025
   domain: robot
@@ -1023,7 +1023,7 @@
   date: '2025-12-03'
 - title: 'Beyond Dense Futures: World Models as Structured Planners for Robotic Manipulation'
   arxiv: '2603.12553'
-  url: https://arxiv.org/abs/2603.12553
+  url: https://arxiv.org/pdf/2603.12553
   institution: USTC
   venue: arXiv 2026
   domain: robot
@@ -1032,7 +1032,7 @@
   date: '2026-03-13'
 - title: 'RoboStereo: Dual-Tower 4D Embodied World Models for Unified Policy Optimization'
   arxiv: '2603.12639'
-  url: https://arxiv.org/abs/2603.12639
+  url: https://arxiv.org/pdf/2603.12639
   institution: Tsinghua, HKUST
   venue: arXiv 2026
   domain: robot
@@ -1041,7 +1041,7 @@
   date: '2026-03-13'
 - title: 'Veo-Act: How Far Can Frontier Video Models Advance Generalizable Robot Manipulation?'
   arxiv: '2604.04502'
-  url: https://arxiv.org/abs/2604.04502
+  url: https://arxiv.org/pdf/2604.04502
   institution: Tsinghua
   venue: arXiv 2026
   domain: robot
@@ -1050,7 +1050,7 @@
   date: '2026-04-06'
 - title: 'UniT: Toward a Unified Physical Language for Human-to-Humanoid Policy Learning and World Modeling'
   arxiv: '2604.19734'
-  url: https://arxiv.org/abs/2604.19734
+  url: https://arxiv.org/pdf/2604.19734
   institution: XPeng, Tsinghua, HKU
   venue: arXiv 2026
   domain: robot
@@ -1059,7 +1059,7 @@
   date: '2026-04-21'
 - title: 'X-WAM: Unified 4D World Action Modeling from Video Priors with Asynchronous Denoising'
   arxiv: '2604.26694'
-  url: https://arxiv.org/abs/2604.26694
+  url: https://arxiv.org/pdf/2604.26694
   institution: Xiaomi, Tsinghua, PKU, CASIA
   venue: arXiv 2026
   domain: robot
@@ -1068,7 +1068,7 @@
   date: '2026-04-29'
 - title: 'SRPO: Self-Referential Policy Optimization for VLA'
   arxiv: '2511.15605'
-  url: https://arxiv.org/abs/2511.15605
+  url: https://arxiv.org/pdf/2511.15605
   institution: Fudan, Tongji
   venue: arXiv 2025
   domain: robot
@@ -1077,7 +1077,7 @@
   date: '2025-11-19'
 - title: 'πRL: Online RL Fine-tuning for Flow-based VLA'
   arxiv: '2510.25889'
-  url: https://arxiv.org/abs/2510.25889
+  url: https://arxiv.org/pdf/2510.25889
   institution: Tsinghua
   venue: arXiv 2025
   domain: robot
@@ -1086,7 +1086,7 @@
   date: '2025-10-29'
 - title: Reinforcing Action Policies by Prophesying
   arxiv: '2511.20633'
-  url: https://arxiv.org/abs/2511.20633
+  url: https://arxiv.org/pdf/2511.20633
   institution: Fudan
   venue: arXiv 2025
   domain: robot
@@ -1095,7 +1095,7 @@
   date: '2025-11-25'
 - title: Alleviating Sparse Rewards in Flow-Based GRPO
   arxiv: '2602.06422'
-  url: https://arxiv.org/abs/2602.06422
+  url: https://arxiv.org/pdf/2602.06422
   institution: ZJU
   venue: arXiv 2026
   domain: robot
@@ -1104,7 +1104,7 @@
   date: '2026-02-06'
 - title: 'PhyCritic: Multimodal Critic Models for Physical AI'
   arxiv: '2602.11124'
-  url: https://arxiv.org/abs/2602.11124
+  url: https://arxiv.org/pdf/2602.11124
   institution: UMD, NVIDIA
   venue: arXiv 2026
   domain: robot
@@ -1113,7 +1113,7 @@
   date: '2026-02-11'
 - title: 'Beyond VLM-Based Rewards: Diffusion-Native Latent Reward Modeling'
   arxiv: '2602.11146'
-  url: https://arxiv.org/abs/2602.11146
+  url: https://arxiv.org/pdf/2602.11146
   institution: HKUST, Huawei, Tsinghua
   venue: arXiv 2026
   domain: robot
@@ -1122,7 +1122,7 @@
   date: '2026-02-11'
 - title: Unified RL and Imitation Learning for VLMs
   arxiv: '2510.19307'
-  url: https://arxiv.org/abs/2510.19307
+  url: https://arxiv.org/pdf/2510.19307
   institution: NVIDIA, KAIST
   venue: arXiv 2025
   domain: robot
@@ -1131,7 +1131,7 @@
   date: '2025-10-22'
 - title: Modular Safety Guardrails for FM-Enabled Robots
   arxiv: '2602.04056'
-  url: https://arxiv.org/abs/2602.04056
+  url: https://arxiv.org/pdf/2602.04056
   institution: Purdue, UMich
   venue: arXiv 2026
   domain: robot
@@ -1140,7 +1140,7 @@
   date: '2026-02-03'
 - title: Action Hallucination in Generative VLA Models
   arxiv: '2602.06339'
-  url: https://arxiv.org/abs/2602.06339
+  url: https://arxiv.org/pdf/2602.06339
   institution: NUS
   venue: arXiv 2026
   domain: robot
@@ -1149,7 +1149,7 @@
   date: '2026-02-06'
 - title: 'π-StepNFT: Wider Space Needs Finer Steps in Online RL for Flow-based VLAs'
   arxiv: '2603.02083'
-  url: https://arxiv.org/abs/2603.02083
+  url: https://arxiv.org/pdf/2603.02083
   institution: GigaAI, CASIA, Tsinghua, Edinburgh, UCL
   venue: arXiv 2026
   domain: robot
@@ -1158,7 +1158,7 @@
   date: '2026-03-02'
 - title: 'DiffusionNFT: Online Diffusion Reinforcement with Forward Process'
   arxiv: '2509.16117'
-  url: https://arxiv.org/abs/2509.16117
+  url: https://arxiv.org/pdf/2509.16117
   institution: Tsinghua, NVIDIA, Stanford
   venue: arXiv 2025
   domain: robot
@@ -1167,7 +1167,7 @@
   date: '2025-09-19'
 - title: 'RARRL: Resource-Aware Reasoning via RL for Embodied Robotic Decision-Making'
   arxiv: '2603.16673'
-  url: https://arxiv.org/abs/2603.16673
+  url: https://arxiv.org/pdf/2603.16673
   institution: CMU, Harvard, MIT, Cornell, Tsinghua, PKU
   venue: arXiv 2026
   domain: robot
@@ -1176,7 +1176,7 @@
   date: '2026-03-17'
 - title: 'RL Token: Bootstrapping Online RL with Vision-Language-Action Models'
   arxiv: '2604.23073'
-  url: https://arxiv.org/abs/2604.23073
+  url: https://arxiv.org/pdf/2604.23073
   institution: Physical Intelligence
   venue: arXiv 2026
   domain: robot
@@ -1185,7 +1185,7 @@
   date: '2026-04-24'
 - title: 'LaST-R1: Reinforcing Robotic Manipulation via Adaptive Physical Latent Reasoning'
   arxiv: '2604.28192'
-  url: https://arxiv.org/abs/2604.28192
+  url: https://arxiv.org/pdf/2604.28192
   institution: PKU, CUHK, HKU
   venue: arXiv 2026
   domain: robot
@@ -1194,7 +1194,7 @@
   date: '2026-04-30'
 - title: 'Towards Generalizable Robotic Data Flywheel: High-Dimensional Factorization and Composition'
   arxiv: '2603.25583'
-  url: https://arxiv.org/abs/2603.25583
+  url: https://arxiv.org/pdf/2603.25583
   institution: ByteDance Seed
   venue: arXiv 2026
   domain: robot
@@ -1203,7 +1203,7 @@
   date: '2026-03-26'
 - title: 'IGen: Scalable Data Generation from Open-World Images'
   arxiv: '2512.01773'
-  url: https://arxiv.org/abs/2512.01773
+  url: https://arxiv.org/pdf/2512.01773
   institution: Tsinghua, HKU
   venue: arXiv 2025
   domain: robot
@@ -1212,7 +1212,7 @@
   date: '2025-12-01'
 - title: 'RoboWheel: Data Engine from Real-World Human Demonstrations'
   arxiv: '2512.02729'
-  url: https://arxiv.org/abs/2512.02729
+  url: https://arxiv.org/pdf/2512.02729
   institution: Tsinghua
   venue: arXiv 2025
   domain: robot
@@ -1221,7 +1221,7 @@
   date: '2025-12-02'
 - title: 'In-N-On: Scaling Egocentric Manipulation with Wild+On-task Data'
   arxiv: '2511.15704'
-  url: https://arxiv.org/abs/2511.15704
+  url: https://arxiv.org/pdf/2511.15704
   institution: UCSD
   venue: arXiv 2025
   domain: robot
@@ -1230,7 +1230,7 @@
   date: '2025-11-19'
 - title: Scalable VLA Pretraining with Real-Life Human Activity Videos
   arxiv: '2510.21571'
-  url: https://arxiv.org/abs/2510.21571
+  url: https://arxiv.org/pdf/2510.21571
   institution: Tsinghua, MSRA
   venue: arXiv 2025
   domain: robot
@@ -1239,7 +1239,7 @@
   date: '2025-10-24'
 - title: 'TraceGen: World Modeling in 3D Trace Space'
   arxiv: '2511.21690'
-  url: https://arxiv.org/abs/2511.21690
+  url: https://arxiv.org/pdf/2511.21690
   institution: UMD, NYU
   venue: arXiv 2025
   domain: robot
@@ -1248,7 +1248,7 @@
   date: '2025-11-26'
 - title: How Do VLAs Effectively Inherit from VLMs?
   arxiv: '2511.06619'
-  url: https://arxiv.org/abs/2511.06619
+  url: https://arxiv.org/pdf/2511.06619
   institution: MSRA
   venue: arXiv 2025
   domain: robot
@@ -1257,7 +1257,7 @@
   date: '2025-11-10'
 - title: 'LAP: Language-Action Pre-Training for Zero-shot Cross-Embodiment'
   arxiv: '2602.10556'
-  url: https://arxiv.org/abs/2602.10556
+  url: https://arxiv.org/pdf/2602.10556
   institution: Princeton, Physical Intelligence
   venue: arXiv 2026
   domain: robot
@@ -1266,7 +1266,7 @@
   date: '2026-02-11'
 - title: 'InternData-A1: High-Fidelity Synthetic Data for Generalist Policy'
   arxiv: '2511.16651'
-  url: https://arxiv.org/abs/2511.16651
+  url: https://arxiv.org/pdf/2511.16651
   institution: Shanghai AI Lab, PKU
   venue: arXiv 2025
   domain: robot
@@ -1275,7 +1275,7 @@
   date: '2025-11-20'
 - title: 'SAGE: Scalable Agentic 3D Scene Generation for Embodied AI'
   arxiv: '2602.10116'
-  url: https://arxiv.org/abs/2602.10116
+  url: https://arxiv.org/pdf/2602.10116
   institution: NVIDIA, UIUC
   venue: arXiv 2026
   domain: robot
@@ -1284,7 +1284,7 @@
   date: '2026-02-10'
 - title: 'EmbodiedMidtrain: Bridging the Gap between Vision-Language Models and Vision-Language-Action Models via Mid-training'
   arxiv: '2604.20012'
-  url: https://arxiv.org/abs/2604.20012
+  url: https://arxiv.org/pdf/2604.20012
   institution: Bosch, CMU
   venue: arXiv 2026
   domain: robot
@@ -1293,7 +1293,7 @@
   date: '2026-04-21'
 - title: 'VLM²: Vision-Language Memory for Spatial Reasoning'
   arxiv: '2511.20644'
-  url: https://arxiv.org/abs/2511.20644
+  url: https://arxiv.org/pdf/2511.20644
   institution: SUNY Buffalo
   venue: arXiv 2025
   domain: general
@@ -1302,7 +1302,7 @@
   date: '2025-11-25'
 - title: 'MoE3D: MoE meets Multi-Modal 3D Understanding'
   arxiv: '2511.22103'
-  url: https://arxiv.org/abs/2511.22103
+  url: https://arxiv.org/pdf/2511.22103
   institution: NUDT, Shanghai AI Lab, CUHK, ShanghaiTech
   venue: arXiv 2025
   domain: general
@@ -1311,7 +1311,7 @@
   date: '2025-11-27'
 - title: 'DynamicVerse: Physically-Aware Multimodal 4D World Modeling'
   arxiv: '2512.03000'
-  url: https://arxiv.org/abs/2512.03000
+  url: https://arxiv.org/pdf/2512.03000
   institution: XMU, CUHK, Meta
   venue: arXiv 2025
   domain: general
@@ -1320,7 +1320,7 @@
   date: '2025-12-02'
 - title: '4DLangVGGT: 4D Language-Visual Geometry Grounded Transformer'
   arxiv: '2512.05060'
-  url: https://arxiv.org/abs/2512.05060
+  url: https://arxiv.org/pdf/2512.05060
   institution: HUST
   venue: arXiv 2025
   domain: general
@@ -1329,7 +1329,7 @@
   date: '2025-12-04'
 - title: 'G²VLM: Geometry Grounded VLM'
   arxiv: '2511.21688'
-  url: https://arxiv.org/abs/2511.21688
+  url: https://arxiv.org/pdf/2511.21688
   institution: Shanghai AI Lab
   venue: arXiv 2025
   domain: general
@@ -1338,7 +1338,7 @@
   date: '2025-11-26'
 - title: Scaling Spatial Intelligence with Multimodal Foundation Models
   arxiv: '2511.13719'
-  url: https://arxiv.org/abs/2511.13719
+  url: https://arxiv.org/pdf/2511.13719
   institution: SenseTime, NTU
   venue: arXiv 2025
   domain: general
@@ -1347,7 +1347,7 @@
   date: '2025-11-17'
 - title: 'Forging Spatial Intelligence: Roadmap'
   arxiv: '2512.24385'
-  url: https://arxiv.org/abs/2512.24385
+  url: https://arxiv.org/pdf/2512.24385
   institution: ZJU, NUS
   venue: arXiv 2025
   domain: general
@@ -1356,7 +1356,7 @@
   date: '2025-12-30'
 - title: 'SpatialTree: How Spatial Abilities Branch Out in MLLMs'
   arxiv: '2512.20617'
-  url: https://arxiv.org/abs/2512.20617
+  url: https://arxiv.org/pdf/2512.20617
   institution: ZJU, ByteDance
   venue: arXiv 2025
   domain: general
@@ -1365,7 +1365,7 @@
   date: '2025-12-23'
 - title: '4D-RGPT: Region-level 4D Understanding'
   arxiv: '2512.17012'
-  url: https://arxiv.org/abs/2512.17012
+  url: https://arxiv.org/pdf/2512.17012
   institution: NVIDIA
   venue: arXiv 2025
   domain: general
@@ -1374,7 +1374,7 @@
   date: '2025-12-18'
 - title: 'Motion4D: 3D-Consistent Motion and Semantics for 4D Scene Understanding'
   arxiv: '2512.03601'
-  url: https://arxiv.org/abs/2512.03601
+  url: https://arxiv.org/pdf/2512.03601
   institution: NUS
   venue: arXiv 2025
   domain: general
@@ -1383,7 +1383,7 @@
   date: '2025-12-03'
 - title: 'SAM 3D: 3Dfy Anything in Images'
   arxiv: '2511.16624'
-  url: https://arxiv.org/abs/2511.16624
+  url: https://arxiv.org/pdf/2511.16624
   institution: Meta AI
   venue: arXiv 2025
   domain: general
@@ -1392,7 +1392,7 @@
   date: '2025-11-20'
 - title: 'PixelRefer: Unified Spatio-Temporal Object Referring'
   arxiv: '2510.23603'
-  url: https://arxiv.org/abs/2510.23603
+  url: https://arxiv.org/pdf/2510.23603
   institution: ZJU, Alibaba DAMO
   venue: arXiv 2025
   domain: general
@@ -1401,7 +1401,7 @@
   date: '2025-10-27'
 - title: Revisiting Multimodal Positional Encoding in VLMs
   arxiv: '2510.23095'
-  url: https://arxiv.org/abs/2510.23095
+  url: https://arxiv.org/pdf/2510.23095
   institution: Alibaba
   venue: arXiv 2025
   domain: general
@@ -1410,7 +1410,7 @@
   date: '2025-10-27'
 - title: 'V-DPM: 4D Video Reconstruction with Dynamic Point Maps'
   arxiv: '2601.09499'
-  url: https://arxiv.org/abs/2601.09499
+  url: https://arxiv.org/pdf/2601.09499
   institution: Univ of Oxford
   venue: arXiv 2026
   domain: general
@@ -1419,7 +1419,7 @@
   date: '2026-01-14'
 - title: 'Generation Models Know Space: Unleashing Implicit 3D Priors for Scene Understanding'
   arxiv: '2603.19235'
-  url: https://arxiv.org/abs/2603.19235
+  url: https://arxiv.org/pdf/2603.19235
   institution: HUST, Baidu
   venue: arXiv 2026
   domain: general
@@ -1428,7 +1428,7 @@
   date: '2026-03-19'
 - title: 'SceneScribe-1M: A Large-Scale Video Dataset with Comprehensive Geometric and Semantic Annotations'
   arxiv: '2604.07990'
-  url: https://arxiv.org/abs/2604.07990
+  url: https://arxiv.org/pdf/2604.07990
   institution: Meta AI, Oxford, SJTU
   venue: arXiv 2026
   domain: general
@@ -1437,7 +1437,7 @@
   date: '2026-04-10'
 - title: 'Insight-V++: Towards Advanced Long-Chain Visual Reasoning with Multimodal Large Language Models'
   arxiv: '2603.18118'
-  url: https://arxiv.org/abs/2603.18118
+  url: https://arxiv.org/pdf/2603.18118
   institution: NTU, Tencent, Tsinghua
   venue: arXiv 2026
   domain: general
@@ -1446,7 +1446,7 @@
   date: '2026-03-18'
 - title: 'ThinkMorph: Emergent Properties in Multimodal Interleaved CoT'
   arxiv: '2510.27492'
-  url: https://arxiv.org/abs/2510.27492
+  url: https://arxiv.org/pdf/2510.27492
   institution: NUS, ZJU, UW
   venue: arXiv 2025
   domain: general
@@ -1455,7 +1455,7 @@
   date: '2025-10-30'
 - title: 'LaST₀: Latent Spatio-Temporal CoT for Robotic VLA'
   arxiv: '2601.05248'
-  url: https://arxiv.org/abs/2601.05248
+  url: https://arxiv.org/pdf/2601.05248
   institution: PKU, CUHK
   venue: arXiv 2026
   domain: general
@@ -1464,7 +1464,7 @@
   date: '2026-01-08'
 - title: 'Mull-Tokens: Modality-Agnostic Latent Thinking'
   arxiv: '2512.10941'
-  url: https://arxiv.org/abs/2512.10941
+  url: https://arxiv.org/pdf/2512.10941
   institution: Google, Stanford, BU
   venue: arXiv 2025
   domain: general
@@ -1473,7 +1473,7 @@
   date: '2025-12-11'
 - title: 'Chain-of-Visual-Thought: Teaching VLMs with Continuous Visual Tokens'
   arxiv: '2511.19418'
-  url: https://arxiv.org/abs/2511.19418
+  url: https://arxiv.org/pdf/2511.19418
   institution: UC Berkeley
   venue: arXiv 2025
   domain: general
@@ -1482,7 +1482,7 @@
   date: '2025-11-24'
 - title: 'SwimBird: Switchable Reasoning Mode in Hybrid Autoregressive MLLMs'
   arxiv: '2602.06040'
-  url: https://arxiv.org/abs/2602.06040
+  url: https://arxiv.org/pdf/2602.06040
   institution: HUST, Alibaba
   venue: arXiv 2026
   domain: general
@@ -1491,7 +1491,7 @@
   date: '2026-02-05'
 - title: 'COCONUT: Training LLMs to Reason in Continuous Latent Space'
   arxiv: '2412.06769'
-  url: https://arxiv.org/abs/2412.06769
+  url: https://arxiv.org/pdf/2412.06769
   institution: Meta FAIR, UCSD
   venue: arXiv 2024
   domain: general
@@ -1500,7 +1500,7 @@
   date: '2024-12-09'
 - title: 'Unifying Perception and Action: Implicit Visual CoT'
   arxiv: '2511.19859'
-  url: https://arxiv.org/abs/2511.19859
+  url: https://arxiv.org/pdf/2511.19859
   institution: Nanjing Univ
   venue: arXiv 2025
   domain: general
@@ -1509,7 +1509,7 @@
   date: '2025-11-25'
 - title: 'VideoAuto-R1: Video Auto Reasoning (Thinking Once, Answering Twice)'
   arxiv: '2601.05175'
-  url: https://arxiv.org/abs/2601.05175
+  url: https://arxiv.org/pdf/2601.05175
   institution: Meta, KAUST
   venue: arXiv 2026
   domain: general
@@ -1518,7 +1518,7 @@
   date: '2026-01-08'
 - title: 'Thinking in Text and Images: Interleaved Vision-Language Reasoning Traces for Long-Horizon Robot Manipulation'
   arxiv: '2605.00438'
-  url: https://arxiv.org/abs/2605.00438
+  url: https://arxiv.org/pdf/2605.00438
   institution: Xiaomi, Tsinghua, BIT
   venue: arXiv 2026
   domain: general
@@ -1527,7 +1527,7 @@
   date: '2026-05-01'
 - title: 'VL-JEPA: Joint Embedding Predictive Architecture for Vision-language'
   arxiv: '2512.10942'
-  url: https://arxiv.org/abs/2512.10942
+  url: https://arxiv.org/pdf/2512.10942
   institution: HKUST, Meta FAIR
   venue: arXiv 2025
   domain: general
@@ -1536,7 +1536,7 @@
   date: '2025-12-11'
 - title: 'BAGEL: Emerging Properties in Unified Multimodal Pretraining'
   arxiv: '2505.14683'
-  url: https://arxiv.org/abs/2505.14683
+  url: https://arxiv.org/pdf/2505.14683
   institution: ByteDance
   venue: arXiv 2025
   domain: general
@@ -1545,7 +1545,7 @@
   date: '2025-05-20'
 - title: 'CLI: Dynamic Cross-Layer Injection for Deep VL Fusion'
   arxiv: '2601.10710'
-  url: https://arxiv.org/abs/2601.10710
+  url: https://arxiv.org/pdf/2601.10710
   institution: Ant Group, Tongji
   venue: arXiv 2026
   domain: general
@@ -1554,7 +1554,7 @@
   date: '2026-01-15'
 - title: 'LightFusion: Double Fusion for Unified Multimodal'
   arxiv: '2510.22946'
-  url: https://arxiv.org/abs/2510.22946
+  url: https://arxiv.org/pdf/2510.22946
   institution: UCSC, ByteDance
   venue: arXiv 2025
   domain: general
@@ -1563,7 +1563,7 @@
   date: '2025-10-27'
 - title: Qwen3-VL Technical Report
   arxiv: '2511.21631'
-  url: https://arxiv.org/abs/2511.21631
+  url: https://arxiv.org/pdf/2511.21631
   institution: Alibaba
   venue: arXiv 2025
   domain: general
@@ -1572,7 +1572,7 @@
   date: '2025-11-26'
 - title: 'SAM 3: Segment Anything with Concepts'
   arxiv: '2511.16719'
-  url: https://arxiv.org/abs/2511.16719
+  url: https://arxiv.org/pdf/2511.16719
   institution: Meta AI
   venue: arXiv 2025
   domain: general
@@ -1581,7 +1581,7 @@
   date: '2025-11-20'
 - title: 'Rethinking Generative Image Pretraining: Scaling Next-Pixel Prediction'
   arxiv: '2511.08704'
-  url: https://arxiv.org/abs/2511.08704
+  url: https://arxiv.org/pdf/2511.08704
   institution: Google
   venue: arXiv 2025
   domain: general
@@ -1590,7 +1590,7 @@
   date: '2025-11-11'
 - title: 'DeepSeek-OCR 2: Visual Causal Flow'
   arxiv: '2601.20552'
-  url: https://arxiv.org/abs/2601.20552
+  url: https://arxiv.org/pdf/2601.20552
   institution: DeepSeek AI
   venue: arXiv 2026
   domain: general
@@ -1599,7 +1599,7 @@
   date: '2026-01-28'
 - title: 'Efficient Training of Diffusion MoE: A Practical Recipe'
   arxiv: '2512.01252'
-  url: https://arxiv.org/abs/2512.01252
+  url: https://arxiv.org/pdf/2512.01252
   institution: ByteDance
   venue: arXiv 2025
   domain: general
@@ -1608,7 +1608,7 @@
   date: '2025-12-01'
 - title: 'MindGPT-4ov: Enhanced MLLM via Multi-Stage Post-Training'
   arxiv: '2512.02895'
-  url: https://arxiv.org/abs/2512.02895
+  url: https://arxiv.org/pdf/2512.02895
   institution: Li Auto
   venue: arXiv 2025
   domain: general
@@ -1617,7 +1617,7 @@
   date: '2025-12-02'
 - title: 'Beyond Language Modeling: An Exploration of Multimodal Pretraining'
   arxiv: '2603.03276'
-  url: https://arxiv.org/abs/2603.03276
+  url: https://arxiv.org/pdf/2603.03276
   institution: Meta AI, NYU
   venue: arXiv 2026
   domain: general
@@ -1626,7 +1626,7 @@
   date: '2026-03-03'
 - title: 'Vero: An Open RL Recipe for General Visual Reasoning'
   arxiv: '2604.04917'
-  url: https://arxiv.org/abs/2604.04917
+  url: https://arxiv.org/pdf/2604.04917
   institution: Princeton
   venue: arXiv 2026
   domain: general
@@ -1635,7 +1635,7 @@
   date: '2026-04-06'
 - title: 'S-GRPO: Unified Post-Training for Large Vision-Language Models'
   arxiv: '2604.16557'
-  url: https://arxiv.org/abs/2604.16557
+  url: https://arxiv.org/pdf/2604.16557
   institution: Tencent
   venue: arXiv 2026
   domain: general
@@ -1644,7 +1644,7 @@
   date: '2026-04-17'
 - title: End-to-End Autoregressive Image Generation with 1D Semantic Tokenizer
   arxiv: '2605.00503'
-  url: https://arxiv.org/abs/2605.00503
+  url: https://arxiv.org/pdf/2605.00503
   institution: ByteDance, Stanford, Caltech
   venue: arXiv 2026
   domain: general
@@ -1653,7 +1653,7 @@
   date: '2026-05-01'
 - title: 'FASTER: Rethinking Real-Time Flow VLAs'
   arxiv: '2603.19199'
-  url: https://arxiv.org/abs/2603.19199
+  url: https://arxiv.org/pdf/2603.19199
   institution: HKU, ACE Robotics
   venue: arXiv 2026
   domain: general
@@ -1662,7 +1662,7 @@
   date: '2026-03-19'
 - title: 'Beyond Attention Magnitude: Leveraging Inter-layer Rank Consistency for Efficient Vision-Language-Action Models'
   arxiv: '2603.24941'
-  url: https://arxiv.org/abs/2603.24941
+  url: https://arxiv.org/pdf/2603.24941
   institution: Fudan
   venue: arXiv 2026
   domain: general
@@ -1671,7 +1671,7 @@
   date: '2026-03-26'
 - title: 'VLA-Perf: Demystifying VLA Inference Performance'
   arxiv: '2602.18397'
-  url: https://arxiv.org/abs/2602.18397
+  url: https://arxiv.org/pdf/2602.18397
   institution: NVIDIA
   venue: arXiv 2026
   domain: general
@@ -1680,7 +1680,7 @@
   date: '2026-02-20'
 - title: 'PSA: Pyramid Sparse Attention for Efficient Video'
   arxiv: '2512.04025'
-  url: https://arxiv.org/abs/2512.04025
+  url: https://arxiv.org/pdf/2512.04025
   institution: Monash
   venue: arXiv 2025
   domain: general
@@ -1689,7 +1689,7 @@
   date: '2025-12-03'
 - title: 'Blink: Dynamic Visual Token Resolution'
   arxiv: '2512.10548'
-  url: https://arxiv.org/abs/2512.10548
+  url: https://arxiv.org/pdf/2512.10548
   institution: CAS, Baidu
   venue: arXiv 2025
   domain: general
@@ -1698,7 +1698,7 @@
   date: '2025-12-11'
 - title: 'ApET: Approximation-Error Guided Token Compression'
   arxiv: '2602.19870'
-  url: https://arxiv.org/abs/2602.19870
+  url: https://arxiv.org/pdf/2602.19870
   institution: SIAT, PCL
   venue: arXiv 2026
   domain: general
@@ -1707,7 +1707,7 @@
   date: '2026-02-23'
 - title: 'AstraNav-Memory: Contexts Compression for Long Memory'
   arxiv: '2512.21627'
-  url: https://arxiv.org/abs/2512.21627
+  url: https://arxiv.org/pdf/2512.21627
   institution: Alibaba, Tsinghua, PKU
   venue: arXiv 2025
   domain: general
@@ -1716,7 +1716,7 @@
   date: '2025-12-25'
 - title: Efficient Multi-Camera Tokenization with Triplanes
   arxiv: '2506.12251'
-  url: https://arxiv.org/abs/2506.12251
+  url: https://arxiv.org/pdf/2506.12251
   institution: NVIDIA, Stanford
   venue: arXiv 2025
   domain: general
@@ -1725,7 +1725,7 @@
   date: '2025-06-13'
 - title: Towards Efficient Multi-Camera Encoding for E2E Driving
   arxiv: '2512.10947'
-  url: https://arxiv.org/abs/2512.10947
+  url: https://arxiv.org/pdf/2512.10947
   institution: USC, Stanford, NVIDIA
   venue: arXiv 2025
   domain: general
@@ -1734,7 +1734,7 @@
   date: '2025-12-11'
 - title: How Many Tokens Do 3D Point Cloud Transformer Architectures Really Need?
   arxiv: '2511.05449'
-  url: https://arxiv.org/abs/2511.05449
+  url: https://arxiv.org/pdf/2511.05449
   institution: DFKI
   venue: arXiv 2025
   domain: general
@@ -1743,7 +1743,7 @@
   date: '2025-11-07'
 - title: 'Token Merging: Your ViT But Faster'
   arxiv: '2210.09461'
-  url: https://arxiv.org/abs/2210.09461
+  url: https://arxiv.org/pdf/2210.09461
   institution: Georgia Tech, Meta AI
   venue: ICLR 2023
   domain: general
@@ -1752,7 +1752,7 @@
   date: '2022-10-17'
 - title: 'FASTer: Focal Token Acquiring-and-Scaling Transformer for Long-term 3D Object Detection'
   arxiv: '2503.01899'
-  url: https://arxiv.org/abs/2503.01899
+  url: https://arxiv.org/pdf/2503.01899
   institution: HUST
   venue: arXiv 2025
   domain: general
@@ -1761,7 +1761,7 @@
   date: '2025-02-28'
 - title: 'A Frame is Worth One Token: Efficient Generative World Modeling with Delta Tokens'
   arxiv: '2604.04913'
-  url: https://arxiv.org/abs/2604.04913
+  url: https://arxiv.org/pdf/2604.04913
   institution: Amazon, JHU
   venue: arXiv 2026
   domain: general
@@ -1770,7 +1770,7 @@
   date: '2026-04-06'
 - title: 'PAI-Bench: A Comprehensive Benchmark For Physical AI'
   arxiv: '2512.01989'
-  url: https://arxiv.org/abs/2512.01989
+  url: https://arxiv.org/pdf/2512.01989
   institution: Georgia Tech, CMU
   venue: arXiv 2025
   domain: general
@@ -1779,7 +1779,7 @@
   date: '2025-12-01'
 - title: 'ProPhy: Progressive Physical Alignment for Dynamic World Simulation'
   arxiv: '2512.05564'
-  url: https://arxiv.org/abs/2512.05564
+  url: https://arxiv.org/pdf/2512.05564
   institution: SYSU, PCL
   venue: arXiv 2025
   domain: general
@@ -1788,7 +1788,7 @@
   date: '2025-12-05'
 - title: 'PICABench: How Far from Physically Realistic Image Editing?'
   arxiv: '2510.17681'
-  url: https://arxiv.org/abs/2510.17681
+  url: https://arxiv.org/pdf/2510.17681
   institution: SJTU, Shanghai AI Lab, CUHK
   venue: arXiv 2025
   domain: general
@@ -1797,7 +1797,7 @@
   date: '2025-10-20'
 - title: 'Beyond Words and Pixels: Implicit World Knowledge Reasoning'
   arxiv: '2511.18271'
-  url: https://arxiv.org/abs/2511.18271
+  url: https://arxiv.org/pdf/2511.18271
   institution: Meituan
   venue: arXiv 2025
   domain: general
@@ -1806,7 +1806,7 @@
   date: '2025-11-23'
 - title: 'PhyBlock: Physical Understanding via 3D Block Assembly'
   arxiv: '2506.08708'
-  url: https://arxiv.org/abs/2506.08708
+  url: https://arxiv.org/pdf/2506.08708
   institution: MBZUAI, Tsinghua, SYSU
   venue: arXiv 2025
   domain: general
@@ -1815,7 +1815,7 @@
   date: '2025-06-10'
 - title: 'WorldArena: Unified Benchmark for Embodied World Models'
   arxiv: '2602.08971'
-  url: https://arxiv.org/abs/2602.08971
+  url: https://arxiv.org/pdf/2602.08971
   institution: Tsinghua
   venue: arXiv 2026
   domain: general
@@ -1824,7 +1824,7 @@
   date: '2026-02-09'
 - title: Unmasking the Illusion of Embodied Reasoning in Vision-Language-Action Models
   arxiv: '2604.18000'
-  url: https://arxiv.org/abs/2604.18000
+  url: https://arxiv.org/pdf/2604.18000
   institution: Tsinghua, PKU
   venue: arXiv 2026
   domain: general
@@ -1833,7 +1833,7 @@
   date: '2026-04-20'
 - title: A Comprehensive Survey on World Models for Embodied AI
   arxiv: '2510.16732'
-  url: https://arxiv.org/abs/2510.16732
+  url: https://arxiv.org/pdf/2510.16732
   institution: A*STAR
   venue: arXiv 2025
   domain: general
@@ -1842,7 +1842,7 @@
   date: '2025-10-19'
 - title: A Survey on Efficient Vision-Language-Action Models
   arxiv: '2510.24795'
-  url: https://arxiv.org/abs/2510.24795
+  url: https://arxiv.org/pdf/2510.24795
   institution: UESTC
   venue: arXiv 2025
   domain: general
@@ -1851,7 +1851,7 @@
   date: '2025-10-27'
 - title: 'Reliable and Responsible Foundation Models: A Comprehensive Survey'
   arxiv: '2602.08145'
-  url: https://arxiv.org/abs/2602.08145
+  url: https://arxiv.org/pdf/2602.08145
   institution: CMU, Oxford, UMD
   venue: arXiv 2026
   domain: general
@@ -1860,7 +1860,7 @@
   date: '2026-02-04'
 - title: Video Generation Models in Robotics
   arxiv: '2601.07823'
-  url: https://arxiv.org/abs/2601.07823
+  url: https://arxiv.org/pdf/2601.07823
   institution: Princeton
   venue: arXiv 2026
   domain: general
@@ -1869,7 +1869,7 @@
   date: '2026-01-12'
 - title: 'Multimodal Spatial Reasoning in the Large Model Era: Survey'
   arxiv: '2510.25760'
-  url: https://arxiv.org/abs/2510.25760
+  url: https://arxiv.org/pdf/2510.25760
   institution: HKUST
   venue: arXiv 2025
   domain: general
@@ -1878,7 +1878,7 @@
   date: '2025-10-29'
 - title: Real Deep Research for AI, Robotics and Beyond
   arxiv: '2510.20809'
-  url: https://arxiv.org/abs/2510.20809
+  url: https://arxiv.org/pdf/2510.20809
   institution: UCSD, NVIDIA
   venue: arXiv 2025
   domain: general
@@ -1887,7 +1887,7 @@
   date: '2025-10-23'
 - title: 'Vision-Language-Action Safety: Threats, Challenges, Evaluations, and Mechanisms'
   arxiv: '2604.23775'
-  url: https://arxiv.org/abs/2604.23775
+  url: https://arxiv.org/pdf/2604.23775
   institution: PKU, NUS, Monash
   venue: arXiv 2026
   domain: general
@@ -1896,7 +1896,7 @@
   date: '2026-04-26'
 - title: 'Visual Generation in the New Era: An Evolution from Atomic Mapping to Agentic World Modeling'
   arxiv: '2604.28185'
-  url: https://arxiv.org/abs/2604.28185
+  url: https://arxiv.org/pdf/2604.28185
   institution: Baidu, Tsinghua, Fudan, HKUST
   venue: arXiv 2026
   domain: general
@@ -1905,7 +1905,7 @@
   date: '2026-04-30'
 - title: 'World Model for Robot Learning: A Comprehensive Survey'
   arxiv: '2605.00080'
-  url: https://arxiv.org/abs/2605.00080
+  url: https://arxiv.org/pdf/2605.00080
   institution: Stanford, UC Berkeley, Princeton, Oxford
   venue: arXiv 2026
   domain: general
@@ -1914,7 +1914,7 @@
   date: '2026-04-30'
 - title: 'When to Trust Imagination: Adaptive Action Execution for World Action Models'
   arxiv: '2605.06222'
-  url: https://arxiv.org/abs/2605.06222
+  url: https://arxiv.org/pdf/2605.06222
   institution: HKU, SUSTech
   venue: arXiv 2026
   domain: robot
@@ -1923,7 +1923,7 @@
   date: '2026-05-07'
 - title: 'Think, then Score: Decoupled Reasoning and Scoring for Video Reward Modeling'
   arxiv: '2605.05922'
-  url: https://arxiv.org/abs/2605.05922
+  url: https://arxiv.org/pdf/2605.05922
   institution: Kuaishou, USTC, CAS
   venue: arXiv 2026
   domain: general
@@ -1932,7 +1932,7 @@
   date: '2026-05-01'
 - title: 'One Token Per Frame: Reconsidering Visual Bandwidth in World Models for VLA Policy'
   arxiv: '2605.07931'
-  url: https://arxiv.org/abs/2605.07931
+  url: https://arxiv.org/pdf/2605.07931
   institution: ZJU, SUSTech
   venue: arXiv 2026
   domain: general
@@ -1941,7 +1941,7 @@
   date: '2026-05-01'
 - title: 'CoWorld-VLA: Thinking in a Multi-Expert World Model for Autonomous Driving'
   arxiv: '2605.10426'
-  url: https://arxiv.org/abs/2605.10426
+  url: https://arxiv.org/pdf/2605.10426
   institution: SJTU, UESTC
   venue: arXiv 2026
   domain: ad
@@ -1950,7 +1950,7 @@
   date: '2026-05-11'
 - title: 'HarmoWAM: Harmonizing Generalizable and Precise Manipulation via Adaptive World Action Model'
   arxiv: '2605.10942'
-  url: https://arxiv.org/abs/2605.10942
+  url: https://arxiv.org/pdf/2605.10942
   institution: PKU, CUHK, HKU
   venue: arXiv 2026
   domain: robot
@@ -1959,7 +1959,7 @@
   date: '2026-05-01'
 - title: 'RoboMemArena: A Comprehensive and Challenging Robotic Memory Benchmark'
   arxiv: '2605.10921'
-  url: https://arxiv.org/abs/2605.10921
+  url: https://arxiv.org/pdf/2605.10921
   institution: Tsinghua, SJTU, ZJU, HKUST
   venue: arXiv 2026
   domain: robot
@@ -1968,7 +1968,7 @@
   date: '2026-05-01'
 - title: 'RewardHarness: Self-Evolving Agentic Post-Training'
   arxiv: '2605.08703'
-  url: https://arxiv.org/abs/2605.08703
+  url: https://arxiv.org/pdf/2605.08703
   institution: Kuaishou, CMU, Georgia Tech, Columbia
   venue: arXiv 2026
   domain: robot
@@ -1977,7 +1977,7 @@
   date: '2026-05-01'
 - title: Action Emergence from Streaming Intent
   arxiv: '2605.12622'
-  url: https://arxiv.org/abs/2605.12622
+  url: https://arxiv.org/pdf/2605.12622
   institution: Li Auto, Tsinghua, CUHK
   venue: arXiv 2026
   domain: robot
@@ -1986,7 +1986,7 @@
   date: '2026-05-01'
 - title: 'X-Foresight: A Joint Vision-Action Causal Forecasting Network via Predictive World Modeling'
   arxiv: '2605.24892'
-  url: https://arxiv.org/abs/2605.24892
+  url: https://arxiv.org/pdf/2605.24892
   institution: XPeng
   venue: arXiv 2026
   domain: ad
@@ -1995,7 +1995,7 @@
   date: '2026-05-01'
 - title: '123D: Unifying Multi-Modal Autonomous Driving Data at Scale'
   arxiv: '2605.08084'
-  url: https://arxiv.org/abs/2605.08084
+  url: https://arxiv.org/pdf/2605.08084
   institution: NVIDIA, Valeo, ZJU, TU Delft
   venue: arXiv 2026
   domain: ad
@@ -2004,7 +2004,7 @@
   date: '2026-05-08'
 - title: 'RePO-VLA: Recovery-Driven Policy Optimization for Vision-Language-Action Model'
   arxiv: '2605.09410'
-  url: https://arxiv.org/abs/2605.09410
+  url: https://arxiv.org/pdf/2605.09410
   institution: Huawei, SCUT, SYSU, CASIA
   venue: arXiv 2026
   domain: robot
@@ -2013,7 +2013,7 @@
   date: '2026-05-01'
 - title: 'Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments'
   arxiv: '2605.30280'
-  url: https://arxiv.org/abs/2605.30280
+  url: https://arxiv.org/pdf/2605.30280
   institution: Alibaba
   venue: arXiv 2026
   domain: robot
@@ -2022,7 +2022,7 @@
   date: '2026-05-01'
 - title: 'World Action Models: The Next Frontier in Embodied AI'
   arxiv: '2605.12090'
-  url: https://arxiv.org/abs/2605.12090
+  url: https://arxiv.org/pdf/2605.12090
   institution: Fudan, NUS
   venue: arXiv 2026
   domain: general
@@ -2031,7 +2031,7 @@
   date: '2026-05-01'
 - title: Driving Intents Amplify Planning-Oriented Reinforcement Learning
   arxiv: '2605.12625'
-  url: https://arxiv.org/abs/2605.12625
+  url: https://arxiv.org/pdf/2605.12625
   institution: Li Auto, Tsinghua
   venue: arXiv 2026
   domain: ad
@@ -2040,7 +2040,7 @@
   date: '2026-05-12'
 - title: 'RotVLA: Rotational Latent Action for Vision-Language-Action Model'
   arxiv: '2605.13403'
-  url: https://arxiv.org/abs/2605.13403
+  url: https://arxiv.org/pdf/2605.13403
   institution: Xiaomi, PKU, CASIA
   venue: arXiv 2026
   domain: robot
@@ -2049,7 +2049,7 @@
   date: '2026-05-13'
 - title: 'BlockVLA: Accelerating Autoregressive VLA via Block Diffusion Finetuning'
   arxiv: '2605.13382'
-  url: https://arxiv.org/abs/2605.13382
+  url: https://arxiv.org/pdf/2605.13382
   institution: XJTU
   venue: arXiv 2026
   domain: robot
@@ -2058,7 +2058,7 @@
   date: '2026-05-13'
 - title: 'CLOVER: Closed-Loop Value Estimation & Ranking for End-to-End Autonomous Driving Planning'
   arxiv: '2605.15120'
-  url: https://arxiv.org/abs/2605.15120
+  url: https://arxiv.org/pdf/2605.15120
   institution: Tsinghua, USTC, BUAA
   venue: arXiv 2026
   domain: ad
@@ -2067,7 +2067,7 @@
   date: '2026-05-01'
 - title: Towards Long-horizon Embodied Agents with Tool-Aligned Vision-Language-Action Models
   arxiv: '2605.13119'
-  url: https://arxiv.org/abs/2605.13119
+  url: https://arxiv.org/pdf/2605.13119
   institution: SJTU, BUAA
   venue: arXiv 2026
   domain: robot
@@ -2076,7 +2076,7 @@
   date: '2026-05-01'
 - title: 'AutoMoT: An Asynchronous VLA Model for E2E Autonomous Driving'
   arxiv: '2603.14851'
-  url: https://arxiv.org/abs/2603.14851
+  url: https://arxiv.org/pdf/2603.14851
   institution: NTU, Harvard
   venue: arXiv 2026
   domain: ad
@@ -2085,7 +2085,7 @@
   date: '2026-03-01'
 - title: 'RoboEvolve: Co-Evolving Planner-Simulator for Robotic Manipulation with Limited Data'
   arxiv: '2605.13775'
-  url: https://arxiv.org/abs/2605.13775
+  url: https://arxiv.org/pdf/2605.13775
   institution: HKUST
   venue: arXiv 2026
   domain: robot
@@ -2094,7 +2094,7 @@
   date: '2026-05-13'
 - title: VGGT-Ω
   arxiv: '2605.15195'
-  url: https://arxiv.org/abs/2605.15195
+  url: https://arxiv.org/pdf/2605.15195
   institution: Meta AI, Oxford
   venue: arXiv 2026
   domain: general
@@ -2103,7 +2103,7 @@
   date: '2026-05-01'
 - title: 'DriveReward: A Comprehensive Dataset and Generative Vision-Language Reward Model for Autonomous Driving'
   arxiv: '2606.08525'
-  url: https://arxiv.org/abs/2606.08525
+  url: https://arxiv.org/pdf/2606.08525
   institution: Xiaomi, Tsinghua
   venue: arXiv 2026
   domain: ad
@@ -2112,7 +2112,7 @@
   date: '2026-06-01'
 - title: 'UAM: A Dual-Stream Perspective on Forgetting in VLA Training'
   arxiv: '2605.15735'
-  url: https://arxiv.org/abs/2605.15735
+  url: https://arxiv.org/pdf/2605.15735
   institution: ByteDance, Tsinghua
   venue: arXiv 2026
   domain: robot
@@ -2121,7 +2121,7 @@
   date: '2026-05-01'
 - title: 'How to Instruct Your Robot: Dense Language Annotations Power Robot Policy Learning'
   arxiv: '2605.17077'
-  url: https://arxiv.org/abs/2605.17077
+  url: https://arxiv.org/pdf/2605.17077
   institution: NVIDIA
   venue: arXiv 2026
   domain: robot
@@ -2130,7 +2130,7 @@
   date: '2026-05-16'
 - title: 'Xiaomi Auto World Model: A Joint World Model Integrating Reconstruction and Generation for Autonomous Driving'
   arxiv: '2605.18137'
-  url: https://arxiv.org/abs/2605.18137
+  url: https://arxiv.org/pdf/2605.18137
   institution: Xiaomi
   venue: arXiv 2026
   domain: ad
@@ -2139,7 +2139,7 @@
   date: '2026-05-01'
 - title: 'Bench2Drive-Robust: Benchmarking Closed-Loop Autonomous Driving under Deployment Perturbations'
   arxiv: '2605.18059'
-  url: https://arxiv.org/abs/2605.18059
+  url: https://arxiv.org/pdf/2605.18059
   institution: SJTU, Fudan, USTC, WHU
   venue: arXiv 2026
   domain: ad
@@ -2148,7 +2148,7 @@
   date: '2026-05-01'
 - title: 'SafeAlign-VLA: A Negative-Enhanced Safe Alignment Framework for Risk-Aware Autonomous Driving'
   arxiv: '2605.19524'
-  url: https://arxiv.org/abs/2605.19524
+  url: https://arxiv.org/pdf/2605.19524
   institution: Tsinghua, NUS, Tongji
   venue: arXiv 2026
   domain: ad
@@ -2157,7 +2157,7 @@
   date: '2026-05-19'
 - title: 'Robo-Cortex: A Self-Evolving Embodied Agent via Dual-Grain Cognitive Memory and Autonomous Knowledge Induction'
   arxiv: '2605.18729'
-  url: https://arxiv.org/abs/2605.18729
+  url: https://arxiv.org/pdf/2605.18729
   institution: CASIA, HKUST
   venue: arXiv 2026
   domain: robot
@@ -2166,7 +2166,7 @@
   date: '2026-05-01'
 - title: 'Beyond Imitation: Learning Safe End-to-End Autonomous Driving from Hard Negatives'
   arxiv: '2605.19771'
-  url: https://arxiv.org/abs/2605.19771
+  url: https://arxiv.org/pdf/2605.19771
   institution: Xiaomi, Fudan, CASIA, CAS
   venue: arXiv 2026
   domain: ad
@@ -2175,7 +2175,7 @@
   date: '2026-05-01'
 - title: 'DriveMA: Rethinking Language Interfaces in Driving VLAs with One-Step Meta-Actions'
   arxiv: '2605.21273'
-  url: https://arxiv.org/abs/2605.21273v1
+  url: https://arxiv.org/pdf/2605.21273v1
   institution: Tsinghua
   venue: arXiv 2026
   domain: ad
@@ -2193,7 +2193,7 @@
   date: '2026-05-01'
 - title: 'RISE: Reliable Improvement in Self-Evolving Vision-Language Models'
   arxiv: '2605.20914'
-  url: https://arxiv.org/abs/2605.20914
+  url: https://arxiv.org/pdf/2605.20914
   institution: Alibaba
   venue: arXiv 2026
   domain: general
@@ -2202,7 +2202,7 @@
   date: '2026-05-01'
 - title: Learning A Unified Risk Map for Autonomous Driving in Partially Observable Environments
   arxiv: '2605.22189'
-  url: https://arxiv.org/abs/2605.22189
+  url: https://arxiv.org/pdf/2605.22189
   institution: Waymo, Fudan, Tongji
   venue: arXiv 2026
   domain: ad
@@ -2211,7 +2211,7 @@
   date: '2026-05-01'
 - title: Rethinking VLM Representation for VLA Initialization
   arxiv: '2605.25802'
-  url: https://arxiv.org/abs/2605.25802
+  url: https://arxiv.org/pdf/2605.25802
   institution: PKU, CUHK
   venue: arXiv 2026
   domain: robot
@@ -2220,7 +2220,7 @@
   date: '2026-05-01'
 - title: 'AnyScene: Towards Highly Controllable Driving Scene Generation at Anywhere and Beyond'
   arxiv: '2605.26113'
-  url: https://arxiv.org/abs/2605.26113
+  url: https://arxiv.org/pdf/2605.26113
   institution: Li Auto, Tsinghua
   venue: arXiv 2026
   domain: ad
@@ -2229,7 +2229,7 @@
   date: '2026-05-25'
 - title: 'Toward Native Multimodal Modeling: A Roadmap'
   arxiv: '2605.25343'
-  url: https://arxiv.org/abs/2605.25343
+  url: https://arxiv.org/pdf/2605.25343
   institution: Tencent, Tsinghua, HKU, PolyU
   venue: arXiv 2026
   domain: general
@@ -2238,7 +2238,7 @@
   date: '2026-05-01'
 - title: 'DUEL: Adversarial Self-Play for Multimodal Reasoning'
   arxiv: '2605.24794'
-  url: https://arxiv.org/abs/2605.24794
+  url: https://arxiv.org/pdf/2605.24794
   institution: Meta AI
   venue: arXiv 2026
   domain: general
@@ -2247,7 +2247,7 @@
   date: '2026-05-01'
 - title: 'DriveMA: Driving Vision-Language-Action Models with verifiable Meta-Actions'
   arxiv: '2605.31271'
-  url: https://arxiv.org/abs/2605.31271
+  url: https://arxiv.org/pdf/2605.31271
   institution: Tsinghua, Tongji
   venue: arXiv 2026
   domain: ad
@@ -2256,7 +2256,7 @@
   date: '2026-05-01'
 - title: 'nuReasoning: A Reasoning-Centric Dataset and Benchmark for Long-Tail Autonomous Driving'
   arxiv: '2605.31572'
-  url: https://arxiv.org/abs/2605.31572
+  url: https://arxiv.org/pdf/2605.31572
   institution: Motional
   venue: arXiv 2026
   domain: ad
@@ -2265,7 +2265,7 @@
   date: '2026-05-01'
 - title: 'OneVLA: A Unified Framework for Embodied Tasks'
   arxiv: '2606.01241'
-  url: https://arxiv.org/abs/2606.01241
+  url: https://arxiv.org/pdf/2606.01241
   institution: Xiaomi, Tsinghua, PKU, CASIA
   venue: arXiv 2026
   domain: robot
@@ -2274,7 +2274,7 @@
   date: '2026-06-01'
 - title: 'LiAuto-GeoX: Efficient Grounded Driving Transformer'
   arxiv: '2606.05774'
-  url: https://arxiv.org/abs/2606.05774
+  url: https://arxiv.org/pdf/2606.05774
   institution: Li Auto, Nanjing Univ, NWPU, PolyU
   venue: arXiv 2026
   domain: ad
@@ -2283,7 +2283,7 @@
   date: '2026-06-01'
 - title: 'Discrete-WAM: Unified Discrete Vision-Action Token Editing for World-Policy Learning'
   arxiv: '2606.05645'
-  url: https://arxiv.org/abs/2606.05645
+  url: https://arxiv.org/pdf/2606.05645
   institution: Xiaomi
   venue: arXiv 2026
   domain: robot
@@ -2292,7 +2292,7 @@
   date: '2026-06-04'
 - title: 'NVIDIA OmniDreams: Real-Time Generative World Model for Closed-Loop Autonomous Vehicle Simulation'
   arxiv: '2606.03159'
-  url: https://arxiv.org/abs/2606.03159
+  url: https://arxiv.org/pdf/2606.03159
   institution: NVIDIA
   venue: arXiv 2026
   domain: ad
@@ -2301,7 +2301,7 @@
   date: '2026-06-02'
 - title: 'EvoMemNav: Efficient Self-Evolving Fine-Grained Memory for Zero-Shot Embodied Navigation'
   arxiv: '2606.03509'
-  url: https://arxiv.org/abs/2606.03509
+  url: https://arxiv.org/pdf/2606.03509
   institution: Fudan
   venue: arXiv 2026
   domain: robot
@@ -2310,7 +2310,7 @@
   date: '2026-06-01'
 - title: 'LARA: Latent Action Representation Alignment for Vision-Language-Action Models'
   arxiv: '2606.07100'
-  url: https://arxiv.org/abs/2606.07100
+  url: https://arxiv.org/pdf/2606.07100
   institution: UCLA, PKU
   venue: arXiv 2026
   domain: robot
@@ -2319,7 +2319,7 @@
   date: '2026-06-05'
 - title: Planning-aligned Token Compression for Long-Context Autonomous Driving
   arxiv: '2606.07464'
-  url: https://arxiv.org/abs/2606.07464
+  url: https://arxiv.org/pdf/2606.07464
   institution: NVIDIA, HKU
   venue: arXiv 2026
   domain: ad
@@ -2328,7 +2328,7 @@
   date: '2026-06-01'
 - title: 'Dreaming when Necessary: Advancing World Action Models with Adaptive Multi-Modal Reasoning'
   arxiv: '2606.07089'
-  url: https://arxiv.org/abs/2606.07089
+  url: https://arxiv.org/pdf/2606.07089
   institution: Tsinghua
   venue: arXiv 2026
   domain: robot
@@ -2337,7 +2337,7 @@
   date: '2026-06-01'
 - title: 'DriveJudge: Rethinking Autonomous Driving Evaluation with Vision-Language Models'
   arxiv: '2606.17362'
-  url: https://arxiv.org/abs/2606.17362
+  url: https://arxiv.org/pdf/2606.17362
   institution: NVIDIA
   venue: arXiv 2026
   domain: ad
@@ -2346,7 +2346,7 @@
   date: '2026-06-15'
 - title: 'MemoryVLA++: Temporal Modeling via Memory and Imagination in Vision-Language-Action Models'
   arxiv: '2606.09827'
-  url: https://arxiv.org/abs/2606.09827
+  url: https://arxiv.org/pdf/2606.09827
   institution: Tsinghua
   venue: arXiv 2026
   domain: robot
@@ -2355,7 +2355,7 @@
   date: '2026-06-01'
 - title: 'X-Tokenizer: A Multimodal Action Tokenizer for Vision-Language-Action Pretraining'
   arxiv: '2606.14752'
-  url: https://arxiv.org/abs/2606.14752
+  url: https://arxiv.org/pdf/2606.14752
   institution: Tsinghua, HKU, CityU HK
   venue: arXiv 2026
   domain: robot
@@ -2364,7 +2364,7 @@
   date: '2026-06-01'
 - title: 'Two Bridges, One Pathway: From VLMs to Generalizable VLAs with Embodied Trajectory-Coupled Data'
   arxiv: '2606.08520'
-  url: https://arxiv.org/abs/2606.08520
+  url: https://arxiv.org/pdf/2606.08520
   institution: Fudan
   venue: arXiv 2026
   domain: robot
@@ -2373,7 +2373,7 @@
   date: '2026-06-01'
 - title: 'Embodied-R1.5: Evolving Physical Intelligence via Embodied Foundation Models'
   arxiv: '2606.11324'
-  url: https://arxiv.org/abs/2606.11324
+  url: https://arxiv.org/pdf/2606.11324
   institution: Tencent
   venue: arXiv 2026
   domain: robot
@@ -2382,7 +2382,7 @@
   date: '2026-06-01'
 - title: Kwai Keye-VL-2.0 Technical Report
   arxiv: '2606.10651'
-  url: https://arxiv.org/abs/2606.10651
+  url: https://arxiv.org/pdf/2606.10651
   institution: Kuaishou
   venue: arXiv 2026
   domain: general
@@ -2391,7 +2391,7 @@
   date: '2026-06-01'
 - title: 'Making Foresight Actionable: Repurposing Representation Alignment in World Action Models'
   arxiv: '2606.12217'
-  url: https://arxiv.org/abs/2606.12217
+  url: https://arxiv.org/pdf/2606.12217
   institution: XPeng, HKU
   venue: arXiv 2026
   domain: robot
@@ -2400,7 +2400,7 @@
   date: '2026-06-10'
 - title: Native Video-Action Pretraining for Generalizable Robot Control
   arxiv: '2607.08639'
-  url: https://arxiv.org/abs/2607.08639
+  url: https://arxiv.org/pdf/2607.08639
   institution: Robbyant, Ant Group
   venue: arXiv 2026
   domain: robot
@@ -2409,7 +2409,7 @@
   date: '2026-07-01'
 - title: 'From Foundation to Application: Improving VLA Models in Practice'
   arxiv: '2607.06403'
-  url: https://arxiv.org/abs/2607.06403
+  url: https://arxiv.org/pdf/2607.06403
   institution: Ant Digital Technologies, Genrobot.ai
   venue: arXiv 2026
   domain: robot
@@ -2418,7 +2418,7 @@
   date: '2026-07-07'
 - title: 'RynnWorld-4D: 4D Embodied World Models for Robotic Manipulation'
   arxiv: '2607.06559'
-  url: https://arxiv.org/abs/2607.06559
+  url: https://arxiv.org/pdf/2607.06559
   institution: Alibaba, CUHK, HKU
   venue: arXiv 2026
   domain: robot
@@ -2427,7 +2427,7 @@
   date: '2026-07-07'
 - title: 'ReactSim-Bench: Benchmarking Reactive Behavior World Model Simulation in Autonomous Driving'
   arxiv: '2606.14058'
-  url: https://arxiv.org/abs/2606.14058
+  url: https://arxiv.org/pdf/2606.14058
   institution: SJTU, Fudan, USTC, WHU
   venue: arXiv 2026
   domain: ad
@@ -2436,7 +2436,7 @@
   date: '2026-06-01'
 - title: 'From Attacks to Curricula: Learnability-Guided Adversarial Training for Safe Autonomous Driving'
   arxiv: '2606.14032'
-  url: https://arxiv.org/abs/2606.14032
+  url: https://arxiv.org/pdf/2606.14032
   institution: HKU, PolyU, Tongji
   venue: arXiv 2026
   domain: ad
@@ -2445,7 +2445,7 @@
   date: '2026-06-01'
 - title: 'WAM4D: Fast 4D World Action Model via Spatial Register Tokens'
   arxiv: '2606.14048'
-  url: https://arxiv.org/abs/2606.14048
+  url: https://arxiv.org/pdf/2606.14048
   institution: PKU, HKUST
   venue: arXiv 2026
   domain: robot
@@ -2454,7 +2454,7 @@
   date: '2026-06-12'
 - title: 'Metis: A Generalizable and Efficient World-Action Model for Autonomous Driving and Urban Navigation'
   arxiv: '2606.15869'
-  url: https://arxiv.org/abs/2606.15869
+  url: https://arxiv.org/pdf/2606.15869
   institution: Li Auto, Imperial, Fudan, HUST
   venue: arXiv 2026
   domain: ad
@@ -2463,7 +2463,7 @@
   date: '2026-06-01'
 - title: 'CausalDrive: Real-time Causal World Models for Autonomous Driving'
   arxiv: '2606.15341'
-  url: https://arxiv.org/abs/2606.15341
+  url: https://arxiv.org/pdf/2606.15341
   institution: Xiaomi, CASIA, Univ of Macau
   venue: arXiv 2026
   domain: ad
@@ -2472,7 +2472,7 @@
   date: '2026-06-01'
 - title: 'ActWorld: From Explorable to Interactive World Model via Action-Aware Memory'
   arxiv: '2606.17730'
-  url: https://arxiv.org/abs/2606.17730
+  url: https://arxiv.org/pdf/2606.17730
   institution: ByteDance
   venue: arXiv 2026
   domain: robot
@@ -2481,7 +2481,7 @@
   date: '2026-06-01'
 - title: 'ImageWAM: Do World Action Models Really Need Video Generation, or Just Image Editing?'
   arxiv: '2606.19531'
-  url: https://arxiv.org/abs/2606.19531
+  url: https://arxiv.org/pdf/2606.19531
   institution: Tencent, Tsinghua, SJTU
   venue: arXiv 2026
   domain: robot
@@ -2490,7 +2490,7 @@
   date: '2026-06-17'
 - title: 'World Action Models: A Survey'
   arxiv: '2606.20781'
-  url: https://arxiv.org/abs/2606.20781
+  url: https://arxiv.org/pdf/2606.20781
   institution: NUS
   venue: arXiv 2026
   domain: general
@@ -2499,7 +2499,7 @@
   date: '2026-06-01'
 - title: 'MemoryWAM: Efficient World Action Modeling with Persistent Memory'
   arxiv: '2606.20562'
-  url: https://arxiv.org/abs/2606.20562
+  url: https://arxiv.org/pdf/2606.20562
   institution: Tsinghua, ZJU, CUHK, HKU
   venue: arXiv 2026
   domain: robot
@@ -2508,7 +2508,7 @@
   date: '2026-06-18'
 - title: 'World Engine: Towards the Era of Post-Training for Autonomous Driving'
   arxiv: '2606.19836'
-  url: https://arxiv.org/abs/2606.19836
+  url: https://arxiv.org/pdf/2606.19836
   institution: NVIDIA, Huawei, Tsinghua, HKU
   venue: arXiv 2026
   domain: ad
@@ -2518,7 +2518,7 @@
   featured: true
 - title: 'BadDreamer: Transferable Backdoor Attacks against Video World Models for Autonomous Driving'
   arxiv: '2606.21172'
-  url: https://arxiv.org/abs/2606.21172
+  url: https://arxiv.org/pdf/2606.21172
   institution: SJTU
   venue: arXiv 2026
   domain: ad
@@ -2527,7 +2527,7 @@
   date: '2026-06-19'
 - title: 'dVLA-RL: Reinforcement Learning over Denoising Trajectories for Discrete Diffusion Vision-Language-Action Models'
   arxiv: '2606.23623'
-  url: https://arxiv.org/abs/2606.23623
+  url: https://arxiv.org/pdf/2606.23623
   institution: Tsinghua, SJTU, Shanghai AI Lab, Tsinghua Shenzhen
   venue: arXiv 2026
   domain: robot
@@ -2536,7 +2536,7 @@
   date: '2026-06-22'
 - title: 'LA4VLA: Learning to Act without Seeing via Language-Action Pretraining'
   arxiv: '2606.27295'
-  url: https://arxiv.org/abs/2606.27295
+  url: https://arxiv.org/pdf/2606.27295
   institution: Alibaba, SJTU, NTU
   venue: arXiv 2026
   domain: robot
@@ -2545,7 +2545,7 @@
   date: '2026-06-25'
 - title: 'MVPruner: Dynamic Token Pruning for Accelerating Multi-view Vision-Language Models in Autonomous Driving'
   arxiv: '2606.27660'
-  url: https://arxiv.org/abs/2606.27660
+  url: https://arxiv.org/pdf/2606.27660
   institution: SJTU
   venue: arXiv 2026
   domain: general
@@ -2554,7 +2554,7 @@
   date: '2026-06-26'
 - title: 'PhysisForcing: Physics Reinforced World Simulator for Robotic Manipulation'
   arxiv: '2606.28128'
-  url: https://arxiv.org/abs/2606.28128
+  url: https://arxiv.org/pdf/2606.28128
   institution: NVIDIA, PKU
   venue: arXiv 2026
   domain: robot
@@ -2563,7 +2563,7 @@
   date: '2026-06-26'
 - title: Training Vision-Language-Action Models with Dense Embodied Chain-of-Thought Supervision
   arxiv: '2606.30552'
-  url: https://arxiv.org/abs/2606.30552
+  url: https://arxiv.org/pdf/2606.30552
   institution: Zhipu AI
   venue: arXiv 2026
   domain: robot
@@ -2572,7 +2572,7 @@
   date: '2026-06-29'
 - title: 'X-Mind: Efficient Visual Chain-of-Thought via Predictive World Model for End-to-End Driving'
   arxiv: '2606.28758'
-  url: https://arxiv.org/abs/2606.28758
+  url: https://arxiv.org/pdf/2606.28758
   institution: XPeng
   venue: arXiv 2026
   domain: ad
@@ -2581,7 +2581,7 @@
   date: '2026-06-27'
 - title: 'Trust Your Instincts: Confidence-Driven Test-Time RL for Vision-Language-Action Models'
   arxiv: '2606.29892'
-  url: https://arxiv.org/abs/2606.29892
+  url: https://arxiv.org/pdf/2606.29892
   institution: Fudan
   venue: arXiv 2026
   domain: robot
@@ -2590,7 +2590,7 @@
   date: '2026-06-29'
 - title: 'Orca: The World is in Your Mind'
   arxiv: '2606.30534'
-  url: https://arxiv.org/abs/2606.30534
+  url: https://arxiv.org/pdf/2606.30534
   institution: MSRA, BAAI
   venue: arXiv 2026
   domain: general
@@ -2599,7 +2599,7 @@
   date: '2026-06-29'
 - title: 'Cosmos 3: Omnimodal World Models for Physical AI'
   arxiv: '2606.02800'
-  url: https://arxiv.org/abs/2606.02800
+  url: https://arxiv.org/pdf/2606.02800
   institution: NVIDIA
   venue: arXiv 2026
   domain: general
@@ -2609,7 +2609,7 @@
   featured: true
 - title: 'ABot-M0.5: Unified Mobility-and-Manipulation World Action Model'
   arxiv: '2607.00678'
-  url: https://arxiv.org/abs/2607.00678
+  url: https://arxiv.org/pdf/2607.00678
   institution: Alibaba
   venue: arXiv 2026
   domain: robot
@@ -2618,7 +2618,7 @@
   date: '2026-07-01'
 - title: 'DriveVer: Lightweight Trajectory Evaluator as Test-Time Verifier for Autonomous Driving'
   arxiv: '2607.00399'
-  url: https://arxiv.org/abs/2607.00399
+  url: https://arxiv.org/pdf/2607.00399
   institution: Tsinghua, Univ of Macau
   venue: arXiv 2026
   domain: ad
@@ -2627,7 +2627,7 @@
   date: '2026-07-01'
 - title: 'PriorEye: Geospatial Visual Priors for End-to-End Autonomous Driving'
   arxiv: '2606.31830'
-  url: https://arxiv.org/abs/2606.31830
+  url: https://arxiv.org/pdf/2606.31830
   institution: Oxford
   venue: arXiv 2026
   domain: ad
@@ -2636,7 +2636,7 @@
   date: '2026-06-30'
 - title: Information-Regularized Attention for Visual-Centric Reasoning
   arxiv: '2607.00434'
-  url: https://arxiv.org/abs/2607.00434
+  url: https://arxiv.org/pdf/2607.00434
   institution: Meta AI
   venue: arXiv 2026
   domain: general
@@ -2645,7 +2645,7 @@
   date: '2026-07-01'
 - title: 'HiMe: Hierarchical Embodied Memory for Long-Horizon Vision-Language-Action Control'
   arxiv: '2607.03449'
-  url: https://arxiv.org/abs/2607.03449
+  url: https://arxiv.org/pdf/2607.03449
   institution: Fudan
   venue: arXiv 2026
   domain: robot
@@ -2654,7 +2654,7 @@
   date: '2026-07-03'
 - title: 'AnchorVLA: Bridging Discrete Decisions and Continuous Trajectories for Vision-Language-Action Planning'
   arxiv: '2607.03182'
-  url: https://arxiv.org/abs/2607.03182
+  url: https://arxiv.org/pdf/2607.03182
   institution: Meituan, Tsinghua, Southeast Univ
   venue: arXiv 2026
   domain: robot
@@ -2663,7 +2663,7 @@
   date: '2026-07-03'
 - title: 'TACO: TActile World Model as a Self-COrrector for Scalable Robot Policy Post-Training'
   arxiv: '2607.02840'
-  url: https://arxiv.org/abs/2607.02840
+  url: https://arxiv.org/pdf/2607.02840
   institution: PKU, BUAA, SYSU, Allen AI
   venue: arXiv 2026
   domain: robot
@@ -2672,7 +2672,7 @@
   date: '2026-07-03'
 - title: 'CAC-VLA: Context-Gated Action Conditioning for Vision-Language-Action Models'
   arxiv: '2607.04816'
-  url: https://arxiv.org/abs/2607.04816
+  url: https://arxiv.org/pdf/2607.04816
   institution: USTC
   venue: arXiv 2026
   domain: robot
@@ -2681,7 +2681,7 @@
   date: '2026-07-06'
 - title: Do Vision-Language-Action Models Mean What They Say? On the Role of Faithfulness in Embodied Reasoning
   arxiv: '2607.04681'
-  url: https://arxiv.org/abs/2607.04681
+  url: https://arxiv.org/pdf/2607.04681
   institution: NVIDIA, Stanford, KTH
   venue: arXiv 2026
   domain: robot
@@ -2690,7 +2690,7 @@
   date: '2026-07-06'
 - title: 'InternVLA-A1.5: Unifying Understanding, Latent Foresight, and Action for Compositional Generalization'
   arxiv: '2607.04988'
-  url: https://arxiv.org/abs/2607.04988
+  url: https://arxiv.org/pdf/2607.04988
   institution: Physical Intelligence, Shanghai AI Lab
   venue: arXiv 2026
   domain: robot
@@ -2700,7 +2700,7 @@
   featured: true
 - title: Vision as Unified Multimodal Generation
   arxiv: '2607.06560'
-  url: https://arxiv.org/abs/2607.06560
+  url: https://arxiv.org/pdf/2607.06560
   institution: PKU, SJTU, ZJU, CUHK
   venue: arXiv 2026
   domain: general
@@ -2709,7 +2709,7 @@
   date: '2026-07-07'
 - title: Dual Latent Memory in Vision-Language-Action Models for Robotic Manipulation
   arxiv: '2607.07608'
-  url: https://arxiv.org/abs/2607.07608
+  url: https://arxiv.org/pdf/2607.07608
   institution: ZJU, Nanjing Univ, NUS
   venue: arXiv 2026
   domain: robot
@@ -2718,7 +2718,7 @@
   date: '2026-07-08'
 - title: 'NativeMEM: Native Memory Compression for Long-Horizon Robotic Manipulation'
   arxiv: '2607.06678'
-  url: https://arxiv.org/abs/2607.06678
+  url: https://arxiv.org/pdf/2607.06678
   institution: Horizon Robotics, PKU, BUAA, CUHK
   venue: arXiv 2026
   domain: robot
@@ -2727,7 +2727,7 @@
   date: '2026-07-07'
 - title: 'WCog-VLA: A Dual-Level World-Cognitive Vision-Language-Action Model for End-to-End Autonomous Driving'
   arxiv: '2607.08375'
-  url: https://arxiv.org/abs/2607.08375
+  url: https://arxiv.org/pdf/2607.08375
   institution: NTU, Tongji
   venue: arXiv 2026
   domain: ad
@@ -2736,7 +2736,7 @@
   date: '2026-07-09'
 - title: 'Harness VLA: Steering Frozen VLAs into Reliable Manipulation Primitives via Memory-Guided Agents'
   arxiv: '2607.08448'
-  url: https://arxiv.org/abs/2607.08448
+  url: https://arxiv.org/pdf/2607.08448
   institution: Tsinghua, Striding AI, Purdue, CASIA, Infinigence AI, Zhongguancun Academy, HKUST
   venue: arXiv 2026
   domain: robot
@@ -2750,7 +2750,7 @@
   project: https://harnessvla.github.io/
 - title: Cognitive-structured Multimodal Agent for Multimodal Understanding, Generation, and Editing
   arxiv: '2607.08497'
-  url: https://arxiv.org/abs/2607.08497
+  url: https://arxiv.org/pdf/2607.08497
   institution: Tencent, PKU
   venue: arXiv 2026
   domain: general
@@ -2759,7 +2759,7 @@
   date: '2026-07-09'
 - title: Artificial Foveated Perception for Mitigating Shortcut Learning in Robotic Foundation Models
   arxiv: '2607.10655'
-  url: https://arxiv.org/abs/2607.10655
+  url: https://arxiv.org/pdf/2607.10655
   institution: Imperial, PKU, Yale
   venue: arXiv 2026
   domain: robot
@@ -2768,7 +2768,7 @@
   date: '2026-07-12'
 - title: 'ABot-AgentOS: A General Robotic Agent OS with Lifelong Multi-modal Memory'
   arxiv: '2607.10350'
-  url: https://arxiv.org/abs/2607.10350
+  url: https://arxiv.org/pdf/2607.10350
   institution: Alibaba
   venue: arXiv 2026
   domain: robot
@@ -2777,7 +2777,7 @@
   date: '2026-07-11'
 - title: 'From World Action Models to Embodied Brains: A Roadmap for Open-World Physical Intelligence'
   arxiv: '2607.11689'
-  url: https://arxiv.org/abs/2607.11689
+  url: https://arxiv.org/pdf/2607.11689
   institution: Physical Intelligence
   venue: arXiv 2026
   domain: general
@@ -2786,7 +2786,7 @@
   date: '2026-07-13'
 - title: 'ABot-N1: Toward a General Visual Language Navigation Foundation Model'
   arxiv: '2607.10383'
-  url: https://arxiv.org/abs/2607.10383
+  url: https://arxiv.org/pdf/2607.10383
   institution: Alibaba
   venue: arXiv 2026
   domain: robot
@@ -2795,7 +2795,7 @@
   date: '2026-07-11'
 - title: 'Xiaomi-Robotics-U0: Unified Embodied Synthesis with World Foundation Model'
   arxiv: '2607.11643'
-  url: https://arxiv.org/abs/2607.11643
+  url: https://arxiv.org/pdf/2607.11643
   institution: Xiaomi
   venue: arXiv 2026
   domain: robot
@@ -2804,7 +2804,7 @@
   date: '2026-07-13'
 - title: 'UniVR: Thinking in Visual Space for Unified Visual Reasoning'
   arxiv: '2607.12800'
-  url: https://arxiv.org/abs/2607.12800
+  url: https://arxiv.org/pdf/2607.12800
   institution: ByteDance, BJTU
   venue: arXiv 2026
   domain: general
@@ -2813,7 +2813,7 @@
   date: '2026-07-14'
 - title: 'ReflectVLN: Training Vision-Language Navigation Agents with Reflective Reasoning'
   arxiv: '2607.12680'
-  url: https://arxiv.org/abs/2607.12680
+  url: https://arxiv.org/pdf/2607.12680
   institution: Alibaba, BUAA
   venue: arXiv 2026
   domain: robot
@@ -2822,7 +2822,7 @@
   date: '2026-07-14'
 - title: 'VisCo: Leveraging Large Language Models as Intrinsic Encoders for Visual Token Compression'
   arxiv: '2607.12756'
-  url: https://arxiv.org/abs/2607.12756
+  url: https://arxiv.org/pdf/2607.12756
   institution: USTC
   venue: arXiv 2026
   domain: general
@@ -2831,7 +2831,7 @@
   date: '2026-07-14'
 - title: 'M4World: A Multi-view Multimodal Driving World Model for Interactive Object Manipulation and Minute-long Streaming'
   arxiv: '2607.14005'
-  url: https://arxiv.org/abs/2607.14005
+  url: https://arxiv.org/pdf/2607.14005
   institution: Meituan, CASIA, CAS, BIT
   venue: arXiv 2026
   domain: ad
@@ -2840,7 +2840,7 @@
   date: '2026-07-15'
 - title: 'Zero2Skill: Bootstrapping Robot Skills through Autonomous Data Collection, Training, and Deployment'
   arxiv: '2607.14047'
-  url: https://arxiv.org/abs/2607.14047
+  url: https://arxiv.org/pdf/2607.14047
   institution: Cornell, Tsinghua, Nanjing Univ, CAS
   venue: arXiv 2026
   domain: robot
@@ -2853,7 +2853,7 @@
   rsi_order: 14
 - title: 'GigaWorld-Policy-0.5: A Faster and Stronger WAM Empowered by AutoResearch'
   arxiv: '2607.13960'
-  url: https://arxiv.org/abs/2607.13960
+  url: https://arxiv.org/pdf/2607.13960
   institution: Tsinghua
   venue: arXiv 2026
   domain: robot
@@ -2862,7 +2862,7 @@
   date: '2026-07-15'
 - title: 'RxBrain: Embodied Cognition Foundation Model with Joint Language-Visual Reasoning and Imagination'
   arxiv: '2607.14187'
-  url: https://arxiv.org/abs/2607.14187
+  url: https://arxiv.org/pdf/2607.14187
   institution: Tencent
   venue: arXiv 2026
   domain: robot
@@ -2871,7 +2871,7 @@
   date: '2026-07-15'
 - title: 'On the Design of Qwen3.8-Next Architecture: Evaluation, Efficiency, and Training Stability'
   arxiv: '2608.30320'
-  url: https://arxiv.org/abs/2608.30320
+  url: https://arxiv.org/pdf/2608.30320
   institution: Alibaba Group
   venue: arXiv 2026
   domain: general
@@ -2880,7 +2880,7 @@
   date: '2026-08-31'
 - title: 'Action QFormer: Structured Representation Shaping under Action Supervision in Vision-Language-Action Models'
   arxiv: '2607.14635'
-  url: https://arxiv.org/abs/2607.14635
+  url: https://arxiv.org/pdf/2607.14635
   institution: UC Berkeley, Tsinghua, CUHK, HKU
   venue: arXiv 2026
   domain: robot
@@ -2889,7 +2889,7 @@
   date: '2026-07-16'
 - title: 'FoMoVLA: Bridging Visual Foresight and Motion Guidance for Vision-Language-Action Models'
   arxiv: '2607.14739'
-  url: https://arxiv.org/abs/2607.14739
+  url: https://arxiv.org/pdf/2607.14739
   institution: Li Auto, Tsinghua, CAS
   venue: arXiv 2026
   domain: robot
@@ -2898,7 +2898,7 @@
   date: '2026-07-16'
 - title: Scaling Behavior Foundation Model for Humanoid Robots
   arxiv: '2607.15163'
-  url: https://arxiv.org/abs/2607.15163
+  url: https://arxiv.org/pdf/2607.15163
   institution: Galbot, Tsinghua, PKU, SJTU
   venue: arXiv 2026
   domain: robot
@@ -2907,7 +2907,7 @@
   date: '2026-07-16'
 - title: 'Xiaomi-Robotics-1: Scaling Vision-Language-Action Models with over 100K Hours of Real-World Trajectories'
   arxiv: '2607.15330'
-  url: https://arxiv.org/abs/2607.15330
+  url: https://arxiv.org/pdf/2607.15330
   institution: Xiaomi
   venue: arXiv 2026
   domain: robot
@@ -2917,7 +2917,7 @@
   featured: true
 - title: 'RynnBrain 1.1: Towards More Capable and Generalizable Embodied Foundation Model'
   arxiv: '2607.17977'
-  url: https://arxiv.org/abs/2607.17977
+  url: https://arxiv.org/pdf/2607.17977
   institution: Alibaba
   venue: arXiv 2026
   domain: robot
@@ -2926,7 +2926,7 @@
   date: '2026-07-20'
 - title: 'PhyAgentOS: A Self-Evolving Operating System for Embodied Agents with Decoupled Cognitive Planning and Physical Execution'
   arxiv: '2607.16636'
-  url: https://arxiv.org/abs/2607.16636
+  url: https://arxiv.org/pdf/2607.16636
   institution: SYSU, PCL
   venue: arXiv 2026
   domain: robot
@@ -2935,7 +2935,7 @@
   date: '2026-07-18'
 - title: 'IGGT4D: Streaming 4D Instance-Grounded Geometry Transformer'
   arxiv: '2607.19228'
-  url: https://arxiv.org/abs/2607.19228
+  url: https://arxiv.org/pdf/2607.19228
   institution: Horizon Robotics, NTU
   venue: arXiv 2026
   domain: general
@@ -2944,7 +2944,7 @@
   date: '2026-07-21'
 - title: 'RoboInter1.5: A Holistic Intermediate Representation Suite for Embodied World Modeling and Robotic Manipulation'
   arxiv: '2607.18709'
-  url: https://arxiv.org/abs/2607.18709
+  url: https://arxiv.org/pdf/2607.18709
   institution: Shanghai AI Lab
   venue: arXiv 2026
   domain: robot
@@ -2953,7 +2953,7 @@
   date: '2026-07-21'
 - title: 'PerceptDrive: Perception Prior World-Action Modeling with Adaptive Expert Routing for End-to-End Autonomous Driving'
   arxiv: '2607.20175'
-  url: https://arxiv.org/abs/2607.20175
+  url: https://arxiv.org/pdf/2607.20175
   institution: Alibaba, Tsinghua
   venue: arXiv 2026
   domain: ad
@@ -2963,7 +2963,7 @@
   featured: true
 - title: 'Capek 0.5: An Execution-Centric Vision-Language Model for Embodied Intelligence'
   arxiv: '2608.06756'
-  url: https://arxiv.org/abs/2608.06756
+  url: https://arxiv.org/pdf/2608.06756
   institution: XPeng Robotics
   venue: arXiv 2026
   domain: robot
@@ -2972,7 +2972,7 @@
   date: '2026-08-07'
 - title: 'PhysBrain 1.5: From Vision-Language Models to Physical Foundation Models'
   arxiv: '2609.14973'
-  url: https://arxiv.org/abs/2609.14973
+  url: https://arxiv.org/pdf/2609.14973
   institution: DeepCybo
   venue: arXiv 2026
   domain: robot
@@ -2981,7 +2981,7 @@
   date: '2026-09-14'
 - title: 'Progress Reward Modeling for Robotic Learning: A Comprehensive Survey'
   arxiv: '2607.21655'
-  url: https://arxiv.org/abs/2607.21655
+  url: https://arxiv.org/pdf/2607.21655
   institution: CMU, UIUC, UW-Madison, Northwestern
   venue: arXiv 2026
   domain: general
@@ -2991,7 +2991,7 @@
   featured: true
 - title: 'Voyager: An Open-Ended Embodied Agent with Large Language Models'
   arxiv: '2305.16291'
-  url: https://arxiv.org/abs/2305.16291
+  url: https://arxiv.org/pdf/2305.16291
   institution: NVIDIA, Caltech, UT Austin, Stanford, UW-Madison
   venue: NeurIPS 2023 Workshop
   domain: robot
@@ -3005,7 +3005,7 @@
   project: https://voyager.minedojo.org/
 - title: 'ENPIRE: Agentic Robot Policy Self-Improvement in the Real World'
   arxiv: '2606.19980'
-  url: https://arxiv.org/abs/2606.19980
+  url: https://arxiv.org/pdf/2606.19980
   institution: NVIDIA, CMU, UC Berkeley
   venue: arXiv 2026
   domain: robot
@@ -3018,7 +3018,7 @@
   project: https://research.nvidia.com/labs/gear/enpire/
 - title: 'ASPIRE: Agentic /Skills Discovery for Robotics'
   arxiv: '2607.00272'
-  url: https://arxiv.org/abs/2607.00272
+  url: https://arxiv.org/pdf/2607.00272
   institution: NVIDIA, UMich, UIUC, UC Berkeley, CMU
   venue: arXiv 2026
   domain: robot
@@ -3032,7 +3032,7 @@
   project: https://research.nvidia.com/labs/gear/aspire/
 - title: 'Self-Evolving Embodied Agents via Skill-Harness Evolution'
   arxiv: '2608.11350'
-  url: https://arxiv.org/abs/2608.11350
+  url: https://arxiv.org/pdf/2608.11350
   institution: Northeastern Univ, Microsoft Research
   venue: arXiv 2026
   domain: robot
@@ -3044,7 +3044,7 @@
   rsi_order: 15
 - title: 'Self-Evolving AI for Humanoids: Mechanisms, Safety, and Evaluation of Post-Deployment Self-Improvement'
   arxiv: '2609.13236'
-  url: https://arxiv.org/abs/2609.13236
+  url: https://arxiv.org/pdf/2609.13236
   institution: Kyung Hee Univ, NTU
   venue: arXiv 2026
   domain: general
@@ -3056,7 +3056,7 @@
   rsi_order: 16
 - title: 'ME-Brain-1.0: Memory, Cognition and Action for Evolving Embodied Intelligence'
   arxiv: '2609.24271'
-  url: https://arxiv.org/abs/2609.24271
+  url: https://arxiv.org/pdf/2609.24271
   institution: Li Auto
   venue: arXiv 2026
   domain: robot
@@ -3068,7 +3068,7 @@
   rsi_order: 17
 - title: 'Know Your Body: A Harness for Direct and Self-Improving Robot Control with VLMs'
   arxiv: '2609.28530'
-  url: https://arxiv.org/abs/2609.28530
+  url: https://arxiv.org/pdf/2609.28530
   institution: Nanjing Univ, Ant Group, ZJU
   venue: arXiv 2026
   domain: robot
@@ -3081,7 +3081,7 @@
   project: https://loule0-0.github.io/KnowBody/
 - title: 'RegenHarness: A Robot Agent Harness with Evidence-Gated Recursive Self-Improvement'
   arxiv: '2609.27612'
-  url: https://arxiv.org/abs/2609.27612
+  url: https://arxiv.org/pdf/2609.27612
   institution: Country Garden Services, HUST, Omni AI
   venue: arXiv 2026
   domain: robot
@@ -3093,7 +3093,7 @@
   rsi_order: 19
 - title: 'RoboCat: A Self-Improving Generalist Agent for Robotic Manipulation'
   arxiv: '2306.11706'
-  url: https://arxiv.org/abs/2306.11706
+  url: https://arxiv.org/pdf/2306.11706
   institution: Google DeepMind
   venue: arXiv 2023
   domain: robot
@@ -3106,7 +3106,7 @@
   project: https://deepmind.google/discover/blog/robocat-a-self-improving-robotic-agent/
 - title: 'Eureka: Human-Level Reward Design via Coding Large Language Models'
   arxiv: '2310.12931'
-  url: https://arxiv.org/abs/2310.12931
+  url: https://arxiv.org/pdf/2310.12931
   institution: NVIDIA, UPenn, Caltech, UT Austin
   venue: ICLR 2024
   domain: robot
@@ -3119,7 +3119,7 @@
   project: https://eureka-research.github.io/
 - title: 'AutoRT: Embodied Foundation Models for Large Scale Orchestration of Robotic Agents'
   arxiv: '2401.12963'
-  url: https://arxiv.org/abs/2401.12963
+  url: https://arxiv.org/pdf/2401.12963
   institution: Google DeepMind
   venue: arXiv 2024
   domain: robot
@@ -3132,7 +3132,7 @@
   project: https://auto-rt.github.io/
 - title: 'A Self-Correcting Vision-Language-Action Model for Fast and Slow System Manipulation'
   arxiv: '2405.17418'
-  url: https://arxiv.org/abs/2405.17418
+  url: https://arxiv.org/pdf/2405.17418
   institution: PKU
   venue: arXiv 2024
   domain: robot
@@ -3144,7 +3144,7 @@
   rsi_order: 5
 - title: 'Autonomous Improvement of Instruction Following Skills via Foundation Models'
   arxiv: '2407.20635'
-  url: https://arxiv.org/abs/2407.20635
+  url: https://arxiv.org/pdf/2407.20635
   institution: UC Berkeley
   venue: CoRL 2024
   domain: robot
@@ -3157,7 +3157,7 @@
   project: https://auto-improvement.github.io/
 - title: 'Self-Improving Loops for Visual Robotic Planning'
   arxiv: '2506.06658'
-  url: https://arxiv.org/abs/2506.06658
+  url: https://arxiv.org/pdf/2506.06658
   institution: Brown, Harvard
   venue: ICLR 2026
   domain: robot
@@ -3170,7 +3170,7 @@
   project: https://diffusion-supervision.github.io/silvr/
 - title: 'Self-Improving Embodied Foundation Models'
   arxiv: '2509.15155'
-  url: https://arxiv.org/abs/2509.15155
+  url: https://arxiv.org/pdf/2509.15155
   institution: Google DeepMind
   venue: NeurIPS 2025
   domain: robot
@@ -3183,7 +3183,7 @@
   project: https://self-improving-efms.github.io/
 - title: 'Self-Improving Vision-Language-Action Models with Data Generation via Residual RL'
   arxiv: '2511.00091'
-  url: https://arxiv.org/abs/2511.00091
+  url: https://arxiv.org/pdf/2511.00091
   institution: NVIDIA, CMU, UC Berkeley, UT Austin
   venue: ICLR 2026
   domain: robot
@@ -3196,7 +3196,7 @@
   project: https://wenlixiao.com/self-improve-VLA-PLD
 - title: 'ChauffeurNet: Learning to Drive by Imitating the Best and Synthesizing the Worst'
   arxiv: '1812.03079'
-  url: https://arxiv.org/abs/1812.03079
+  url: https://arxiv.org/pdf/1812.03079
   institution: Waymo
   venue: arXiv Technical Report 2018
   domain: ad
@@ -3208,7 +3208,7 @@
   classic_order: 10
 - title: 'Wayformer: Motion Forecasting via Simple & Efficient Attention Networks'
   arxiv: '2207.05844'
-  url: https://arxiv.org/abs/2207.05844
+  url: https://arxiv.org/pdf/2207.05844
   institution: Waymo
   venue: CoRL 2022
   domain: ad
@@ -3219,7 +3219,7 @@
   classic_order: 20
 - title: 'MotionLM: Multi-Agent Motion Forecasting as Language Modeling'
   arxiv: '2309.16534'
-  url: https://arxiv.org/abs/2309.16534
+  url: https://arxiv.org/pdf/2309.16534
   institution: Waymo
   venue: ICCV 2023
   domain: ad
@@ -3230,7 +3230,7 @@
   classic_order: 30
 - title: 'GAIA-1: A Generative World Model for Autonomous Driving'
   arxiv: '2309.17080'
-  url: https://arxiv.org/abs/2309.17080
+  url: https://arxiv.org/pdf/2309.17080
   institution: Wayve
   venue: arXiv Technical Report 2023
   domain: ad
@@ -3242,7 +3242,7 @@
   classic_order: 40
 - title: 'EMMA: End-to-End Multimodal Model for Autonomous Driving'
   arxiv: '2410.23262'
-  url: https://arxiv.org/abs/2410.23262
+  url: https://arxiv.org/pdf/2410.23262
   institution: Waymo
   venue: TMLR 2025
   domain: ad
@@ -3254,7 +3254,7 @@
   classic_order: 50
 - title: 'CLIPort: What and Where Pathways for Robotic Manipulation'
   arxiv: '2109.12098'
-  url: https://arxiv.org/abs/2109.12098
+  url: https://arxiv.org/pdf/2109.12098
   institution: NVIDIA, UW
   venue: CoRL 2021
   domain: robot
@@ -3267,7 +3267,7 @@
   classic_order: 110
 - title: 'Do As I Can, Not As I Say: Grounding Language in Robotic Affordances'
   arxiv: '2204.01691'
-  url: https://arxiv.org/abs/2204.01691
+  url: https://arxiv.org/pdf/2204.01691
   institution: Robotics at Google, Everyday Robots, Google Research
   venue: CoRL 2022
   domain: robot
@@ -3279,7 +3279,7 @@
   classic_order: 120
 - title: 'Inner Monologue: Embodied Reasoning through Planning with Language Models'
   arxiv: '2207.05608'
-  url: https://arxiv.org/abs/2207.05608
+  url: https://arxiv.org/pdf/2207.05608
   institution: Robotics at Google
   venue: CoRL 2022
   domain: robot
@@ -3291,7 +3291,7 @@
   classic_order: 130
 - title: 'Code as Policies: Language Model Programs for Embodied Control'
   arxiv: '2209.07753'
-  url: https://arxiv.org/abs/2209.07753
+  url: https://arxiv.org/pdf/2209.07753
   institution: Robotics at Google
   venue: ICRA 2023
   domain: robot
@@ -3303,7 +3303,7 @@
   classic_order: 140
 - title: 'RT-1: Robotics Transformer for Real-World Control at Scale'
   arxiv: '2212.06817'
-  url: https://arxiv.org/abs/2212.06817
+  url: https://arxiv.org/pdf/2212.06817
   institution: Robotics at Google, Everyday Robots, Google Research
   venue: RSS 2023
   domain: robot
@@ -3316,7 +3316,7 @@
   classic_order: 150
 - title: 'PaLM-E: An Embodied Multimodal Language Model'
   arxiv: '2303.03378'
-  url: https://arxiv.org/abs/2303.03378
+  url: https://arxiv.org/pdf/2303.03378
   institution: Robotics at Google, TU Berlin, Google Research
   venue: ICML 2023
   domain: robot
@@ -3328,7 +3328,7 @@
   classic_order: 160
 - title: 'RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control'
   arxiv: '2307.15818'
-  url: https://arxiv.org/abs/2307.15818
+  url: https://arxiv.org/pdf/2307.15818
   institution: Google DeepMind
   venue: arXiv 2023
   domain: robot
@@ -3340,7 +3340,7 @@
   classic_order: 170
 - title: 'VIMA: General Robot Manipulation with Multimodal Prompts'
   arxiv: '2210.03094'
-  url: https://arxiv.org/abs/2210.03094
+  url: https://arxiv.org/pdf/2210.03094
   institution: NVIDIA, Stanford, Caltech, UT Austin
   venue: ICML 2023
   domain: robot
@@ -3353,7 +3353,7 @@
   classic_order: 180
 - title: 'Perceiver-Actor: A Multi-Task Transformer for Robotic Manipulation'
   arxiv: '2209.05451'
-  url: https://arxiv.org/abs/2209.05451
+  url: https://arxiv.org/pdf/2209.05451
   institution: NVIDIA, UW
   venue: CoRL 2022
   domain: robot
@@ -3366,7 +3366,7 @@
   classic_order: 190
 - title: 'Open X-Embodiment: Robotic Learning Datasets and RT-X Models'
   arxiv: '2310.08864'
-  url: https://arxiv.org/abs/2310.08864
+  url: https://arxiv.org/pdf/2310.08864
   institution: Google DeepMind, UC Berkeley, Stanford
   venue: ICRA 2024
   domain: robot
@@ -3378,7 +3378,7 @@
   classic_order: 200
 - title: 'Diffusion Policy: Visuomotor Policy Learning via Action Diffusion'
   arxiv: '2303.04137'
-  url: https://arxiv.org/abs/2303.04137
+  url: https://arxiv.org/pdf/2303.04137
   institution: Columbia, MIT, TRI
   venue: RSS 2023
   domain: robot
@@ -3391,7 +3391,7 @@
   classic_order: 210
 - title: Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware
   arxiv: '2304.13705'
-  url: https://arxiv.org/abs/2304.13705
+  url: https://arxiv.org/pdf/2304.13705
   institution: Stanford, UC Berkeley
   venue: RSS 2023
   domain: robot
@@ -3404,7 +3404,7 @@
   classic_order: 220
 - title: 'BridgeData V2: A Dataset for Robot Learning at Scale'
   arxiv: '2308.12952'
-  url: https://arxiv.org/abs/2308.12952
+  url: https://arxiv.org/pdf/2308.12952
   institution: UC Berkeley
   venue: CoRL 2023
   domain: robot
@@ -3416,7 +3416,7 @@
   classic_order: 230
 - title: 'Octo: An Open-Source Generalist Robot Policy'
   arxiv: '2405.12213'
-  url: https://arxiv.org/abs/2405.12213
+  url: https://arxiv.org/pdf/2405.12213
   institution: UC Berkeley, Stanford, CMU, Google DeepMind
   venue: RSS 2024
   domain: robot
@@ -3429,7 +3429,7 @@
   classic_order: 240
 - title: 'DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset'
   arxiv: '2403.12945'
-  url: https://arxiv.org/abs/2403.12945
+  url: https://arxiv.org/pdf/2403.12945
   institution: Stanford, UC Berkeley, TRI, CMU, UT Austin, Univ of Montreal, Univ of Edinburgh, Princeton, UW, KAIST, UCSD, Google DeepMind, UC Davis, UPenn, Columbia, Yonsei Univ
   venue: RSS 2024
   domain: robot
@@ -3441,7 +3441,7 @@
   classic_order: 250
 - title: 'OpenVLA: An Open-Source Vision-Language-Action Model'
   arxiv: '2406.09246'
-  url: https://arxiv.org/abs/2406.09246
+  url: https://arxiv.org/pdf/2406.09246
   institution: Stanford, UC Berkeley, Google DeepMind, MIT, TRI
   venue: CoRL 2024
   domain: robot
@@ -3454,7 +3454,7 @@
   classic_order: 260
 - title: 'Mobile ALOHA: Learning Bimanual Mobile Manipulation with Low-Cost Whole-Body Teleoperation'
   arxiv: '2401.02117'
-  url: https://arxiv.org/abs/2401.02117
+  url: https://arxiv.org/pdf/2401.02117
   institution: Stanford
   venue: CoRL 2024
   domain: robot
@@ -3467,7 +3467,7 @@
   classic_order: 270
 - title: 'π0: A Vision-Language-Action Flow Model for General Robot Control'
   arxiv: '2410.24164'
-  url: https://arxiv.org/abs/2410.24164
+  url: https://arxiv.org/pdf/2410.24164
   institution: Physical Intelligence
   venue: RSS 2025
   domain: robot
@@ -3480,7 +3480,7 @@
   classic_order: 280
 - title: 'FAST: Efficient Action Tokenization for Vision-Language-Action Models'
   arxiv: '2501.09747'
-  url: https://arxiv.org/abs/2501.09747
+  url: https://arxiv.org/pdf/2501.09747
   institution: Physical Intelligence, UC Berkeley, Stanford
   venue: arXiv 2025
   domain: robot
@@ -3493,7 +3493,7 @@
   classic_order: 290
 - title: 'π0.5: a Vision-Language-Action Model with Open-World Generalization'
   arxiv: '2504.16054'
-  url: https://arxiv.org/abs/2504.16054
+  url: https://arxiv.org/pdf/2504.16054
   institution: Physical Intelligence
   venue: arXiv 2025
   domain: robot
@@ -3506,7 +3506,7 @@
   classic_order: 300
 - title: 'Grounded Language-Image Pre-training'
   arxiv: '2112.03857'
-  url: https://arxiv.org/abs/2112.03857
+  url: https://arxiv.org/pdf/2112.03857
   institution: Microsoft Research, UCLA, UW, UW-Madison
   venue: CVPR 2022
   domain: general
@@ -3518,7 +3518,7 @@
   classic_order: 410
 - title: Simple Open-Vocabulary Object Detection with Vision Transformers
   arxiv: '2205.06230'
-  url: https://arxiv.org/abs/2205.06230
+  url: https://arxiv.org/pdf/2205.06230
   institution: Google Research
   venue: ECCV 2022
   domain: general
@@ -3530,7 +3530,7 @@
   classic_order: 420
 - title: 'DetCLIP: Dictionary-Enriched Visual-Concept Paralleled Pre-training for Open-world Detection'
   arxiv: '2209.09407'
-  url: https://arxiv.org/abs/2209.09407
+  url: https://arxiv.org/pdf/2209.09407
   institution: Huawei, SYSU, HKUST
   venue: NeurIPS 2022
   domain: general
@@ -3541,7 +3541,7 @@
   classic_order: 430
 - title: 'Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection'
   arxiv: '2303.05499'
-  url: https://arxiv.org/abs/2303.05499
+  url: https://arxiv.org/pdf/2303.05499
   institution: IDEA Research, HKUST, Tsinghua, CUHK-SZ, Microsoft Research, SCUT
   venue: ECCV 2024
   domain: general
@@ -3553,7 +3553,7 @@
   classic_order: 440
 - title: 'DetCLIPv2: Scalable Open-Vocabulary Object Detection Pre-training via Word-Region Alignment'
   arxiv: '2304.04514'
-  url: https://arxiv.org/abs/2304.04514
+  url: https://arxiv.org/pdf/2304.04514
   institution: Huawei, SYSU, HKUST
   venue: CVPR 2023
   domain: general
@@ -3564,7 +3564,7 @@
   classic_order: 450
 - title: Scaling Open-Vocabulary Object Detection
   arxiv: '2306.09683'
-  url: https://arxiv.org/abs/2306.09683
+  url: https://arxiv.org/pdf/2306.09683
   institution: Google DeepMind
   venue: CVPR 2024
   domain: general
@@ -3576,7 +3576,7 @@
   classic_order: 460
 - title: 'MineDojo: Building Open-Ended Embodied Agents with Internet-Scale Knowledge'
   arxiv: '2206.08853'
-  url: https://arxiv.org/abs/2206.08853
+  url: https://arxiv.org/pdf/2206.08853
   institution: NVIDIA, Caltech, Stanford, Columbia, SJTU, UT Austin
   venue: NeurIPS 2022
   domain: general
@@ -3589,7 +3589,7 @@
   classic_order: 470
 - title: 'Genie: Generative Interactive Environments'
   arxiv: '2402.15391'
-  url: https://arxiv.org/abs/2402.15391
+  url: https://arxiv.org/pdf/2402.15391
   institution: Google DeepMind
   venue: ICML 2024
   domain: general
@@ -3601,7 +3601,7 @@
   classic_order: 480
 - title: Planning-oriented Autonomous Driving
   arxiv: '2212.10156'
-  url: https://arxiv.org/abs/2212.10156
+  url: https://arxiv.org/pdf/2212.10156
   institution: Shanghai AI Lab, WHU, SenseTime
   venue: CVPR 2023
   domain: ad
@@ -3614,7 +3614,7 @@
   classic_order: 25
 - title: 'DriveLM: Driving with Graph Visual Question Answering'
   arxiv: '2312.14150'
-  url: https://arxiv.org/abs/2312.14150
+  url: https://arxiv.org/pdf/2312.14150
   institution: Shanghai AI Lab, Univ of Tübingen, Tübingen AI Center, HKU
   venue: ECCV 2024
   domain: ad
@@ -3627,7 +3627,7 @@
   classic_order: 42
 - title: 'DriveVLM: The Convergence of Autonomous Driving and Large Vision-Language Models'
   arxiv: '2402.12289'
-  url: https://arxiv.org/abs/2402.12289
+  url: https://arxiv.org/pdf/2402.12289
   institution: Tsinghua, Li Auto
   venue: CoRL 2024
   domain: ad
@@ -3639,7 +3639,7 @@
   classic_order: 44
 - title: 'HyWorldVLA: A Vision-Language-Action Model with Hybrid World Modeling for Autonomous Driving'
   arxiv: '2607.20988'
-  url: https://arxiv.org/abs/2607.20988
+  url: https://arxiv.org/pdf/2607.20988
   institution: BYD
   venue: arXiv 2026
   domain: ad
@@ -3648,7 +3648,7 @@
   date: '2026-07-23'
 - title: Ordered Action Tokens for Visuomotor Policy Learning
   arxiv: '2607.21670'
-  url: https://arxiv.org/abs/2607.21670
+  url: https://arxiv.org/pdf/2607.21670
   institution: Stanford, Harvard
   venue: arXiv 2026
   domain: robot
@@ -3657,7 +3657,7 @@
   date: '2026-07-23'
 - title: 'Data Pyramid for Embodied Manipulation: A Survey'
   arxiv: '2607.24744'
-  url: https://arxiv.org/abs/2607.24744
+  url: https://arxiv.org/pdf/2607.24744
   institution: PKU, SJTU, Nanjing Univ, CUHK
   venue: arXiv 2026
   domain: general
@@ -3666,7 +3666,7 @@
   date: '2026-07-27'
 - title: 'MOJITO: Modal Joint Learning for Unified End-to-End Autonomous Driving'
   arxiv: '2607.23511'
-  url: https://arxiv.org/abs/2607.23511
+  url: https://arxiv.org/pdf/2607.23511
   institution: Li Auto, USTC
   venue: arXiv 2026
   domain: ad
@@ -3675,7 +3675,7 @@
   date: '2026-07-26'
 - title: 'Towards Trustworthy Embodied Intelligence: A Systems Framework and Graded Trustworthiness Levels'
   arxiv: '2607.26121'
-  url: https://arxiv.org/abs/2607.26121
+  url: https://arxiv.org/pdf/2607.26121
   institution: Tsinghua, PKU, HKUST, HKU
   venue: arXiv 2026
   domain: general
@@ -3684,7 +3684,7 @@
   date: '2026-07-28'
 - title: 'ACE-Data-0: Human-Centric Ambient Capture as Embodied Data Engine'
   arxiv: '2607.28625'
-  url: https://arxiv.org/abs/2607.28625
+  url: https://arxiv.org/pdf/2607.28625
   institution: NTU
   venue: arXiv 2026
   domain: robot
@@ -3693,7 +3693,7 @@
   date: '2026-07-30'
 - title: 'Look Where It Matters: Adaptive Visual Refinement for Vision-Language-Action Models'
   arxiv: '2608.02197'
-  url: https://arxiv.org/abs/2608.02197
+  url: https://arxiv.org/pdf/2608.02197
   institution: XJTU
   venue: arXiv 2026
   domain: robot
@@ -3702,7 +3702,7 @@
   date: '2026-08-03'
 - title: 'Qwen-3D: A Generalist 3D Vision-Language Model for Spatial Understanding'
   arxiv: '2608.02980'
-  url: https://arxiv.org/abs/2608.02980
+  url: https://arxiv.org/pdf/2608.02980
   institution: Alibaba, CMU
   venue: arXiv 2026
   domain: general
@@ -3711,7 +3711,7 @@
   date: '2026-08-04'
 - title: 'Weights or Skills? A Survey of Robot-Learning Techniques: from Action-Predicting Weights to Robots that Write their Own Skills'
   arxiv: '2608.01851'
-  url: https://arxiv.org/abs/2608.01851
+  url: https://arxiv.org/pdf/2608.01851
   institution: UC Berkeley
   venue: arXiv 2026
   domain: general
@@ -3720,7 +3720,7 @@
   date: '2026-08-03'
 - title: 'ChainVLA: Chaining Vision-Language-Action Queries through a Unified Execution State for Long-Horizon Manipulation'
   arxiv: '2608.02326'
-  url: https://arxiv.org/abs/2608.02326
+  url: https://arxiv.org/pdf/2608.02326
   institution: Tsinghua, Tsinghua Shenzhen
   venue: arXiv 2026
   domain: robot
@@ -3729,7 +3729,7 @@
   date: '2026-08-03'
 - title: How Should Vision-Language-Action Models Use Proprioceptive State?
   arxiv: '2608.03052'
-  url: https://arxiv.org/abs/2608.03052
+  url: https://arxiv.org/pdf/2608.03052
   institution: Allen AI, CUHK, HKUST, HKU
   venue: arXiv 2026
   domain: robot
@@ -3738,7 +3738,7 @@
   date: '2026-08-04'
 - title: 'DH-VLM: Dual-Horizon Cooperative Latent Reasoning for Autonomous Driving'
   arxiv: '2608.09333'
-  url: https://arxiv.org/abs/2608.09333
+  url: https://arxiv.org/pdf/2608.09333
   institution: Tsinghua
   venue: arXiv 2026
   domain: ad
@@ -3747,7 +3747,7 @@
   date: '2026-08-10'
 - title: 'HarnessWAM: Bridging Prediction and Deliberation in World Action Models'
   arxiv: '2608.09516'
-  url: https://arxiv.org/abs/2608.09516
+  url: https://arxiv.org/pdf/2608.09516
   institution: CASIA, CAS, BIT
   venue: arXiv 2026
   domain: robot
@@ -3756,7 +3756,7 @@
   date: '2026-08-10'
 - title: 'Lost in Reconstruction: Aligning Action Representations with Language in Vision-Language-Action Models'
   arxiv: '2608.10484'
-  url: https://arxiv.org/abs/2608.10484
+  url: https://arxiv.org/pdf/2608.10484
   institution: CMU
   venue: arXiv 2026
   domain: robot
@@ -3765,7 +3765,7 @@
   date: '2026-08-11'
 - title: 'BrainWAM: Action-Space Coordination of Semantic Priors and Predictive Dynamics for Autonomous Driving'
   arxiv: '2608.12854'
-  url: https://arxiv.org/abs/2608.12854
+  url: https://arxiv.org/pdf/2608.12854
   institution: Li Auto, CASIA, CAS
   venue: arXiv 2026
   domain: ad
@@ -3774,7 +3774,7 @@
   date: '2026-08-13'
 - title: Evolve Vision-Language-Action Model into an Agent with On-the-fly Tool-use
   arxiv: '2608.14047'
-  url: https://arxiv.org/abs/2608.14047
+  url: https://arxiv.org/pdf/2608.14047
   institution: Tsinghua, SJTU, CUHK, HKU
   venue: arXiv 2026
   domain: robot
@@ -3783,7 +3783,7 @@
   date: '2026-08-14'
 - title: 'Robo-Dopamine 2.0: History-Conditioned and OOD-Aware Process Reward Modeling for Robotic Manipulation'
   arxiv: '2608.15680'
-  url: https://arxiv.org/abs/2608.15680
+  url: https://arxiv.org/pdf/2608.15680
   institution: Tencent, PKU, SYSU
   venue: arXiv 2026
   domain: robot
@@ -3792,7 +3792,7 @@
   date: '2026-08-16'
 - title: '$τ_0$-VLA: a Hierarchical Robot Foundation Model with World-Model-Guided Test-Time Computation'
   arxiv: '2608.16885'
-  url: https://arxiv.org/abs/2608.16885
+  url: https://arxiv.org/pdf/2608.16885
   institution: Agibot, CUHK, HKU
   venue: arXiv 2026
   domain: robot
@@ -3801,7 +3801,7 @@
   date: '2026-08-17'
 - title: What Matters for Latent Actions in Robot Learning
   arxiv: '2608.19613'
-  url: https://arxiv.org/abs/2608.19613
+  url: https://arxiv.org/pdf/2608.19613
   institution: Xiaomi, NUS
   venue: arXiv 2026
   domain: robot
@@ -3810,7 +3810,7 @@
   date: '2026-08-20'
 - title: 'Roadside-Cooperative Autonomous Driving: From Data Platform to Vision-Language End-to-End Reasoning'
   arxiv: '2608.21032'
-  url: https://arxiv.org/abs/2608.21032
+  url: https://arxiv.org/pdf/2608.21032
   institution: Tsinghua
   venue: arXiv 2026
   domain: ad
@@ -3819,7 +3819,7 @@
   date: '2026-08-21'
 - title: 'Knowing When to Stop: Adaptive Action Chunking via Internal Cross-Attention Dynamics in VLAs'
   arxiv: '2609.00908'
-  url: https://arxiv.org/abs/2609.00908
+  url: https://arxiv.org/pdf/2609.00908
   institution: Tsinghua
   venue: arXiv 2026
   domain: robot
@@ -3828,7 +3828,7 @@
   date: '2026-09-01'
 - title: 'CometVLA: Co-Training on an Embodied Data Pyramid towards Physical Understanding'
   arxiv: '2608.30289'
-  url: https://arxiv.org/abs/2608.30289
+  url: https://arxiv.org/pdf/2608.30289
   institution: JD, SCUT, SYSU, CUHK
   venue: arXiv 2026
   domain: robot
@@ -3837,7 +3837,7 @@
   date: '2026-08-31'
 - title: 'SimpleMemVLA: A Simple but Effective Native-Video Memory for Vision-Language-Action Models'
   arxiv: '2609.05533'
-  url: https://arxiv.org/abs/2609.05533
+  url: https://arxiv.org/pdf/2609.05533
   institution: Tsinghua, PKU, HUST, RUC
   venue: arXiv 2026
   domain: robot
@@ -3846,7 +3846,7 @@
   date: '2026-09-02'
 - title: 'OpenWAM: An Open, Modular Exploration Towards Systematic World-Action Model Pretraining'
   arxiv: '2609.07398'
-  url: https://arxiv.org/abs/2609.07398
+  url: https://arxiv.org/pdf/2609.07398
   institution: Tsinghua, PKU, SJTU, ZJU
   venue: arXiv 2026
   domain: robot
@@ -3855,7 +3855,7 @@
   date: '2026-09-07'
 - title: 'Show-Harness: Just a VLM Agent Can Play Robots'
   arxiv: '2609.10522'
-  url: https://arxiv.org/abs/2609.10522
+  url: https://arxiv.org/pdf/2609.10522
   institution: NUS
   venue: arXiv 2026
   domain: robot
@@ -3864,7 +3864,7 @@
   date: '2026-09-09'
 - title: 'No Free Checker: A Survey of Verifiers for Robot Policies'
   arxiv: '2609.09250'
-  url: https://arxiv.org/abs/2609.09250
+  url: https://arxiv.org/pdf/2609.09250
   institution: ZJU, HKU, CityU HK
   venue: arXiv 2026
   domain: general
@@ -3873,7 +3873,7 @@
   date: '2026-09-08'
 - title: 'READ: Learning Risk-Informed Fields for End-to-End Autonomous Driving'
   arxiv: '2609.12371'
-  url: https://arxiv.org/abs/2609.12371
+  url: https://arxiv.org/pdf/2609.12371
   institution: Tsinghua
   venue: arXiv 2026
   domain: ad
@@ -3882,7 +3882,7 @@
   date: '2026-09-11'
 - title: 'ActionPiece: Rethinking Action Tokenization for Autoregressive Vision-Language-Action Models'
   arxiv: '2609.18487'
-  url: https://arxiv.org/abs/2609.18487
+  url: https://arxiv.org/pdf/2609.18487
   institution: HUST, BUAA, HKUST
   venue: arXiv 2026
   domain: robot
@@ -3891,7 +3891,7 @@
   date: '2026-09-16'
 - title: 'MachEmbodied-U0: Unified Understanding and Generation Model for Embodied Intelligence'
   arxiv: '2609.25627'
-  url: https://arxiv.org/abs/2609.25627
+  url: https://arxiv.org/pdf/2609.25627
   institution: Li Auto
   venue: arXiv 2026
   domain: robot
@@ -3900,7 +3900,7 @@
   date: '2026-09-22'
 - title: 'InternW0: A Foundational Physical World Model for Efficient Real-World Interactions'
   arxiv: '2609.27656'
-  url: https://arxiv.org/abs/2609.27656
+  url: https://arxiv.org/pdf/2609.27656
   institution: Physical Intelligence, Shanghai AI Lab
   venue: arXiv 2026
   domain: robot
@@ -3909,7 +3909,7 @@
   date: '2026-09-23'
 - title: 'WALT: Learning World-Model-Aligned Latent Trajectories for Autonomous Driving'
   arxiv: '2609.30436'
-  url: https://arxiv.org/abs/2609.30436
+  url: https://arxiv.org/pdf/2609.30436
   institution: Nanjing Univ, CUHK, HKUST, HKU
   venue: arXiv 2026
   domain: ad
@@ -3918,7 +3918,7 @@
   date: '2026-09-24'
 - title: 'InternW0-$Δ$: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data'
   arxiv: '2609.31394'
-  url: https://arxiv.org/abs/2609.31394
+  url: https://arxiv.org/pdf/2609.31394
   institution: Physical Intelligence, Shanghai AI Lab
   venue: arXiv 2026
   domain: robot
@@ -3927,7 +3927,7 @@
   date: '2026-09-25'
 - title: Evaluation Is All You Need for Multi-Modal Autonomous Driving
   arxiv: '2609.30818'
-  url: https://arxiv.org/abs/2609.30818
+  url: https://arxiv.org/pdf/2609.30818
   institution: Tsinghua
   venue: arXiv 2026
   domain: ad
@@ -3936,7 +3936,7 @@
   date: '2026-09-25'
 - title: 'Self-Evolving Coding Agents: From Digital Programs to Physical-World Intelligence'
   arxiv: '2609.35432'
-  url: https://arxiv.org/abs/2609.35432
+  url: https://arxiv.org/pdf/2609.35432
   institution: HexaFuture
   venue: arXiv 2026
   domain: robot
@@ -3945,7 +3945,7 @@
   date: '2026-09-28'
 - title: 'In-Context Learning for Robots: Methods and Applications'
   arxiv: '2609.36012'
-  url: https://arxiv.org/abs/2609.36012
+  url: https://arxiv.org/pdf/2609.36012
   institution: Tsinghua, CUHK, HKUST, HKU
   venue: arXiv 2026
   domain: general
@@ -3954,7 +3954,7 @@
   date: '2026-09-28'
 - title: Rethinking Causal Action Tokenization with Conditional Annealing in Flow Matching
   arxiv: '2609.35469'
-  url: https://arxiv.org/abs/2609.35469
+  url: https://arxiv.org/pdf/2609.35469
   institution: UMD, Tsinghua
   venue: arXiv 2026
   domain: robot
@@ -3963,7 +3963,7 @@
   date: '2026-09-28'
 - title: 'RoXDrive: Closed-Loop Reinforcement Learning for End-to-End Autonomous Driving via Action-Faithful Rollouts'
   arxiv: '2609.36851'
-  url: https://arxiv.org/abs/2609.36851
+  url: https://arxiv.org/pdf/2609.36851
   institution: XPeng, CUHK, HKU
   venue: arXiv 2026
   domain: ad
@@ -3972,7 +3972,7 @@
   date: '2026-09-29'
 - title: 'EmbodiRSI: Recursive Self-Improvement for Data-Efficient Robot Adaptation'
   arxiv: '2609.38905'
-  url: https://arxiv.org/abs/2609.38905
+  url: https://arxiv.org/pdf/2609.38905
   institution: ShanghaiTech
   venue: arXiv 2026
   domain: robot
@@ -3981,7 +3981,7 @@
   date: '2026-09-30'
 - title: Vision-Language-Action Autonomous Driving Agent with Language-based Memory
   arxiv: '2609.38641'
-  url: https://arxiv.org/abs/2609.38641
+  url: https://arxiv.org/pdf/2609.38641
   institution: NVIDIA, UIUC
   venue: arXiv 2026
   domain: ad
@@ -3990,7 +3990,7 @@
   date: '2026-09-29'
 - title: 'Rho: A Foundation for Efficiently Adaptable VLA Models'
   arxiv: '2609.38164'
-  url: https://arxiv.org/abs/2609.38164
+  url: https://arxiv.org/pdf/2609.38164
   institution: Microsoft Research
   venue: arXiv 2026
   domain: robot
@@ -3999,7 +3999,7 @@
   date: '2026-09-29'
 - title: 'ExceptionDrive: A Planning-Oriented Counterfactual Corner-Case Benchmark for Autonomous Driving'
   arxiv: '2609.37871'
-  url: https://arxiv.org/abs/2609.37871
+  url: https://arxiv.org/pdf/2609.37871
   institution: ZJU
   venue: arXiv 2026
   domain: ad
@@ -4008,7 +4008,7 @@
   date: '2026-09-29'
 - title: Hierarchical Reasoning Model
   arxiv: '2506.21734'
-  url: https://arxiv.org/abs/2506.21734
+  url: https://arxiv.org/pdf/2506.21734
   institution: Sapient Intelligence, Tsinghua
   venue: arXiv 2025
   domain: general
@@ -4017,7 +4017,7 @@
   date: '2025-06-26'
 - title: 'GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives'
   arxiv: '2609.39601'
-  url: https://arxiv.org/abs/2609.39601
+  url: https://arxiv.org/pdf/2609.39601
   institution: XPeng, UC Berkeley, Princeton, Tsinghua
   venue: arXiv 2026
   domain: general
@@ -4026,7 +4026,7 @@
   date: '2026-09-30'
 - title: 'Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success Rate but 65% Fewer Tokens'
   arxiv: '2610.01939'
-  url: https://arxiv.org/abs/2610.01939
+  url: https://arxiv.org/pdf/2610.01939
   institution: NVIDIA, OpenAI, PKU, NUS
   venue: arXiv 2026
   domain: general
@@ -4035,7 +4035,7 @@
   date: '2026-10-01'
 - title: 'EmbodiedSmith: Scaling Embodied Data through Recursive Self-Improvement Flywheel in Simulation'
   arxiv: '2610.07969'
-  url: https://arxiv.org/abs/2610.07969
+  url: https://arxiv.org/pdf/2610.07969
   institution: Xiaomi, Tsinghua, PKU, ZJU
   venue: arXiv 2026
   domain: robot
@@ -4044,7 +4044,7 @@
   date: '2026-10-06'
 - title: Co-Evolving Robot Orchestrators and Policies through Deployment
   arxiv: '2610.09228'
-  url: https://arxiv.org/abs/2610.09228
+  url: https://arxiv.org/pdf/2610.09228
   institution: NVIDIA, Stanford
   venue: arXiv 2026
   domain: robot
@@ -4053,7 +4053,7 @@
   date: '2026-10-06'
 - title: 'VGGTWorld-VLA: Intent-Conditioned 3D World Evolution for Autonomous Driving'
   arxiv: '2610.11161'
-  url: https://arxiv.org/abs/2610.11161
+  url: https://arxiv.org/pdf/2610.11161
   institution: Tsinghua, NTU
   venue: arXiv 2026
   domain: ad
@@ -4062,7 +4062,7 @@
   date: '2026-10-08'
 - title: 'VLMs are Native Action Models: Unleashing the Manipulation Capabilities of VLMs with Explicit Action-Space Grounding'
   arxiv: '2610.12832'
-  url: https://arxiv.org/abs/2610.12832
+  url: https://arxiv.org/pdf/2610.12832
   institution: Tsinghua, ZJU
   venue: arXiv 2026
   domain: robot
@@ -4071,7 +4071,7 @@
   date: '2026-10-09'
 - title: 'Reflect-VLA: Internalizing Reflective Guidance via Dual-Path On-Policy Self-Distillation for Autonomous Driving'
   arxiv: '2610.13453'
-  url: https://arxiv.org/abs/2610.13453
+  url: https://arxiv.org/pdf/2610.13453
   institution: Tsinghua, USTC, BJTU, NTU
   venue: arXiv 2026
   domain: ad
@@ -4080,7 +4080,7 @@
   date: '2026-10-09'
 - title: What Matters for World Modeling in Vision-Language-Action Models?
   arxiv: '2610.19825'
-  url: https://arxiv.org/abs/2610.19825
+  url: https://arxiv.org/pdf/2610.19825
   institution: CASIA, CAS
   venue: arXiv 2026
   domain: robot
@@ -4089,7 +4089,7 @@
   date: '2026-10-14'
 - title: 'AutoAgent0: An Agentic Runtime for Safe Closed-Loop Driving'
   arxiv: '2610.18866'
-  url: https://arxiv.org/abs/2610.18866
+  url: https://arxiv.org/pdf/2610.18866
   institution: Stanford, CMU, UCLA
   venue: arXiv 2026
   domain: ad
@@ -4098,7 +4098,7 @@
   date: '2026-10-13'
 - title: 'Towards Agentic Robots: Model, Data, Environment, and Harness'
   arxiv: '2610.20442'
-  url: https://arxiv.org/abs/2610.20442
+  url: https://arxiv.org/pdf/2610.20442
   institution: Tsinghua, ZJU, Fudan, SYSU
   venue: arXiv 2026
   domain: general
@@ -4107,7 +4107,7 @@
   date: '2026-10-14'
 - title: When Do Discrete Actions Make Good Continuous Controllers?
   arxiv: '2610.20429'
-  url: https://arxiv.org/abs/2610.20429
+  url: https://arxiv.org/pdf/2610.20429
   institution: Amazon, CMU
   venue: arXiv 2026
   domain: robot
@@ -4116,7 +4116,7 @@
   date: '2026-10-14'
 - title: 'TacitVLA: Reasoning Vision-Language-Action Models Without Reasoning Latency'
   arxiv: '2610.17540'
-  url: https://arxiv.org/abs/2610.17540
+  url: https://arxiv.org/pdf/2610.17540
   institution: NVIDIA, Stanford, UC Berkeley, NYU
   venue: arXiv 2026
   domain: robot
@@ -4125,7 +4125,7 @@
   date: '2026-10-13'
 - title: 'EmbodiedEvo: Self-Evolving Coding Agent For Physical Intelligence'
   arxiv: '2610.18867'
-  url: https://arxiv.org/abs/2610.18867
+  url: https://arxiv.org/pdf/2610.18867
   institution: Tsinghua
   venue: arXiv 2026
   domain: robot

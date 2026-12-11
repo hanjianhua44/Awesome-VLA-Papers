@@ -335,7 +335,7 @@ def parse_entries(xml_data: str) -> list:
             "abstract": abstract,
             "categories": categories.strip(),
             "published": published,
-            "url": f"https://arxiv.org/abs/{arxiv_id}",
+            "url": f"https://arxiv.org/pdf/{arxiv_id}",
         })
 
     return papers

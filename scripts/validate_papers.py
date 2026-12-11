@@ -96,6 +96,9 @@ def validate_papers(papers: list[dict]) -> list[str]:
             value = paper.get(field)
             if value and not _valid_url(str(value)):
                 errors.append(f"{label}: {field} must be an absolute HTTP(S) URL.")
+        paper_url = str(paper.get("url", ""))
+        if re.search(r"arxiv\.org/abs/", paper_url, re.I):
+            errors.append(f"{label}: arXiv paper URL must use the direct /pdf/ endpoint.")
 
         summary = str(paper.get("summary", "")).strip()
         if CJK_RE.search(summary):

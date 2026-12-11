@@ -2,7 +2,7 @@
   {
     "title": "Vision-Language Memory for Spatial Reasoning",
     "arxiv_id": "2511.20644",
-    "url": "https://arxiv.org/abs/2511.20644",
+    "url": "https://arxiv.org/pdf/2511.20644",
     "authors": [
       "Zuntao Liu",
       "Yi Du",
@@ -20,7 +20,7 @@
   {
     "title": "Evaluating Gemini Robotics Policies in a Veo World Simulator",
     "arxiv_id": "2512.10675",
-    "url": "https://arxiv.org/abs/2512.10675",
+    "url": "https://arxiv.org/pdf/2512.10675",
     "authors": [
       "Gemini Robotics Team",
       "Krzysztof Choromanski",
@@ -58,7 +58,7 @@
   {
     "title": "OmniNWM: Omniscient Driving Navigation World Models",
     "arxiv_id": "2510.18313",
-    "url": "https://arxiv.org/abs/2510.18313",
+    "url": "https://arxiv.org/pdf/2510.18313",
     "authors": [
       "Bohan Li",
       "Zhuang Ma",
@@ -81,7 +81,7 @@
   {
     "title": "IGen: Scalable Data Generation for Robot Learning from Open-World Images",
     "arxiv_id": "2512.01773",
-    "url": "https://arxiv.org/abs/2512.01773",
+    "url": "https://arxiv.org/pdf/2512.01773",
     "authors": [
       "Chenghao Gu",
       "Haolan Kang",
@@ -106,7 +106,7 @@
   {
     "title": "RoboWheel: A Data Engine from Real-World Human Demonstrations for Cross-Embodiment Robotic Learning",
     "arxiv_id": "2512.02729",
-    "url": "https://arxiv.org/abs/2512.02729",
+    "url": "https://arxiv.org/pdf/2512.02729",
     "authors": [
       "Yuhong Zhang",
       "Zihan Gao",
@@ -133,7 +133,7 @@
   {
     "title": "In-N-On: Scaling Egocentric Manipulation with in-the-wild and on-task Data",
     "arxiv_id": "2511.15704",
-    "url": "https://arxiv.org/abs/2511.15704",
+    "url": "https://arxiv.org/pdf/2511.15704",
     "authors": [
       "Xiongyi Cai",
       "Ri-Zhao Qiu",
@@ -155,7 +155,7 @@
   {
     "title": "WholeBodyVLA: Towards Unified Latent VLA for Whole-Body Loco-Manipulation Control",
     "arxiv_id": "2512.11047",
-    "url": "https://arxiv.org/abs/2512.11047",
+    "url": "https://arxiv.org/pdf/2512.11047",
     "authors": [
       "Haoran Jiang",
       "Jin Chen",
@@ -180,7 +180,7 @@
   {
     "title": "MoE3D: Mixture of Experts meets Multi-Modal 3D Understanding",
     "arxiv_id": "2511.22103",
-    "url": "https://arxiv.org/abs/2511.22103",
+    "url": "https://arxiv.org/pdf/2511.22103",
     "authors": [
       "Yu Li",
       "Yuenan Hou",
@@ -199,7 +199,7 @@
   {
     "title": "DynamicVerse: A Physically-Aware Multimodal Framework for 4D World Modeling",
     "arxiv_id": "2512.03000",
-    "url": "https://arxiv.org/abs/2512.03000",
+    "url": "https://arxiv.org/pdf/2512.03000",
     "authors": [
       "Kairun Wen",
       "Yuzhi Huang",
@@ -230,7 +230,7 @@
   {
     "title": "4DLangVGGT: 4D Language-Visual Geometry Grounded Transformer",
     "arxiv_id": "2512.05060",
-    "url": "https://arxiv.org/abs/2512.05060",
+    "url": "https://arxiv.org/pdf/2512.05060",
     "authors": [
       "Xianfeng Wu",
       "Yajing Bai",
@@ -250,7 +250,7 @@
   {
     "title": "VGGDrive: Empowering Vision-Language Models with Cross-View Geometric Grounding for Autonomous Driving",
     "arxiv_id": "2602.20794",
-    "url": "https://arxiv.org/abs/2602.20794",
+    "url": "https://arxiv.org/pdf/2602.20794",
     "authors": [
       "Jie Wang",
       "Guang Li",
@@ -269,7 +269,7 @@
   {
     "title": "Continually Evolving Skill Knowledge in Vision Language Action Model",
     "arxiv_id": "2511.18085",
-    "url": "https://arxiv.org/abs/2511.18085",
+    "url": "https://arxiv.org/pdf/2511.18085",
     "authors": [
       "Yuxuan Wu",
       "Guangming Wang",
@@ -288,7 +288,7 @@
   {
     "title": "HiMoE-VLA: Hierarchical Mixture-of-Experts for Generalist Vision-Language-Action Policies",
     "arxiv_id": "2512.05693",
-    "url": "https://arxiv.org/abs/2512.05693",
+    "url": "https://arxiv.org/pdf/2512.05693",
     "authors": [
       "Zhiying Du",
       "Bei Liu",
@@ -311,7 +311,7 @@
   {
     "title": "ThinkMorph: Emergent Properties in Multimodal Interleaved Chain-of-Thought Reasoning",
     "arxiv_id": "2510.27492",
-    "url": "https://arxiv.org/abs/2510.27492",
+    "url": "https://arxiv.org/pdf/2510.27492",
     "authors": [
       "Jiawei Gu",
       "Yunzhuo Hao",
@@ -331,7 +331,7 @@
   {
     "title": "Beyond Words and Pixels: A Benchmark for Implicit World Knowledge Reasoning in Generative Models",
     "arxiv_id": "2511.18271",
-    "url": "https://arxiv.org/abs/2511.18271",
+    "url": "https://arxiv.org/pdf/2511.18271",
     "authors": [
       "Tianyang Han",
       "Junhao Su",
@@ -351,7 +351,7 @@
   {
     "title": "WorldModelBench: Judging Video Generation Models As World Models",
     "arxiv_id": "2502.20694",
-    "url": "https://arxiv.org/abs/2502.20694",
+    "url": "https://arxiv.org/pdf/2502.20694",
     "authors": [
       "Dacheng Li",
       "Yunhao Fang",
@@ -377,7 +377,7 @@
   {
     "title": "PICABench: How Far Are We from Physically Realistic Image Editing?",
     "arxiv_id": "2510.17681",
-    "url": "https://arxiv.org/abs/2510.17681",
+    "url": "https://arxiv.org/pdf/2510.17681",
     "authors": [
       "Yuandong Pu",
       "Le Zhuo",
@@ -403,7 +403,7 @@
   {
     "title": "PAI-Bench: A Comprehensive Benchmark For Physical AI",
     "arxiv_id": "2512.01989",
-    "url": "https://arxiv.org/abs/2512.01989",
+    "url": "https://arxiv.org/pdf/2512.01989",
     "authors": [
       "Fengzhe Zhou",
       "Jiannan Huang",
@@ -420,7 +420,7 @@
   {
     "title": "ProPhy: Progressive Physical Alignment for Dynamic World Simulation",
     "arxiv_id": "2512.05564",
-    "url": "https://arxiv.org/abs/2512.05564",
+    "url": "https://arxiv.org/pdf/2512.05564",
     "authors": [
       "Zijun Wang",
       "Panwen Hu",
@@ -442,7 +442,7 @@
   {
     "title": "WorldLens: Full-Spectrum Evaluations of Driving World Models in Real World",
     "arxiv_id": "2512.10958",
-    "url": "https://arxiv.org/abs/2512.10958",
+    "url": "https://arxiv.org/pdf/2512.10958",
     "authors": [
       "Ao Liang",
       "Lingdong Kong",
@@ -476,7 +476,7 @@
   {
     "title": "Latent Chain-of-Thought World Modeling for End-to-End Driving",
     "arxiv_id": "2512.10226",
-    "url": "https://arxiv.org/abs/2512.10226",
+    "url": "https://arxiv.org/pdf/2512.10226",
     "authors": [
       "Shuhan Tan",
       "Kashyap Chitta",
@@ -500,7 +500,7 @@
   {
     "title": "FutureX: Enhance End-to-End Autonomous Driving via Latent Chain-of-Thought World Model",
     "arxiv_id": "2512.11226",
-    "url": "https://arxiv.org/abs/2512.11226",
+    "url": "https://arxiv.org/pdf/2512.11226",
     "authors": [
       "Hongbin Lin",
       "Yiming Yang",
@@ -525,7 +525,7 @@
   {
     "title": "DriveWorld-VLA: Unified Latent-Space World Modeling with Vision-Language-Action for Autonomous Driving",
     "arxiv_id": "2602.06521",
-    "url": "https://arxiv.org/abs/2602.06521",
+    "url": "https://arxiv.org/pdf/2602.06521",
     "authors": [
       "Feiyang jia",
       "Lin Liu",
@@ -545,7 +545,7 @@
   {
     "title": "DriveFine: Refining-Augmented Masked Diffusion VLA for Precise and Robust Driving",
     "arxiv_id": "2602.14577",
-    "url": "https://arxiv.org/abs/2602.14577",
+    "url": "https://arxiv.org/pdf/2602.14577",
     "authors": [
       "Chenxu Dang",
       "Sining Ang",
@@ -567,7 +567,7 @@
   {
     "title": "MEM: Multi-Scale Embodied Memory for Vision Language Action Models",
     "arxiv_id": "2603.03596",
-    "url": "https://arxiv.org/abs/2603.03596",
+    "url": "https://arxiv.org/pdf/2603.03596",
     "authors": [
       "Marcel Torne",
       "Karl Pertsch",
@@ -597,7 +597,7 @@
   {
     "title": "OAT: Ordered Action Tokenization",
     "arxiv_id": "2602.04215",
-    "url": "https://arxiv.org/abs/2602.04215",
+    "url": "https://arxiv.org/pdf/2602.04215",
     "authors": [
       "Chaoqi Liu",
       "Xiaoshen Han",
@@ -617,7 +617,7 @@
   {
     "title": "ActionCodec: What Makes for Good Action Tokenizers",
     "arxiv_id": "2602.15397",
-    "url": "https://arxiv.org/abs/2602.15397",
+    "url": "https://arxiv.org/pdf/2602.15397",
     "authors": [
       "Zibin Dong",
       "Yicheng Liu",
@@ -641,7 +641,7 @@
   {
     "title": "Behavior Generation with Latent Actions",
     "arxiv_id": "2403.03181",
-    "url": "https://arxiv.org/abs/2403.03181",
+    "url": "https://arxiv.org/pdf/2403.03181",
     "authors": [
       "Seungjae Lee",
       "Yibin Wang",
@@ -661,7 +661,7 @@
   {
     "title": "RDT2: Exploring the Scaling Limit of UMI Data Towards Zero-Shot Cross-Embodiment Generalization",
     "arxiv_id": "2602.03310",
-    "url": "https://arxiv.org/abs/2602.03310",
+    "url": "https://arxiv.org/pdf/2602.03310",
     "authors": [
       "Songming Liu",
       "Bangguo Li",
@@ -684,7 +684,7 @@
   {
     "title": "Neural Implicit Action Fields: From Discrete Waypoints to Continuous Functions for Vision-Language-Action Models",
     "arxiv_id": "2603.01766",
-    "url": "https://arxiv.org/abs/2603.01766",
+    "url": "https://arxiv.org/pdf/2603.01766",
     "authors": [
       "Haoyun Liu",
       "Jianzhuang Zhao",
@@ -710,7 +710,7 @@
   {
     "title": "From One-to-One to Many-to-Many: Dynamic Cross-Layer Injection for Deep Vision-Language Fusion",
     "arxiv_id": "2601.10710",
-    "url": "https://arxiv.org/abs/2601.10710",
+    "url": "https://arxiv.org/pdf/2601.10710",
     "authors": [
       "Cheng Chen",
       "Yuyu Guo",
@@ -729,7 +729,7 @@
   {
     "title": "LAP: Language-Action Pre-Training Enables Zero-shot Cross-Embodiment Transfer",
     "arxiv_id": "2602.10556",
-    "url": "https://arxiv.org/abs/2602.10556",
+    "url": "https://arxiv.org/pdf/2602.10556",
     "authors": [
       "Lihan Zha",
       "Asher J. Hancock",
@@ -750,7 +750,7 @@
   {
     "title": "KnowVal: A Knowledge-Augmented and Value-Guided Autonomous Driving System",
     "arxiv_id": "2512.20299",
-    "url": "https://arxiv.org/abs/2512.20299",
+    "url": "https://arxiv.org/pdf/2512.20299",
     "authors": [
       "Zhongyu Xia",
       "Wenhao Chen",
@@ -768,7 +768,7 @@
   {
     "title": "Modular Safety Guardrails Are Necessary for Foundation-Model-Enabled Robots in the Real World",
     "arxiv_id": "2602.04056",
-    "url": "https://arxiv.org/abs/2602.04056",
+    "url": "https://arxiv.org/pdf/2602.04056",
     "authors": [
       "Joonkyung Kim",
       "Wenxi Chen",
@@ -793,7 +793,7 @@
   {
     "title": "Safe-SDL:Establishing Safety Boundaries and Control Mechanisms for AI-Driven Self-Driving Laboratories",
     "arxiv_id": "2602.15061",
-    "url": "https://arxiv.org/abs/2602.15061",
+    "url": "https://arxiv.org/pdf/2602.15061",
     "authors": [
       "Zihan Zhang",
       "Haohui Que",
@@ -812,7 +812,7 @@
   {
     "title": "LaST$_{0}$: Latent Spatio-Temporal Chain-of-Thought for Robotic Vision-Language-Action Model",
     "arxiv_id": "2601.05248",
-    "url": "https://arxiv.org/abs/2601.05248",
+    "url": "https://arxiv.org/pdf/2601.05248",
     "authors": [
       "Zhuoyang Liu",
       "Jiaming Liu",
@@ -838,7 +838,7 @@
   {
     "title": "VideoAuto-R1: Video Auto Reasoning via Thinking Once, Answering Twice",
     "arxiv_id": "2601.05175",
-    "url": "https://arxiv.org/abs/2601.05175",
+    "url": "https://arxiv.org/pdf/2601.05175",
     "authors": [
       "Shuming Liu",
       "Mingchen Zhuge",
@@ -873,7 +873,7 @@
   {
     "title": "From Representational Complementarity to Dual Systems: Synergizing VLM and Vision-Only Backbones for End-to-End Driving",
     "arxiv_id": "2602.10719",
-    "url": "https://arxiv.org/abs/2602.10719",
+    "url": "https://arxiv.org/pdf/2602.10719",
     "authors": [
       "Sining Ang",
       "Yuguang Yang",
@@ -897,7 +897,7 @@
   {
     "title": "E3AD: An Emotion-Aware Vision-Language-Action Model for Human-Centric End-to-End Autonomous Driving",
     "arxiv_id": "2512.04733",
-    "url": "https://arxiv.org/abs/2512.04733",
+    "url": "https://arxiv.org/pdf/2512.04733",
     "authors": [
       "Yihong Tang",
       "Haicheng Liao",
@@ -920,7 +920,7 @@
   {
     "title": "VL-JEPA: Joint Embedding Predictive Architecture for Vision-language",
     "arxiv_id": "2512.10942",
-    "url": "https://arxiv.org/abs/2512.10942",
+    "url": "https://arxiv.org/pdf/2512.10942",
     "authors": [
       "Delong Chen",
       "Mustafa Shukor",
@@ -942,7 +942,7 @@
   {
     "title": "Mull-Tokens: Modality-Agnostic Latent Thinking",
     "arxiv_id": "2512.10941",
-    "url": "https://arxiv.org/abs/2512.10941",
+    "url": "https://arxiv.org/pdf/2512.10941",
     "authors": [
       "Arijit Ray",
       "Ahmed Abdelkader",
@@ -963,7 +963,7 @@
   {
     "title": "Action Hallucination in Generative Visual-Language-Action Models",
     "arxiv_id": "2602.06339",
-    "url": "https://arxiv.org/abs/2602.06339",
+    "url": "https://arxiv.org/pdf/2602.06339",
     "authors": [
       "Harold Soh",
       "Eugene Lim"
@@ -978,7 +978,7 @@
   {
     "title": "Reliable and Responsible Foundation Models: A Comprehensive Survey",
     "arxiv_id": "2602.08145",
-    "url": "https://arxiv.org/abs/2602.08145",
+    "url": "https://arxiv.org/pdf/2602.08145",
     "authors": [
       "Xinyu Yang",
       "Junlin Han",
@@ -1046,7 +1046,7 @@
   {
     "title": "Driving with A Thousand Faces: A Benchmark for Closed-Loop Personalized End-to-End Autonomous Driving",
     "arxiv_id": "2602.18757",
-    "url": "https://arxiv.org/abs/2602.18757",
+    "url": "https://arxiv.org/pdf/2602.18757",
     "authors": [
       "Xiaoru Dong",
       "Ruiqin Li",
@@ -1068,7 +1068,7 @@
   {
     "title": "Forging Spatial Intelligence: A Roadmap of Multi-Modal Data Pre-Training for Autonomous Systems",
     "arxiv_id": "2512.24385",
-    "url": "https://arxiv.org/abs/2512.24385",
+    "url": "https://arxiv.org/pdf/2512.24385",
     "authors": [
       "Song Wang",
       "Lingdong Kong",
@@ -1088,7 +1088,7 @@
   {
     "title": "Are All Data Necessary? Efficient Data Pruning for Large-scale Autonomous Driving Dataset via Trajectory Entropy Maximization",
     "arxiv_id": "2512.19270",
-    "url": "https://arxiv.org/abs/2512.19270",
+    "url": "https://arxiv.org/pdf/2512.19270",
     "authors": [
       "Zhaoyang Liu",
       "Weitao Zhou",
@@ -1107,7 +1107,7 @@
   {
     "title": "InternData-A1: Pioneering High-Fidelity Synthetic Data for Pre-training Generalist Policy",
     "arxiv_id": "2511.16651",
-    "url": "https://arxiv.org/abs/2511.16651",
+    "url": "https://arxiv.org/pdf/2511.16651",
     "authors": [
       "Yang Tian",
       "Yuyin Yang",
@@ -1135,7 +1135,7 @@
   {
     "title": "Alpamayo-R1: Bridging Reasoning and Action Prediction for Generalizable Autonomous Driving in the Long Tail",
     "arxiv_id": "2511.00088",
-    "url": "https://arxiv.org/abs/2511.00088",
+    "url": "https://arxiv.org/pdf/2511.00088",
     "authors": [
       "NVIDIA",
       ":",
@@ -1193,7 +1193,7 @@
   {
     "title": "Risk-Aware World Model Predictive Control for Generalizable End-to-End Autonomous Driving",
     "arxiv_id": "2602.23259",
-    "url": "https://arxiv.org/abs/2602.23259",
+    "url": "https://arxiv.org/pdf/2602.23259",
     "authors": [
       "Jiangxin Sun",
       "Feng Xue",
@@ -1214,7 +1214,7 @@
   {
     "title": "World Guidance: World Modeling in Condition Space for Action Generation",
     "arxiv_id": "2602.22010",
-    "url": "https://arxiv.org/abs/2602.22010",
+    "url": "https://arxiv.org/pdf/2602.22010",
     "authors": [
       "Yue Su",
       "Sijin Chen",
@@ -1237,7 +1237,7 @@
   {
     "title": "GigaBrain-0.5M*: a VLA That Learns From World Model-Based Reinforcement Learning",
     "arxiv_id": "2602.12099",
-    "url": "https://arxiv.org/abs/2602.12099",
+    "url": "https://arxiv.org/pdf/2602.12099",
     "authors": [
       "GigaBrain Team",
       "Boyuan Wang",
@@ -1275,7 +1275,7 @@
   {
     "title": "SAGE: Scalable Agentic 3D Scene Generation for Embodied AI",
     "arxiv_id": "2602.10116",
-    "url": "https://arxiv.org/abs/2602.10116",
+    "url": "https://arxiv.org/pdf/2602.10116",
     "authors": [
       "Hongchi Xia",
       "Xuan Li",
@@ -1300,7 +1300,7 @@
   {
     "title": "WorldArena: A Unified Benchmark for Evaluating Perception and Functional Utility of Embodied World Models",
     "arxiv_id": "2602.08971",
-    "url": "https://arxiv.org/abs/2602.08971",
+    "url": "https://arxiv.org/pdf/2602.08971",
     "authors": [
       "Yu Shang",
       "Zhuohang Li",
@@ -1334,7 +1334,7 @@
   {
     "title": "DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos",
     "arxiv_id": "2602.06949",
-    "url": "https://arxiv.org/abs/2602.06949",
+    "url": "https://arxiv.org/pdf/2602.06949",
     "authors": [
       "Shenyuan Gao",
       "William Liang",
@@ -1379,7 +1379,7 @@
   {
     "title": "World-VLA-Loop: Closed-Loop Learning of Video World Model and VLA Policy",
     "arxiv_id": "2602.06508",
-    "url": "https://arxiv.org/abs/2602.06508",
+    "url": "https://arxiv.org/pdf/2602.06508",
     "authors": [
       "Xiaokang Liu",
       "Zechen Bai",
@@ -1396,7 +1396,7 @@
   {
     "title": "Video Generation Models in Robotics -- Applications, Research Challenges, Future Directions",
     "arxiv_id": "2601.07823",
-    "url": "https://arxiv.org/abs/2601.07823",
+    "url": "https://arxiv.org/pdf/2601.07823",
     "authors": [
       "Zhiting Mei",
       "Tenny Yin",
@@ -1421,7 +1421,7 @@
   {
     "title": "A Comprehensive Survey on World Models for Embodied AI",
     "arxiv_id": "2510.16732",
-    "url": "https://arxiv.org/abs/2510.16732",
+    "url": "https://arxiv.org/pdf/2510.16732",
     "authors": [
       "Xinqing Li",
       "Xin He",
@@ -1439,7 +1439,7 @@
   {
     "title": "RynnVLA-002: A Unified Vision-Language-Action and World Model",
     "arxiv_id": "2511.17502",
-    "url": "https://arxiv.org/abs/2511.17502",
+    "url": "https://arxiv.org/pdf/2511.17502",
     "authors": [
       "Jun Cen",
       "Siteng Huang",
@@ -1464,7 +1464,7 @@
   {
     "title": "ManualVLA: A Unified VLA Model for Chain-of-Thought Manual Generation and Robotic Manipulation",
     "arxiv_id": "2512.02013",
-    "url": "https://arxiv.org/abs/2512.02013",
+    "url": "https://arxiv.org/pdf/2512.02013",
     "authors": [
       "Chenyang Gu",
       "Jiaming Liu",
@@ -1488,7 +1488,7 @@
   {
     "title": "Stag-1: Towards Realistic 4D Driving Simulation with Video Generation Model",
     "arxiv_id": "2412.05280",
-    "url": "https://arxiv.org/abs/2412.05280",
+    "url": "https://arxiv.org/pdf/2412.05280",
     "authors": [
       "Lening Wang",
       "Wenzhao Zheng",
@@ -1513,7 +1513,7 @@
   {
     "title": "SIMA 2: A Generalist Embodied Agent for Virtual Worlds",
     "arxiv_id": "2512.04797",
-    "url": "https://arxiv.org/abs/2512.04797",
+    "url": "https://arxiv.org/pdf/2512.04797",
     "authors": [
       "SIMA team",
       "Adrian Bolton",
@@ -1592,7 +1592,7 @@
   {
     "title": "VFMF: World Modeling by Forecasting Vision Foundation Model Features",
     "arxiv_id": "2512.11225",
-    "url": "https://arxiv.org/abs/2512.11225",
+    "url": "https://arxiv.org/pdf/2512.11225",
     "authors": [
       "Gabrijel Boduljak",
       "Yushi Lan",
@@ -1610,7 +1610,7 @@
   {
     "title": "DiST-4D: Disentangled Spatiotemporal Diffusion with Metric Depth for 4D Driving Scene Generation",
     "arxiv_id": "2503.15208",
-    "url": "https://arxiv.org/abs/2503.15208",
+    "url": "https://arxiv.org/pdf/2503.15208",
     "authors": [
       "Jiazhe Guo",
       "Yikang Ding",
@@ -1633,7 +1633,7 @@
   {
     "title": "Real Deep Research for AI, Robotics and Beyond",
     "arxiv_id": "2510.20809",
-    "url": "https://arxiv.org/abs/2510.20809",
+    "url": "https://arxiv.org/pdf/2510.20809",
     "authors": [
       "Xueyan Zou",
       "Jianglong Ye",
@@ -1658,7 +1658,7 @@
   {
     "title": "Scalable Vision-Language-Action Model Pretraining for Robotic Manipulation with Real-Life Human Activity Videos",
     "arxiv_id": "2510.21571",
-    "url": "https://arxiv.org/abs/2510.21571",
+    "url": "https://arxiv.org/pdf/2510.21571",
     "authors": [
       "Qixiu Li",
       "Yu Deng",
@@ -1690,7 +1690,7 @@
   {
     "title": "TraceGen: World Modeling in 3D Trace Space Enables Learning from Cross-Embodiment Videos",
     "arxiv_id": "2511.21690",
-    "url": "https://arxiv.org/abs/2511.21690",
+    "url": "https://arxiv.org/pdf/2511.21690",
     "authors": [
       "Seungjae Lee",
       "Yoonkyo Jung",
@@ -1715,7 +1715,7 @@
   {
     "title": "How Do VLAs Effectively Inherit from VLMs?",
     "arxiv_id": "2511.06619",
-    "url": "https://arxiv.org/abs/2511.06619",
+    "url": "https://arxiv.org/pdf/2511.06619",
     "authors": [
       "Chuheng Zhang",
       "Rushuai Yang",
@@ -1735,7 +1735,7 @@
   {
     "title": "LDA-1B: Scaling Latent Dynamics Action Model via Universal Embodied Data Ingestion",
     "arxiv_id": "2602.12215",
-    "url": "https://arxiv.org/abs/2602.12215",
+    "url": "https://arxiv.org/pdf/2602.12215",
     "authors": [
       "Jiangran Lyu",
       "Kai Liu",
@@ -1770,7 +1770,7 @@
   {
     "title": "PixelRefer: A Unified Framework for Spatio-Temporal Object Referring with Arbitrary Granularity",
     "arxiv_id": "2510.23603",
-    "url": "https://arxiv.org/abs/2510.23603",
+    "url": "https://arxiv.org/pdf/2510.23603",
     "authors": [
       "Yuqian Yuan",
       "Wenqiao Zhang",
@@ -1791,7 +1791,7 @@
   {
     "title": "ZTRS: Zero-Imitation End-to-end Autonomous Driving with Trajectory Scoring",
     "arxiv_id": "2510.24108",
-    "url": "https://arxiv.org/abs/2510.24108",
+    "url": "https://arxiv.org/pdf/2510.24108",
     "authors": [
       "Zhenxin Li",
       "Wenhao Yao",
@@ -1815,7 +1815,7 @@
   {
     "title": "Unified Reinforcement and Imitation Learning for Vision-Language Models",
     "arxiv_id": "2510.19307",
-    "url": "https://arxiv.org/abs/2510.19307",
+    "url": "https://arxiv.org/pdf/2510.19307",
     "authors": [
       "Byung-Kwan Lee",
       "Ryo Hachiuma",
@@ -1832,7 +1832,7 @@
   {
     "title": "SRPO: Self-Referential Policy Optimization for Vision-Language-Action Models",
     "arxiv_id": "2511.15605",
-    "url": "https://arxiv.org/abs/2511.15605",
+    "url": "https://arxiv.org/pdf/2511.15605",
     "authors": [
       "Senyu Fei",
       "Siyin Wang",
@@ -1856,7 +1856,7 @@
   {
     "title": "NORA-1.5: A Vision-Language-Action Model Trained using World Model- and Action-based Preference Rewards",
     "arxiv_id": "2511.14659",
-    "url": "https://arxiv.org/abs/2511.14659",
+    "url": "https://arxiv.org/pdf/2511.14659",
     "authors": [
       "Chia-Yu Hung",
       "Navonil Majumder",
@@ -1888,7 +1888,7 @@
   {
     "title": "MindGPT-4ov: An Enhanced MLLM via a Multi-Stage Post-Training Paradigm",
     "arxiv_id": "2512.02895",
-    "url": "https://arxiv.org/abs/2512.02895",
+    "url": "https://arxiv.org/pdf/2512.02895",
     "authors": [
       "Wei Chen",
       "Chaoqun Du",
@@ -1917,7 +1917,7 @@
   {
     "title": "Reinforcing Action Policies by Prophesying",
     "arxiv_id": "2511.20633",
-    "url": "https://arxiv.org/abs/2511.20633",
+    "url": "https://arxiv.org/pdf/2511.20633",
     "authors": [
       "Jiahui Zhang",
       "Ze Huang",
@@ -1934,7 +1934,7 @@
   {
     "title": "$π_\\texttt{RL}$: Online RL Fine-tuning for Flow-based Vision-Language-Action Models",
     "arxiv_id": "2510.25889",
-    "url": "https://arxiv.org/abs/2510.25889",
+    "url": "https://arxiv.org/pdf/2510.25889",
     "authors": [
       "Kang Chen",
       "Zhihao Liu",
@@ -1960,7 +1960,7 @@
   {
     "title": "ReCogDrive: A Reinforced Cognitive Framework for End-to-End Autonomous Driving",
     "arxiv_id": "2506.08052",
-    "url": "https://arxiv.org/abs/2506.08052",
+    "url": "https://arxiv.org/pdf/2506.08052",
     "authors": [
       "Yongkang Li",
       "Kaixin Xiong",
@@ -1988,7 +1988,7 @@
   {
     "title": "RoboScape-R: Unified Reward-Observation World Models for Generalizable Robotics Training via RL",
     "arxiv_id": "2512.03556",
-    "url": "https://arxiv.org/abs/2512.03556",
+    "url": "https://arxiv.org/pdf/2512.03556",
     "authors": [
       "Yinzhou Tang",
       "Yu Shang",
@@ -2012,7 +2012,7 @@
   {
     "title": "Alleviating Sparse Rewards by Modeling Step-Wise and Long-Term Sampling Effects in Flow-Based GRPO",
     "arxiv_id": "2602.06422",
-    "url": "https://arxiv.org/abs/2602.06422",
+    "url": "https://arxiv.org/pdf/2602.06422",
     "authors": [
       "Yunze Tong",
       "Mushui Liu",
@@ -2036,7 +2036,7 @@
   {
     "title": "PhyCritic: Multimodal Critic Models for Physical AI",
     "arxiv_id": "2602.11124",
-    "url": "https://arxiv.org/abs/2602.11124",
+    "url": "https://arxiv.org/pdf/2602.11124",
     "authors": [
       "Tianyi Xiong",
       "Shihao Wang",
@@ -2056,7 +2056,7 @@
   {
     "title": "PhyBlock: A Progressive Benchmark for Physical Understanding and Planning via 3D Block Assembly",
     "arxiv_id": "2506.08708",
-    "url": "https://arxiv.org/abs/2506.08708",
+    "url": "https://arxiv.org/pdf/2506.08708",
     "authors": [
       "Liang Ma",
       "Jiajun Wen",
@@ -2085,7 +2085,7 @@
   {
     "title": "Beyond VLM-Based Rewards: Diffusion-Native Latent Reward Modeling",
     "arxiv_id": "2602.11146",
-    "url": "https://arxiv.org/abs/2602.11146",
+    "url": "https://arxiv.org/pdf/2602.11146",
     "authors": [
       "Gongye Liu",
       "Bo Yang",
@@ -2109,7 +2109,7 @@
   {
     "title": "RISE: Self-Improving Robot Policy with Compositional World Model",
     "arxiv_id": "2602.11075",
-    "url": "https://arxiv.org/abs/2602.11075",
+    "url": "https://arxiv.org/pdf/2602.11075",
     "authors": [
       "Jiazhi Yang",
       "Kunyang Lin",
@@ -2134,7 +2134,7 @@
   {
     "title": "VLAW: Iterative Co-Improvement of Vision-Language-Action Policy and World Model",
     "arxiv_id": "2602.12063",
-    "url": "https://arxiv.org/abs/2602.12063",
+    "url": "https://arxiv.org/pdf/2602.12063",
     "authors": [
       "Yanjiang Guo",
       "Tony Lee",
@@ -2152,7 +2152,7 @@
   {
     "title": "WoVR: World Models as Reliable Simulators for Post-Training VLA Policies with RL",
     "arxiv_id": "2602.13977",
-    "url": "https://arxiv.org/abs/2602.13977",
+    "url": "https://arxiv.org/pdf/2602.13977",
     "authors": [
       "Zhennan Jiang",
       "Shangqing Zhou",
@@ -2179,7 +2179,7 @@
   {
     "title": "A Survey on Efficient Vision-Language-Action Models",
     "arxiv_id": "2510.24795",
-    "url": "https://arxiv.org/abs/2510.24795",
+    "url": "https://arxiv.org/pdf/2510.24795",
     "authors": [
       "Zhaoshu Yu",
       "Bo Wang",
@@ -2204,7 +2204,7 @@
   {
     "title": "LightFusion: A Light-weighted, Double Fusion Framework for Unified Multimodal Understanding and Generation",
     "arxiv_id": "2510.22946",
-    "url": "https://arxiv.org/abs/2510.22946",
+    "url": "https://arxiv.org/pdf/2510.22946",
     "authors": [
       "Zeyu Wang",
       "Zilong Chen",
@@ -2227,7 +2227,7 @@
   {
     "title": "Efficient Multi-Camera Tokenization with Triplanes for End-to-End Driving",
     "arxiv_id": "2506.12251",
-    "url": "https://arxiv.org/abs/2506.12251",
+    "url": "https://arxiv.org/pdf/2506.12251",
     "authors": [
       "Boris Ivanovic",
       "Cristiano Saltori",
@@ -2247,7 +2247,7 @@
   {
     "title": "PSA: Pyramid Sparse Attention for Efficient Video Understanding and Generation",
     "arxiv_id": "2512.04025",
-    "url": "https://arxiv.org/abs/2512.04025",
+    "url": "https://arxiv.org/pdf/2512.04025",
     "authors": [
       "Xiaolong Li",
       "Youping Gu",
@@ -2266,7 +2266,7 @@
   {
     "title": "FASTer: Toward Efficient Autoregressive Vision Language Action Modeling via Neural Action Tokenization",
     "arxiv_id": "2512.04952",
-    "url": "https://arxiv.org/abs/2512.04952",
+    "url": "https://arxiv.org/pdf/2512.04952",
     "authors": [
       "Yicheng Liu",
       "Shiduo Zhang",
@@ -2294,7 +2294,7 @@
   {
     "title": "TrajMoE: Scene-Adaptive Trajectory Planning with Mixture of Experts and Reinforcement Learning",
     "arxiv_id": "2512.07135",
-    "url": "https://arxiv.org/abs/2512.07135",
+    "url": "https://arxiv.org/pdf/2512.07135",
     "authors": [
       "Zebin Xing",
       "Pengxuan Yang",
@@ -2322,7 +2322,7 @@
   {
     "title": "Blink: Dynamic Visual Token Resolution for Enhanced Multimodal Understanding",
     "arxiv_id": "2512.10548",
-    "url": "https://arxiv.org/abs/2512.10548",
+    "url": "https://arxiv.org/pdf/2512.10548",
     "authors": [
       "Yuchen Feng",
       "Zhenyu Zhang",
@@ -2345,7 +2345,7 @@
   {
     "title": "Towards Efficient and Effective Multi-Camera Encoding for End-to-End Driving",
     "arxiv_id": "2512.10947",
-    "url": "https://arxiv.org/abs/2512.10947",
+    "url": "https://arxiv.org/pdf/2512.10947",
     "authors": [
       "Jiawei Yang",
       "Ziyu Chen",
@@ -2367,7 +2367,7 @@
   {
     "title": "AstraNav-Memory: Contexts Compression for Long Memory",
     "arxiv_id": "2512.21627",
-    "url": "https://arxiv.org/abs/2512.21627",
+    "url": "https://arxiv.org/pdf/2512.21627",
     "authors": [
       "Botao Ren",
       "Junjun Hu",
@@ -2387,7 +2387,7 @@
   {
     "title": "DeepSeek-OCR 2: Visual Causal Flow",
     "arxiv_id": "2601.20552",
-    "url": "https://arxiv.org/abs/2601.20552",
+    "url": "https://arxiv.org/pdf/2601.20552",
     "authors": [
       "Haoran Wei",
       "Yaofeng Sun",
@@ -2402,7 +2402,7 @@
   {
     "title": "ApET: Approximation-Error Guided Token Compression for Efficient VLMs",
     "arxiv_id": "2602.19870",
-    "url": "https://arxiv.org/abs/2602.19870",
+    "url": "https://arxiv.org/pdf/2602.19870",
     "authors": [
       "Qiankun Ma",
       "Ziyao Zhang",
@@ -2420,7 +2420,7 @@
   {
     "title": "How Fast Can I Run My VLA? Demystifying VLA Inference Performance with VLA-Perf",
     "arxiv_id": "2602.18397",
-    "url": "https://arxiv.org/abs/2602.18397",
+    "url": "https://arxiv.org/pdf/2602.18397",
     "authors": [
       "Wenqi Jiang",
       "Jason Clemons",
@@ -2436,7 +2436,7 @@
   {
     "title": "BagelVLA: Enhancing Long-Horizon Manipulation via Interleaved Vision-Language-Action Generation",
     "arxiv_id": "2602.09849",
-    "url": "https://arxiv.org/abs/2602.09849",
+    "url": "https://arxiv.org/pdf/2602.09849",
     "authors": [
       "Yucheng Hu",
       "Jianke Zhang",
@@ -2460,7 +2460,7 @@
   {
     "title": "AlignDrive: Aligned Lateral-Longitudinal Planning for End-to-End Autonomous Driving",
     "arxiv_id": "2601.01762",
-    "url": "https://arxiv.org/abs/2601.01762",
+    "url": "https://arxiv.org/pdf/2601.01762",
     "authors": [
       "Yanhao Wu",
       "Haoyang Zhang",
@@ -2481,7 +2481,7 @@
   {
     "title": "RoboMIND 2.0: A Multimodal, Bimanual Mobile Manipulation Dataset for Generalizable Embodied Intelligence",
     "arxiv_id": "2512.24653",
-    "url": "https://arxiv.org/abs/2512.24653",
+    "url": "https://arxiv.org/pdf/2512.24653",
     "authors": [
       "Chengkai Hou",
       "Kun Wu",
@@ -2526,7 +2526,7 @@
   {
     "title": "DriveLaW:Unifying Planning and Video Generation in a Latent Driving World",
     "arxiv_id": "2512.23421",
-    "url": "https://arxiv.org/abs/2512.23421",
+    "url": "https://arxiv.org/pdf/2512.23421",
     "authors": [
       "Tianze Xia",
       "Yongkang Li",
@@ -2550,7 +2550,7 @@
   {
     "title": "MiMo-Embodied: X-Embodied Foundation Model Technical Report",
     "arxiv_id": "2511.16518",
-    "url": "https://arxiv.org/abs/2511.16518",
+    "url": "https://arxiv.org/pdf/2511.16518",
     "authors": [
       "Xiaoshuai Hao",
       "Lei Zhou",
@@ -2608,7 +2608,7 @@
   {
     "title": "$π^{*}_{0.6}$: a VLA That Learns From Experience",
     "arxiv_id": "2511.14759",
-    "url": "https://arxiv.org/abs/2511.14759",
+    "url": "https://arxiv.org/pdf/2511.14759",
     "authors": [
       "Physical Intelligence",
       "Ali Amin",
@@ -2677,7 +2677,7 @@
   {
     "title": "SimScale: Learning to Drive via Real-World Simulation at Scale",
     "arxiv_id": "2511.23369",
-    "url": "https://arxiv.org/abs/2511.23369",
+    "url": "https://arxiv.org/pdf/2511.23369",
     "authors": [
       "Haochen Tian",
       "Tianyu Li",
@@ -2704,7 +2704,7 @@
   {
     "title": "HybridWorldSim: A Scalable and Controllable High-fidelity Simulator for Autonomous Driving",
     "arxiv_id": "2511.22187",
-    "url": "https://arxiv.org/abs/2511.22187",
+    "url": "https://arxiv.org/pdf/2511.22187",
     "authors": [
       "Qiang Li",
       "Yingwenqi Jiang",
@@ -2737,7 +2737,7 @@
   {
     "title": "UniUGP: Unifying Understanding, Generation, and Planing For End-to-end Autonomous Driving",
     "arxiv_id": "2512.09864",
-    "url": "https://arxiv.org/abs/2512.09864",
+    "url": "https://arxiv.org/pdf/2512.09864",
     "authors": [
       "Hao Lu",
       "Ziyang Liu",
@@ -2756,7 +2756,7 @@
   {
     "title": "MindDrive: A Vision-Language-Action Model for Autonomous Driving via Online Reinforcement Learning",
     "arxiv_id": "2512.13636",
-    "url": "https://arxiv.org/abs/2512.13636",
+    "url": "https://arxiv.org/pdf/2512.13636",
     "authors": [
       "Haoyu Fu",
       "Diankun Zhang",
@@ -2778,7 +2778,7 @@
   {
     "title": "WAM-Flow: Parallel Coarse-to-Fine Motion Planning via Discrete Flow Matching for Autonomous Driving",
     "arxiv_id": "2512.06112",
-    "url": "https://arxiv.org/abs/2512.06112",
+    "url": "https://arxiv.org/pdf/2512.06112",
     "authors": [
       "Yifang Xu",
       "Jiahao Cui",
@@ -2803,7 +2803,7 @@
   {
     "title": "Motus: A Unified Latent Action World Model",
     "arxiv_id": "2512.13030",
-    "url": "https://arxiv.org/abs/2512.13030",
+    "url": "https://arxiv.org/pdf/2512.13030",
     "authors": [
       "Hongzhe Bi",
       "Hengkai Tan",
@@ -2833,7 +2833,7 @@
   {
     "title": "DrivePI: Spatial-aware 4D MLLM for Unified Autonomous Driving Understanding, Perception, Prediction and Planning",
     "arxiv_id": "2512.12799",
-    "url": "https://arxiv.org/abs/2512.12799",
+    "url": "https://arxiv.org/pdf/2512.12799",
     "authors": [
       "Zhe Liu",
       "Runhui Huang",
@@ -2854,7 +2854,7 @@
   {
     "title": "ABot-M0: VLA Foundation Model for Robotic Manipulation with Action Manifold Learning",
     "arxiv_id": "2602.11236",
-    "url": "https://arxiv.org/abs/2602.11236",
+    "url": "https://arxiv.org/pdf/2602.11236",
     "authors": [
       "Yandan Yang",
       "Shuang Zeng",
@@ -2882,7 +2882,7 @@
   {
     "title": "Xiaomi-Robotics-0: An Open-Sourced Vision-Language-Action Model with Real-Time Execution",
     "arxiv_id": "2602.12684",
-    "url": "https://arxiv.org/abs/2602.12684",
+    "url": "https://arxiv.org/pdf/2602.12684",
     "authors": [
       "Rui Cai",
       "Jun Guo",
@@ -2918,7 +2918,7 @@
   {
     "title": "RynnBrain: Open Embodied Foundation Models",
     "arxiv_id": "2602.14979",
-    "url": "https://arxiv.org/abs/2602.14979",
+    "url": "https://arxiv.org/pdf/2602.14979",
     "authors": [
       "Ronghao Dang",
       "Jiayan Guo",
@@ -2956,7 +2956,7 @@
   {
     "title": "DM0: An Embodied-Native Vision-Language-Action Model towards Physical AI",
     "arxiv_id": "2602.14974",
-    "url": "https://arxiv.org/abs/2602.14974",
+    "url": "https://arxiv.org/pdf/2602.14974",
     "authors": [
       "En Yu",
       "Haoran Lv",
@@ -3017,7 +3017,7 @@
   {
     "title": "HiST-VLA: A Hierarchical Spatio-Temporal Vision-Language-Action Model for End-to-End Autonomous Driving",
     "arxiv_id": "2602.13329",
-    "url": "https://arxiv.org/abs/2602.13329",
+    "url": "https://arxiv.org/pdf/2602.13329",
     "authors": [
       "Yiru Wang",
       "Zichong Gu",
@@ -3039,7 +3039,7 @@
   {
     "title": "World Action Models are Zero-shot Policies",
     "arxiv_id": "2602.15922",
-    "url": "https://arxiv.org/abs/2602.15922",
+    "url": "https://arxiv.org/pdf/2602.15922",
     "authors": [
       "Seonghyeon Ye",
       "Yunhao Ge",
@@ -3089,7 +3089,7 @@
   {
     "title": "HALO: A Unified Vision-Language-Action Model for Embodied Multimodal Chain-of-Thought Reasoning",
     "arxiv_id": "2602.21157",
-    "url": "https://arxiv.org/abs/2602.21157",
+    "url": "https://arxiv.org/pdf/2602.21157",
     "authors": [
       "Quanxin Shou",
       "Fangqi Zhu",
@@ -3113,7 +3113,7 @@
   {
     "title": "Unleashing the Potential of Diffusion Models for End-to-End Autonomous Driving",
     "arxiv_id": "2602.22801",
-    "url": "https://arxiv.org/abs/2602.22801",
+    "url": "https://arxiv.org/pdf/2602.22801",
     "authors": [
       "Yinan Zheng",
       "Tianyi Tan",
@@ -3141,7 +3141,7 @@
   {
     "title": "F1: A Vision-Language-Action Model Bridging Understanding and Generation to Actions",
     "arxiv_id": "2509.06951",
-    "url": "https://arxiv.org/abs/2509.06951",
+    "url": "https://arxiv.org/pdf/2509.06951",
     "authors": [
       "Qi Lv",
       "Weijie Kong",
@@ -3164,7 +3164,7 @@
   {
     "title": "Emerging Properties in Unified Multimodal Pretraining",
     "arxiv_id": "2505.14683",
-    "url": "https://arxiv.org/abs/2505.14683",
+    "url": "https://arxiv.org/pdf/2505.14683",
     "authors": [
       "Chaorui Deng",
       "Deyao Zhu",
@@ -3188,7 +3188,7 @@
   {
     "title": "AsyncVLA: Asynchronous Flow Matching for Vision-Language-Action Models",
     "arxiv_id": "2511.14148",
-    "url": "https://arxiv.org/abs/2511.14148",
+    "url": "https://arxiv.org/pdf/2511.14148",
     "authors": [
       "Yuhua Jiang",
       "Shuang Cheng",
@@ -3207,7 +3207,7 @@
   {
     "title": "Efficient Training of Diffusion Mixture-of-Experts Models: A Practical Recipe",
     "arxiv_id": "2512.01252",
-    "url": "https://arxiv.org/abs/2512.01252",
+    "url": "https://arxiv.org/pdf/2512.01252",
     "authors": [
       "Yahui Liu",
       "Yang Yue",
@@ -3228,7 +3228,7 @@
   {
     "title": "SwimBird: Eliciting Switchable Reasoning Mode in Hybrid Autoregressive MLLMs",
     "arxiv_id": "2602.06040",
-    "url": "https://arxiv.org/abs/2602.06040",
+    "url": "https://arxiv.org/pdf/2602.06040",
     "authors": [
       "Jintao Tong",
       "Shilin Yan",
@@ -3248,7 +3248,7 @@
   {
     "title": "Chain-of-Visual-Thought: Teaching VLMs to See and Think Better with Continuous Visual Tokens",
     "arxiv_id": "2511.19418",
-    "url": "https://arxiv.org/abs/2511.19418",
+    "url": "https://arxiv.org/pdf/2511.19418",
     "authors": [
       "Yiming Qin",
       "Bomin Wei",
@@ -3269,7 +3269,7 @@
   {
     "title": "Qwen3-VL Technical Report",
     "arxiv_id": "2511.21631",
-    "url": "https://arxiv.org/abs/2511.21631",
+    "url": "https://arxiv.org/pdf/2511.21631",
     "authors": [
       "Shuai Bai",
       "Yuxuan Cai",
@@ -3346,7 +3346,7 @@
   {
     "title": "SAM 3D: 3Dfy Anything in Images",
     "arxiv_id": "2511.16624",
-    "url": "https://arxiv.org/abs/2511.16624",
+    "url": "https://arxiv.org/pdf/2511.16624",
     "authors": [
       "SAM 3D Team",
       "Xingyu Chen",
@@ -3382,7 +3382,7 @@
   {
     "title": "Rethinking generative image pretraining: How far are we from scaling up next-pixel prediction?",
     "arxiv_id": "2511.08704",
-    "url": "https://arxiv.org/abs/2511.08704",
+    "url": "https://arxiv.org/pdf/2511.08704",
     "authors": [
       "Xinchen Yan",
       "Chen Liang",
@@ -3401,7 +3401,7 @@
   {
     "title": "4D-RGPT: Toward Region-level 4D Understanding via Perceptual Distillation",
     "arxiv_id": "2512.17012",
-    "url": "https://arxiv.org/abs/2512.17012",
+    "url": "https://arxiv.org/pdf/2512.17012",
     "authors": [
       "Chiao-An Yang",
       "Ryo Hachiuma",
@@ -3420,7 +3420,7 @@
   {
     "title": "G$^2$VLM: Geometry Grounded Vision Language Model with Unified 3D Reconstruction and Spatial Reasoning",
     "arxiv_id": "2511.21688",
-    "url": "https://arxiv.org/abs/2511.21688",
+    "url": "https://arxiv.org/pdf/2511.21688",
     "authors": [
       "Wenbo Hu",
       "Jingli Lin",
@@ -3444,7 +3444,7 @@
   {
     "title": "Multimodal Spatial Reasoning in the Large Model Era: A Survey and Benchmarks",
     "arxiv_id": "2510.25760",
-    "url": "https://arxiv.org/abs/2510.25760",
+    "url": "https://arxiv.org/pdf/2510.25760",
     "authors": [
       "Xu Zheng",
       "Zihao Dongfang",
@@ -3476,7 +3476,7 @@
   {
     "title": "Revisiting Multimodal Positional Encoding in Vision-Language Models",
     "arxiv_id": "2510.23095",
-    "url": "https://arxiv.org/abs/2510.23095",
+    "url": "https://arxiv.org/pdf/2510.23095",
     "authors": [
       "Jie Huang",
       "Xuejing Liu",
@@ -3495,7 +3495,7 @@
   {
     "title": "Unifying Perception and Action: A Hybrid-Modality Pipeline with Implicit Visual Chain-of-Thought for Robotic Action Generation",
     "arxiv_id": "2511.19859",
-    "url": "https://arxiv.org/abs/2511.19859",
+    "url": "https://arxiv.org/pdf/2511.19859",
     "authors": [
       "Xiangkai Ma",
       "Lekai Xing",
@@ -3512,7 +3512,7 @@
   {
     "title": "Scaling Spatial Intelligence with Multimodal Foundation Models",
     "arxiv_id": "2511.13719",
-    "url": "https://arxiv.org/abs/2511.13719",
+    "url": "https://arxiv.org/pdf/2511.13719",
     "authors": [
       "Zhongang Cai",
       "Ruisi Wang",
@@ -3557,7 +3557,7 @@
   {
     "title": "LatBot: Distilling Universal Latent Actions for Vision-Language-Action Models",
     "arxiv_id": "2511.23034",
-    "url": "https://arxiv.org/abs/2511.23034",
+    "url": "https://arxiv.org/pdf/2511.23034",
     "authors": [
       "Zuolei Li",
       "Xingyu Gao",
@@ -3573,7 +3573,7 @@
   {
     "title": "Motion4D: Learning 3D-Consistent Motion and Semantics for 4D Scene Understanding",
     "arxiv_id": "2512.03601",
-    "url": "https://arxiv.org/abs/2512.03601",
+    "url": "https://arxiv.org/pdf/2512.03601",
     "authors": [
       "Haoran Zhou",
       "Gim Hee Lee"
@@ -3587,7 +3587,7 @@
   {
     "title": "SpatialTree: How Spatial Abilities Branch Out in MLLMs",
     "arxiv_id": "2512.20617",
-    "url": "https://arxiv.org/abs/2512.20617",
+    "url": "https://arxiv.org/pdf/2512.20617",
     "authors": [
       "Yuxi Xiao",
       "Longfei Li",
@@ -3607,7 +3607,7 @@
   {
     "title": "WaymoQA: A Multi-View Visual Question Answering Dataset for Safety-Critical Reasoning in Autonomous Driving",
     "arxiv_id": "2511.20022",
-    "url": "https://arxiv.org/abs/2511.20022",
+    "url": "https://arxiv.org/pdf/2511.20022",
     "authors": [
       "Seungjun Yu",
       "Seonho Lee",
@@ -3628,7 +3628,7 @@
   {
     "title": "Map-World: Masked Action planning and Path-Integral World Model for Autonomous Driving",
     "arxiv_id": "2511.20156",
-    "url": "https://arxiv.org/abs/2511.20156",
+    "url": "https://arxiv.org/pdf/2511.20156",
     "authors": [
       "Bin Hu",
       "Zijian Lu",
@@ -3651,7 +3651,7 @@
   {
     "title": "Training Large Language Models to Reason in a Continuous Latent Space",
     "arxiv_id": "2412.06769",
-    "url": "https://arxiv.org/abs/2412.06769",
+    "url": "https://arxiv.org/pdf/2412.06769",
     "authors": [
       "Shibo Hao",
       "Sainbayar Sukhbaatar",
@@ -3670,7 +3670,7 @@
   {
     "title": "SAM 3: Segment Anything with Concepts",
     "arxiv_id": "2511.16719",
-    "url": "https://arxiv.org/abs/2511.16719",
+    "url": "https://arxiv.org/pdf/2511.16719",
     "authors": [
       "Nicolas Carion",
       "Laura Gustafson",

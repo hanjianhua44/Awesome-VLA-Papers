@@ -236,7 +236,7 @@ All paper metadata lives in `data/papers.yaml`:
 ```yaml
 - title: "Paper Title Here"
   arxiv: "2603.09121"
-  url: https://arxiv.org/abs/2603.09121
+  url: https://arxiv.org/pdf/2603.09121
   institution: "Stanford, Google DeepMind"
   venue: arXiv 2026
   domain: robot

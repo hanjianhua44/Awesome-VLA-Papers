@@ -35,7 +35,7 @@ def candidate(index: int, institution: str = "Stanford") -> dict:
         "authors": ["A. Researcher"],
         "categories": "cs.RO cs.AI",
         "published": "2026-10-19",
-        "url": f"https://arxiv.org/abs/2610.{30000 + index}",
+        "url": f"https://arxiv.org/pdf/2610.{30000 + index}",
         "institution": institution,
         "score": 12,
         "topics": ["vision.language.action"],

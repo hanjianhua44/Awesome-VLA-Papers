@@ -20,7 +20,7 @@ Search `data/papers.yaml` by arXiv ID and title before adding a new entry.
 ```yaml
 - title: "Paper Title"
   arxiv: "2603.XXXXX"
-  url: https://arxiv.org/abs/2603.XXXXX
+  url: https://arxiv.org/pdf/2603.XXXXX
   institution: "Institution A, Institution B"
   venue: arXiv 2026
   domain: robot

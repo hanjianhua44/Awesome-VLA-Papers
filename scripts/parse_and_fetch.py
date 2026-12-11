@@ -28,7 +28,7 @@ https://arxiv.org/pdf/2512.01773
 RoboWheel: A Data Engine from Real-World Human Demonstrations for Cross-Embodiment Robotic Learning
 https://arxiv.org/pdf/2512.02729
 In-N-On: Scaling Egocentric Manipulation with in-the-wild and on-task Data
-https://arxiv.org/abs/2511.15704
+https://arxiv.org/pdf/2511.15704
 WHOLEBODYVLA: TOWARDS UNIFIED LATENT VLA FOR WHOLE-BODY LOCO-MANIPULATION CONTROL
 https://arxiv.org/pdf/2512.11047
 MoE3D: Mixture of Experts meets Multi-Modal 3D Understanding
@@ -458,7 +458,7 @@ def main():
             entry = {
                 'title': meta['title'] or p['title'],
                 'arxiv_id': aid,
-                'url': f"https://arxiv.org/abs/{aid}",
+                'url': f"https://arxiv.org/pdf/{aid}",
                 'authors': meta['authors'],
                 'abstract': meta['abstract'],
                 'date': meta['published'],
