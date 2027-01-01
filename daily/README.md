@@ -18,6 +18,12 @@ Papers from the daily feed can be promoted to the [curated main list](../README.
 
 ---
 
+## 2027-01
+
+| Date | Day | Covers | Papers | Link |
+|:-----|:----|:-------|-------:|:-----|
+| 01-01 | Fri | 12-30 ~ 12-31 | 20 | [Report](2027/01/2027-01-01.md) |
+
 ## 2026-12
 
 | Date | Day | Covers | Papers | Link |
